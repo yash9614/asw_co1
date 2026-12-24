@@ -98,3 +98,25 @@ One page for last-minute revision.
 | Data residency means? | Geographic location of data storage/processing |
 
 Practice: [round 1](../practice/practice-questions.md) · [round 2](../practice/practice-questions-round2.md) · [mock exam](../practice/mock-exam.md)
+
+## Iteration 3 additions
+
+| Service / term | Remember |
+|---|---|
+| Rekognition Custom Labels | Detect your own logos or products |
+| Comprehend Medical | Clinical text and PHI detection |
+| Transcribe toxicity detection | Speech and text cues |
+| Transcribe custom vocabulary vs language model | Words vs domain context |
+| Polly speech marks | Timing for lip-sync |
+| Kendra incremental learning | Learns from user feedback |
+| Mechanical Turk | Crowdsourced human tasks (HITs) |
+| Trainium / Inferentia | Training / inference chips |
+| Association rule learning (Apriori) | Items bought together |
+| RLHF | Human feedback in the reward |
+| Continued pre-training | Unlabelled domain data |
+| Instruction fine-tuning | Labelled prompt–completion pairs |
+| Bedrock invocation logging | Records inputs and outputs |
+| Prompt leaking | System prompt or inputs disclosed |
+| AWS Artifact Reports / Agreements | Download reports / accept agreements (e.g. BAA) |
+| Interpretability vs explainability | Understand directly vs explain with methods |
+| Exam scoring | 50 scored + 15 unscored; scaled 100–1,000; pass 700 |

@@ -91,3 +91,34 @@ flowchart LR
 ```
 
 Next: [07 · Security, compliance and governance](07-security-compliance-governance.md)
+
+## Iteration 3 · additions from the kananinirav study notes
+
+### Responsible AI across the lifecycle
+
+Responsible AI applies at design, development, deployment, and monitoring and evaluation. Related ideas: **security** protects confidentiality, integrity and availability of training data, model artifacts, inference results and infrastructure; **governance** defines how AI is managed, controlled and audited; **compliance** ensures adherence to laws and standards, especially in healthcare, finance and the public sector.
+
+### AWS services for responsible AI
+
+| Service | Responsible AI role |
+|---|---|
+| Amazon Bedrock model evaluation | Automatic and human evaluation of quality, bias and safety |
+| Guardrails for Amazon Bedrock | Filter harmful content, redact PII, block topics |
+| SageMaker Clarify | Bias detection, explainability, and evaluation of foundation models |
+| SageMaker Data Wrangler | Data preparation, balancing datasets |
+| SageMaker Model Monitor | Drift and quality monitoring |
+| Amazon A2I | Human review of predictions |
+| SageMaker governance tools | Role Manager, Model Cards, Model Dashboard |
+
+### Interpretability vs explainability
+
+- **Interpretability:** how easily a person can understand the model's decision process directly. Highly interpretable models (such as decision trees with clear rule-based splits) tend to be simpler.
+- **Explainability:** insight into model behaviour without fully exposing internal logic, using model-agnostic methods such as partial dependence plots, SHAP and surrogate models.
+- **Trade-off:** simpler, interpretable models may be less accurate; complex models may perform better but need explanation methods.
+- **Partial dependence plots** show how one feature affects predictions while other features are held constant; useful for black-box models.
+
+### Human-centered design for explainable AI
+
+- **Amplified decision-making:** clarity and simplicity, especially under pressure; support reflection and accountability.
+- **Unbiased decision-making:** processes that identify and mitigate bias.
+- **Human and AI learning:** learning from experts, personalisation, accessible user-centered design.

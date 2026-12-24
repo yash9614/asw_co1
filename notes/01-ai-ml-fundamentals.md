@@ -234,4 +234,61 @@ Use cases from the slides: NLP (BERT, GPT), speech (Wav2Vec), medical imaging, g
 
 Maze robot: agent = robot, environment = game board, state = current position, actions = left/right/up/down, reward = points collected, penalty for hitting walls. Through exploration and feedback the robot learns to maximise its score.
 
+## Iteration 3 · additions from the kananinirav study notes
+
+Source: [kananinirav/aws-certified-ai-practitioner-study-notes](https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes) (MIT license), summarised in our own words.
+
+### AI components (layers)
+
+| Layer | Role |
+|---|---|
+| Data layer | Collect and prepare high-quality data; data quality drives model quality |
+| ML framework and algorithm layer | Choose frameworks and algorithms for the use case |
+| Model layer | Implement, train, tune and validate the model |
+| Application layer | Deploy, serve, monitor and update the model |
+
+### Association rule learning
+
+An unsupervised technique that finds items that frequently occur together, for example products bought together in **market basket analysis**. The **Apriori** algorithm is a classic example. Retailers use the results for product placement and joint promotions.
+
+### Reinforcement learning from human feedback (RLHF)
+
+RLHF uses human judgements to shape a model's behaviour. Humans compare or rate model outputs, and that feedback is built into the reward signal so the model learns to produce outputs people prefer. It is widely used to align LLMs. SageMaker Ground Truth supports human feedback workflows.
+
+### Phases of an ML project
+
+1. **Define business goals:** problem, expected value, KPIs.
+2. **Frame the ML problem:** map the business problem to a task (classification, regression, …) and check ML is appropriate.
+3. **Data processing:** collect, clean, integrate, preprocess, visualise; feature engineering.
+4. **Exploratory data analysis:** patterns, correlation matrix, feature relevance.
+5. **Model development:** train several models, tune, compare with metrics.
+6. **Retraining / improvement:** revisit data, features and hyperparameters when performance drops.
+7. **Deployment:** real-time, batch, serverless, asynchronous, or on-premises.
+8. **Monitoring:** performance, data quality, latency, drift.
+9. **Continuous iteration:** update as data and business goals change.
+
+### Hyperparameters
+
+Hyperparameters are settings chosen **before** training, unlike parameters (weights) learned during training.
+
+| Hyperparameter | Meaning | Too high / too many | Too low / too few |
+|---|---|---|---|
+| Learning rate | Step size when updating weights | May overshoot the optimum | Slow but stable |
+| Batch size | Samples processed before a weight update | Faster, can be less stable | More stable, slower (reference note; behaviour depends on the setup) |
+| Epochs | Passes over the whole dataset | Overfitting | Underfitting |
+| Regularisation strength | Penalty on complexity | May underfit | May overfit |
+
+**Tuning methods:** grid search (all combinations), random search (sampled combinations), automated tuning such as SageMaker Automatic Model Tuning.
+
+### Reducing overfitting
+
+Causes: too little or unrepresentative data, training too long, a model complex enough to learn noise. Remedies: more or more diverse data, early stopping, data augmentation, regularisation, simpler models, tuning hyperparameters.
+
+### LLM evaluation variants
+
+- **ROUGE-N:** overlap of n-grams (ROUGE-1, ROUGE-2).
+- **ROUGE-L:** longest common subsequence between generated and reference text.
+- **ROUGE-L-Sum:** used mainly for summarisation.
+- **Perplexity:** how well the model predicts the next token; lower is better.
+
 Next: [02 · Generative AI fundamentals](02-generative-ai-fundamentals.md)
