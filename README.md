@@ -27,6 +27,9 @@ Study notes for the **AWS Certified AI Practitioner (AIF-C01)** exam, built from
 - [11 · Cheat sheet and flashcards](notes/11-cheat-sheet.md): service ↔ use case, definitions, metric ↔ task, 20 flashcards
 - [Practice questions](practice/practice-questions.md): 40 original questions with answers and explanations
 - [Practice questions — round 2](practice/practice-questions-round2.md): 55 original questions, including multiple-response, ordering and matching items
+- [12 · GenAI challenges and risks](notes/12-genai-challenges-and-risks.md): toxicity, hallucinations, plagiarism, prompt misuse
+- [13 · Exam format and cloud basics](notes/13-exam-format-and-cloud-basics.md): question types, scoring, cloud models
+- [Practice questions — round 3](practice/practice-questions-round3.md): 42 original questions on iteration 3 topics, including a case study
 - [Mock exam](practice/mock-exam.md): 65 timed questions, with [answer key and scoring sheet](practice/mock-exam-answers.md)
 
 ## Sources
@@ -48,3 +51,13 @@ Notes 01, 03, 04 and 05 gained "Iteration 2" sections with slide details missed 
 
 - The PDFs cover Domains 1–3 well but have little dedicated material on responsible AI (Domain 4) and security/governance (Domain 5). Those notes are supplemented with general AWS knowledge and marked as such.
 - Some services or names in the slides may be outdated; see the flags in [04 · AWS AI services](notes/04-aws-ai-services.md).
+
+## Iteration 3
+
+Notes 01, 02, 03, 04, 06, 07 and 09 gained "Iteration 3" sections, and notes 12 and 13 were added, using the reference study notes listed below.
+
+## References
+
+- CloudExpert Solutions AIF-C01 bootcamp slides (four PDFs supplied for iteration 1).
+- [kananinirav/aws-certified-ai-practitioner-study-notes](https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes), MIT License, Copyright (c) 2026 kananinirav. Used as a reference for iteration 3; content here is summarised and rewritten in our own words, and no images were copied. The zip supplied with that request was identical to this repository.
+- AWS documentation and the official AIF-C01 exam guide for verification of service details.

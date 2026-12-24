@@ -109,6 +109,45 @@ flowchart TD
 - **Provisioned throughput:** reserved model capacity for consistent, high-volume workloads or custom models.
 - Cost drivers: model choice, token counts, customisation, and throughput commitments.
 
-Next: [03 · Amazon SageMaker](03-sagemaker.md)
+## Iteration 3 · additions from the kananinirav study notes
+
+### Generative vs traditional AI
+
+Traditional AI analyses or classifies existing data ("is this a cat or a dog?"). Generative AI creates new content ("generate a picture of a cat playing piano").
+
+### LLM characteristics
+
+- **Unpredictable (non-deterministic):** the same prompt can give different outputs.
+- **Context window:** limits how much text the model can consider at once.
+- **Knowledge cutoff:** the model only knows information up to its training date, which is one reason to use RAG for current information.
+- **Hallucination:** can produce believable but false statements.
+- **Parameters:** learned values; more parameters usually means more capability but higher compute cost.
+
+### Capabilities and challenges of generative AI
+
+| Capabilities | Challenges |
+|---|---|
+| Adaptability across tasks | Regulatory violations if ungoverned |
+| Responsiveness | Social risks such as bias or misinformation |
+| Simplicity of use through prompts | Data security and privacy |
+| Creativity | Toxicity |
+| Personalisation | Hallucinations |
+| Scalability to many users | Hard to interpret |
+| | Non-determinism |
+| | Plagiarism and copyright concerns |
+
+**Image generation uses:** text-to-image, image-to-image, inpainting (filling missing parts), style transfer. Diffusion models start from noise and denoise step by step guided by the prompt.
+
+### Amazon Q details
+
+- Q Business can answer questions with sources, summarise, generate content and automate routine tasks through plugins (for example creating a ticket).
+- Plugins include prebuilt ones (Jira, ServiceNow, Zendesk, Salesforce) and custom plugins.
+- Admin controls can block topics or words and choose whether answers use only company data or also the model's general knowledge.
+- Q Developer combines AWS account/documentation assistance with a coding companion.
+
+Next dives: [12 · GenAI challenges and risks](12-genai-challenges-and-risks.md)
 
 Deeper dives: [09 · Amazon Bedrock in depth](09-amazon-bedrock.md) · [10 · Vector stores and GenAI building blocks](10-vector-stores-and-genai-building-blocks.md)
+
+Next: [03 · Amazon SageMaker](03-sagemaker.md)
+

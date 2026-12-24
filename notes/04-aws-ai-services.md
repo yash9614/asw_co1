@@ -178,4 +178,36 @@ Workflow: explore data → define event → upload historical events → create 
 - The slides present **Amazon Forecast** and **Amazon Personalize** as current services. AWS has changed availability of some services for new customers over time; verify current availability in the AWS docs before relying on them.
 - Amazon Elastic Inference (overview slide) is discontinued.
 
+## Iteration 3 · additions from the kananinirav study notes
+
+### Why managed AI services
+
+Pre-trained services solve specific tasks without building models. They are available across Regions, run across multiple Availability Zones, use optimised hardware, and are usually priced per request, character, minute or token (pay for what you use).
+
+### Service details
+
+| Service | Added detail |
+|---|---|
+| Amazon Comprehend | Also does part-of-speech tagging, topic modelling, event detection, PII detection and redaction, and **targeted sentiment** for specific entities; real-time (single document) and asynchronous (batch) analysis |
+| Amazon Comprehend Medical | Extracts information from clinical text such as physician notes and discharge summaries; detects **protected health information (PHI)**; can analyse transcripts produced by Transcribe |
+| Amazon Rekognition | **Custom Labels** trains on your own labelled images (for example logos or products); **content moderation** detects inappropriate content and can use a custom moderation adapter; uncertain cases can go to Amazon A2I; images from S3 or request bytes; video analysis can use Kinesis Video Streams; often triggered by Lambda on S3 upload |
+| Amazon Transcribe | Audio formats such as FLAC, MP3, MP4, WAV; batch and streaming; **channel identification** transcribes separate audio channels; custom **vocabulary lists/tables** add words, while **custom language models** add domain context; **toxicity detection** uses speech cues (tone, pitch) and text cues; Call Analytics gives sentiment, talk speed and interruptions; Transcribe Medical handles medical terminology |
+| Amazon Textract | Accepts formats such as JPEG, PNG, PDF, TIFF; extracts handwriting; synchronous for most documents, asynchronous for large ones; useful for receipts, ID documents, invoices |
+| Amazon Kendra | Concepts: **index**, **data source**, **documents**; data sources sync on a schedule; **incremental learning** uses user feedback to promote preferred results; FAQ use cases |
+| Amazon Polly | Voice engines include generative, long-form, neural and standard; **speech marks** give timing of words or sentences for lip-sync or highlighting |
+| Amazon Personalize | Data (purchases, ratings, impressions) provided via S3 or API with an Avro schema; APIs such as `GetRecommendations` and `GetPersonalizedRanking` |
+| Amazon Lex | Integrates with Lambda, Amazon Connect, Comprehend and Kendra |
+| Amazon Augmented AI | High-confidence predictions returned directly; low-confidence ones sent for review; reviewed results can improve the model; integrated with Textract and Rekognition |
+| Amazon Mechanical Turk | Crowdsourcing marketplace for **human intelligence tasks (HITs)**; requesters set rewards; worker qualifications can be required; used for labelling, data collection and manual processing; workforce option for Ground Truth and A2I |
+
+### AI hardware
+
+| Hardware | Purpose | Notes from the reference |
+|---|---|---|
+| GPU EC2 instances (P and G families) | Training and inference | General-purpose accelerated compute |
+| AWS Trainium | Training | Designed for large deep learning models; the reference cites cost savings vs comparable GPU instances |
+| AWS Inferentia | Inference | Designed for high-throughput, low-cost inference |
+
+Performance and cost figures quoted by sources vary by workload; check current AWS documentation.
+
 Next: [05 · Applications of foundation models](05-foundation-model-applications.md)

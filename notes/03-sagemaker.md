@@ -164,3 +164,10 @@ Stores features from streaming and batch sources, gives access to historical fea
 Processing, Training, AutoML, Tuning, Model (create or register), ClarifyCheck (data bias, model bias, explainability vs baseline), QualityCheck (data and model quality vs baseline), plus condition steps that branch on a score.
 
 Next: [04 · AWS AI services](04-aws-ai-services.md)
+
+## Iteration 3 · additions from the kananinirav study notes
+
+- SageMaker covers data collection and preparation, building, training and tuning, deployment, and monitoring in one managed service.
+- JumpStart supports fine-tuning pre-trained and foundation models with your data.
+- Data Wrangler can balance datasets, which can help reduce bias before training.
+- Ground Truth and A2I can use the Mechanical Turk workforce for labelling and review.

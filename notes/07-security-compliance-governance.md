@@ -98,3 +98,58 @@ For managed AI services, AWS operates the infrastructure and the service; custom
 - **Generative AI governance:** acceptable-use policies, review processes, monitoring, and transparency about AI-generated content.
 
 Next: [08 · Exam tips and traps](08-exam-tips-and-traps.md)
+
+## Iteration 3 · additions from the kananinirav study notes
+
+### Shared responsibilities
+
+Besides AWS-only and customer-only duties, some controls are **shared**, such as patch management, configuration management, and security awareness and training (as presented in the reference).
+
+### Core AWS services often referenced
+
+| Service | Key point |
+|---|---|
+| IAM | Users, groups, roles and JSON policies; roles give temporary permissions to services |
+| Amazon S3 | Object storage for data, models and logs |
+| Amazon EC2 | Virtual servers; security groups act as firewalls |
+| AWS Lambda | Serverless functions, useful for rule-based automation |
+| VPC | Private network with public and private subnets |
+
+### Security service details
+
+- **Macie:** uses ML to discover and classify sensitive data in S3, such as PII, PHI, credentials and API keys.
+- **AWS Config:** records configurations and changes over time, evaluates compliance rules, can aggregate across Regions and accounts.
+- **Inspector:** scans EC2, container images in ECR and Lambda for package vulnerabilities (CVE database) and EC2 network reachability.
+- **CloudTrail:** records API calls (who, what, when, from where); enabled by default; logs can go to S3 or CloudWatch Logs. Check CloudTrail first to find who deleted a resource.
+- **Artifact:** **Reports** (download compliance documents such as ISO, PCI, SOC) and **Agreements** (review and accept agreements such as a BAA for HIPAA).
+- **Audit Manager:** automates evidence collection with prebuilt frameworks such as GDPR, HIPAA, PCI DSS, SOC 2 and CIS.
+- **Trusted Advisor:** recommendations for cost, performance, security, fault tolerance, service limits and operational excellence.
+- **VPC endpoints / PrivateLink:** private access to AWS services such as Bedrock; **S3 gateway endpoints** give private access to S3.
+
+### Secure data engineering
+
+- **Data quality:** completeness, accuracy, timeliness, consistency; profiling and monitoring.
+- **Privacy-enhancing techniques:** masking, obfuscation, encryption, tokenization.
+- **Access control:** role-based and fine-grained permissions, SSO, MFA, logging access, periodic reviews.
+- **Integrity:** backups and disaster recovery, lineage and audit trails.
+
+### Compliance
+
+- **Regulated workloads:** industries such as financial services, healthcare and aerospace with strict audit, archival or security requirements.
+- **AI compliance challenges:** complexity and opacity of models, dynamism as models are retrained, emergent capabilities, algorithmic and human bias, privacy violations, misinformation, and algorithm accountability.
+- **Standards and regulations:** examples include NIST, ISO, SOC, HIPAA, GDPR and PCI DSS; AI-specific rules include the EU AI Act.
+- **Model Cards:** standardised documentation of intended use, risk, training data sources, licences and known biases; helpful for audits.
+
+### Governance strategies
+
+- Governance board or committee with legal, compliance, privacy and AI experts; defined roles and escalation paths; policies across the AI lifecycle.
+- **Review cadence:** regular technical and non-technical reviews.
+- **Transparency standards**, team training, data governance roles (owners, stewards, custodians), data-sharing agreements.
+- **Data management concepts:** lifecycle, logging, residency, monitoring, retention.
+- **Data lineage:** source citation (including licences), documenting origin and preprocessing, data cataloguing.
+
+### MLOps
+
+MLOps extends DevOps to ML: version control of data, code and models; automation; continuous integration, delivery, retraining and monitoring.
+
+Related: [12 · GenAI challenges and risks](12-genai-challenges-and-risks.md) · [13 · Exam format and cloud basics](13-exam-format-and-cloud-basics.md)
