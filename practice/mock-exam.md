@@ -14,196 +14,196 @@ The answer key is in [mock-exam-answers.md](mock-exam-answers.md).
 A. Training  B. Inferencing  C. Labelling  D. Feature engineering
 
 **2.** Which data type is best described as rows and columns with a fixed schema?  
-A. Unstructured  B. Structured tabular  C. Audio  D. Image
+A. Structured tabular  B. Image  C. Unstructured  D. Audio
 
 **3.** Which learning type uses labelled data to predict a category?  
-A. Supervised classification  B. Clustering  C. Dimensionality reduction  D. Reinforcement learning
+A. Clustering  B. Reinforcement learning  C. Dimensionality reduction  D. Supervised classification
 
 **4.** Which algorithm is commonly associated with clustering?  
-A. K-means  B. Linear regression  C. Logistic regression  D. BERT
+A. Logistic regression  B. Linear regression  C. K-means  D. BERT
 
 **5.** Which model architecture uses self-attention and underlies modern LLMs?  
-A. Transformer  B. K-means  C. Decision tree  D. Linear learner
+A. Linear learner  B. Transformer  C. Decision tree  D. K-means
 
 **6.** A GAN consists of which two networks?  
-A. Encoder and decoder  B. Generator and discriminator  C. Actor and critic  D. Client and server
+A. Actor and critic  B. Encoder and decoder  C. Generator and discriminator  D. Client and server
 
 **7.** Which split is used for the final unbiased evaluation?  
-A. Training  B. Validation  C. Test  D. Augmented
+A. Test  B. Augmented  C. Validation  D. Training
 
 **8.** Which metric is the harmonic mean of precision and recall?  
-A. Accuracy  B. F1 score  C. AUC  D. MAE
+A. AUC  B. MAE  C. Accuracy  D. F1 score
 
 **9.** Precision answers which question?  
-A. Of the predicted positives, how many are correct?  B. Of actual positives, how many were found?  C. How many total predictions were correct?  D. How much variance is explained?
+A. Of the predicted positives, how many are correct?  B. How many total predictions were correct?  C. How much variance is explained?  D. Of actual positives, how many were found?
 
 **10.** Which is an ML anti-pattern?  
-A. Predicting churn from history  B. Calculating sales tax with a fixed formula using ML  C. Detecting anomalies  D. Classifying images
+A. Classifying images  B. Calculating sales tax with a fixed formula using ML  C. Predicting churn from history  D. Detecting anomalies
 
 **11. (Multiple response)** Which TWO are business metrics for ML?  
-A. Customer satisfaction  B. Return on investment  C. Gini impurity  D. Learning rate
+A. Customer satisfaction  B. Return on investment  C. Learning rate  D. Gini impurity
 
 **12.** Which SageMaker inference option suits unpredictable, intermittent traffic and can scale to zero?  
-A. Real-time  B. Serverless  C. Batch transform  D. Training job
+A. Training job  B. Batch transform  C. Real-time  D. Serverless
 
 **13. (Matching)** Match the SageMaker tool.  
 1. Data Wrangler  2. Feature Store  3. Model Registry  
 A. Store and share features  B. Visual data preparation  C. Catalog and version models
 
 **14.** Which is a characteristic of generative AI output?  
-A. Always identical for the same prompt  B. Can be non-deterministic  C. Always factually correct  D. Never creative
+A. Always factually correct  B. Never creative  C. Can be non-deterministic  D. Always identical for the same prompt
 
 **15.** What is a token?  
-A. A unit of text processed by a model  B. A password  C. A GPU  D. A database row
+A. A database row  B. A GPU  C. A unit of text processed by a model  D. A password
 
 **16.** A high temperature value generally produces:  
-A. More deterministic output  B. More diverse output  C. Lower cost  D. Shorter context window
+A. Shorter context window  B. Lower cost  C. More deterministic output  D. More diverse output
 
 **17.** Top-k limits:  
-A. The number of most probable tokens considered  B. The number of users  C. The context window  D. The number of models
+A. The number of models  B. The number of most probable tokens considered  C. The number of users  D. The context window
 
 **18. (Multiple response)** Which TWO affect prompt latency according to the course?  
-A. Model size  B. Number of output tokens  C. Temperature  D. Top-p
+A. Model size  B. Temperature  C. Top-p  D. Number of output tokens
 
 **19.** Which service gives API access to foundation models from multiple providers?  
-A. Amazon Bedrock  B. Amazon Textract  C. Amazon Kendra  D. AWS Config
+A. Amazon Bedrock  B. Amazon Kendra  C. AWS Config  D. Amazon Textract
 
 **20.** Which Bedrock feature provides managed RAG?  
-A. Knowledge Bases  B. Guardrails  C. Model evaluation  D. Playgrounds
+A. Knowledge Bases  B. Model evaluation  C. Guardrails  D. Playgrounds
 
 **21.** Which Bedrock feature helps block harmful content?  
-A. Guardrails  B. Agents  C. Provisioned throughput  D. Embeddings
+A. Provisioned throughput  B. Embeddings  C. Agents  D. Guardrails
 
 **22.** Which Amazon Q variant helps developers write and troubleshoot code?  
-A. Amazon Q Developer  B. Amazon Q Business  C. Amazon Q in QuickSight  D. Amazon Lex
+A. Amazon Lex  B. Amazon Q in QuickSight  C. Amazon Q Developer  D. Amazon Q Business
 
 **23.** Which service converts text to speech?  
-A. Amazon Polly  B. Amazon Transcribe  C. Amazon Translate  D. Amazon Comprehend
+A. Amazon Transcribe  B. Amazon Polly  C. Amazon Comprehend  D. Amazon Translate
 
 **24.** Which service extracts tables and forms from scanned documents?  
-A. Amazon Textract  B. Amazon Rekognition  C. Amazon Polly  D. Amazon Forecast
+A. Amazon Forecast  B. Amazon Polly  C. Amazon Rekognition  D. Amazon Textract
 
 **25.** Which service is designed for personalised recommendations?  
-A. Amazon Personalize  B. Amazon Forecast  C. Amazon Kendra  D. Amazon Macie
+A. Amazon Forecast  B. Amazon Personalize  C. Amazon Kendra  D. Amazon Macie
 
 **26.** Which service provides intelligent enterprise search with natural-language questions?  
-A. Amazon Kendra  B. Amazon Translate  C. AWS Artifact  D. Amazon Inspector
+A. Amazon Kendra  B. Amazon Inspector  C. Amazon Translate  D. AWS Artifact
 
 **27.** Which service detects online fraud with AutoML and no ML expertise?  
-A. Amazon Fraud Detector  B. Amazon Polly  C. AWS Glue  D. Amazon Lex
+A. Amazon Lex  B. Amazon Polly  C. Amazon Fraud Detector  D. AWS Glue
 
 **28. (Matching)** Match the service to the task.  
 1. Comprehend  2. Rekognition  3. Transcribe  4. Translate  
 A. Speech to text  B. Text sentiment and entities  C. Image and video analysis  D. Language translation
 
 **29.** Which Polly feature customises pronunciation of specific words such as brand names?  
-A. Lexicons  B. Recipes  C. Slots  D. Guardrails
+A. Slots  B. Lexicons  C. Recipes  D. Guardrails
 
 **30.** Which are components of an Amazon Lex bot?  
-A. Intents, utterances, slots  B. Buckets, keys, policies  C. Tables, rows, columns  D. Clusters, nodes, shards
+A. Intents, utterances, slots  B. Tables, rows, columns  C. Clusters, nodes, shards  D. Buckets, keys, policies
 
 **31.** What is a prompt?  
-A. Natural-language input asking a generative model to perform a task  B. A training dataset  C. A security key  D. A model weight
+A. A security key  B. A training dataset  C. A model weight  D. Natural-language input asking a generative model to perform a task
 
 **32.** Which technique includes a few examples in the prompt?  
-A. Few-shot  B. Zero-shot  C. Fine-tuning  D. Continued pre-training
+A. Zero-shot  B. Continued pre-training  C. Few-shot  D. Fine-tuning
 
 **33.** "Let's solve this step by step" indicates which technique?  
 A. Chain-of-thought  B. Negative prompting  C. One-shot  D. Distillation
 
 **34.** Which prompt component gives background such as the target audience?  
-A. Context  B. Output indicator  C. Negative prompt  D. Stop sequence
+A. Negative prompt  B. Context  C. Stop sequence  D. Output indicator
 
 **35.** A chatbot must answer from current internal policies without retraining. Best approach?  
-A. RAG  B. Increase temperature  C. Continued pre-training  D. Reduce max tokens
+A. Continued pre-training  B. Increase temperature  C. RAG  D. Reduce max tokens
 
 **36.** Which customisation uses labelled prompt–completion pairs to change model behaviour?  
-A. Fine-tuning  B. Zero-shot prompting  C. RAG  D. Embedding
+A. RAG  B. Zero-shot prompting  C. Embedding  D. Fine-tuning
 
 **37.** Which technique uses human rankings of outputs to align a model with preferences?  
 A. RLHF  B. K-means  C. PCA  D. One-hot encoding
 
 **38.** Which metric is commonly used to evaluate translation?  
-A. BLEU  B. ROUGE  C. RMSE  D. Silhouette
+A. RMSE  B. BLEU  C. Silhouette  D. ROUGE
 
 **39.** Which metric is commonly used for summarisation?  
-A. ROUGE  B. BLEU  C. Accuracy  D. MAE
+A. Accuracy  B. BLEU  C. ROUGE  D. MAE
 
 **40. (Multiple response)** Which TWO are design considerations for foundation model applications?  
-A. Latency requirements  B. Cost  C. Colour of the logo  D. Office location
+A. Office location  B. Latency requirements  C. Cost  D. Colour of the logo
 
 **41.** Which Bedrock pricing option is best for large offline batch inference at a discount?  
-A. Batch  B. Provisioned throughput  C. On-demand only  D. Free tier
+A. Provisioned throughput  B. Free tier  C. On-demand only  D. Batch
 
 **42. (Ordering)** Order the steps to improve a poor prompt response, starting with the simplest.  
 1. Consider fine-tuning  2. Clarify instructions and add context  3. Add few-shot examples
 
 **43.** Which vector store option suits graph data plus vector similarity?  
-A. Amazon Neptune Analytics  B. Amazon Polly  C. Amazon Translate  D. AWS Artifact
+A. Amazon Translate  B. Amazon Polly  C. Amazon Neptune Analytics  D. AWS Artifact
 
 **44.** Which statement about prompt templates is true?  
-A. They provide reusable prompt structures with variables  B. They retrain models  C. They encrypt prompts  D. They are only for images
+A. They are only for images  B. They provide reusable prompt structures with variables  C. They encrypt prompts  D. They retrain models
 
 **45.** Which evaluation approach uses people to judge response quality?  
-A. Human evaluation  B. Confusion matrix  C. Cross-validation  D. Hyperparameter tuning
+A. Cross-validation  B. Confusion matrix  C. Hyperparameter tuning  D. Human evaluation
 
 **46.** Which Bedrock feature lets a model plan steps and invoke APIs?  
-A. Agents  B. Guardrails  C. Model evaluation  D. Watermark detection
+A. Agents  B. Model evaluation  C. Watermark detection  D. Guardrails
 
 **47.** Which AWS service is used to label training data with human workers?  
-A. SageMaker Ground Truth  B. Amazon Polly  C. AWS Artifact  D. Amazon Translate
+A. Amazon Translate  B. SageMaker Ground Truth  C. AWS Artifact  D. Amazon Polly
 
 **48.** Which is a responsible AI dimension?  
-A. Fairness  B. Throughput  C. Packet size  D. Region count
+A. Throughput  B. Packet size  C. Fairness  D. Region count
 
 **49.** A loan model is trained only on previously approved loans. Which bias is this?  
-A. Selection bias  B. Measurement bias  C. No bias  D. Latency
+A. Latency  B. Measurement bias  C. No bias  D. Selection bias
 
 **50.** Which SageMaker feature detects bias and explains predictions?  
 A. SageMaker Clarify  B. SageMaker Canvas  C. SageMaker Pipelines  D. SageMaker Studio
 
 **51.** Which document records a model's intended use, risks and limitations?  
-A. SageMaker Model Card  B. IAM policy  C. CloudFormation stack  D. VPC route table
+A. CloudFormation stack  B. SageMaker Model Card  C. VPC route table  D. IAM policy
 
 **52.** Which values does Clarify use to explain feature contributions?  
-A. SHAP values  B. Port numbers  C. IP addresses  D. ARNs only
+A. SHAP values  B. IP addresses  C. ARNs only  D. Port numbers
 
 **53. (Multiple response)** Which TWO can reduce hallucinations?  
-A. Grounding with retrieved sources  B. Human review  C. Maximising temperature  D. Removing context
+A. Maximising temperature  B. Removing context  C. Grounding with retrieved sources  D. Human review
 
 **54.** Which service adds human review to ML predictions?  
-A. Amazon A2I  B. Amazon Forecast  C. AWS KMS  D. Amazon Translate
+A. AWS KMS  B. Amazon Forecast  C. Amazon A2I  D. Amazon Translate
 
 **55.** Model Monitor can track which type of drift related to fairness?  
-A. Bias drift  B. DNS drift  C. Clock drift  D. Currency drift
+A. Clock drift  B. Currency drift  C. DNS drift  D. Bias drift
 
 **56.** Which AWS documents explain intended use and limitations of AWS AI services for responsible AI?  
-A. AWS AI Service Cards  B. AWS Budgets  C. Route 53 records  D. EC2 user data
+A. AWS AI Service Cards  B. Route 53 records  C. EC2 user data  D. AWS Budgets
 
 **57.** Under the shared responsibility model, who secures customer data stored in S3?  
-A. The customer  B. AWS only  C. The model provider only  D. Nobody
+A. The model provider only  B. Nobody  C. The customer  D. AWS only
 
 **58.** Which service manages encryption keys?  
-A. AWS KMS  B. Amazon Polly  C. Amazon Lex  D. Amazon Kendra
+A. Amazon Polly  B. Amazon Kendra  C. Amazon Lex  D. AWS KMS
 
 **59.** Which service logs API calls for auditing?  
-A. AWS CloudTrail  B. Amazon Transcribe  C. Amazon Personalize  D. PartyRock
+A. PartyRock  B. AWS CloudTrail  C. Amazon Transcribe  D. Amazon Personalize
 
 **60.** Which service provides access to AWS compliance reports?  
 A. AWS Artifact  B. Amazon Rekognition  C. Amazon Forecast  D. Amazon Q Apps
 
 **61.** Which service discovers PII in S3?  
-A. Amazon Macie  B. Amazon Kendra  C. Amazon Translate  D. AWS Batch
+A. AWS Batch  B. Amazon Translate  C. Amazon Kendra  D. Amazon Macie
 
 **62.** Which attack manipulates a generative AI model through crafted input to bypass instructions?  
-A. Prompt injection  B. Overfitting  C. Underfitting  D. Normalisation
+A. Normalisation  B. Underfitting  C. Prompt injection  D. Overfitting
 
 **63. (Multiple response)** Which TWO support least-privilege access?  
-A. IAM policies granting only needed actions  B. SageMaker Role Manager personas  C. Sharing root credentials  D. Public buckets
+A. Public buckets  B. Sharing root credentials  C. SageMaker Role Manager personas  D. IAM policies granting only needed actions
 
 **64. (Matching)** Match the governance tool.  
 1. AWS Config  2. AWS Audit Manager  3. SageMaker ML Lineage Tracking  
 A. Collect audit evidence  B. Track resource configuration compliance  C. Record ML artifacts and lineage
 
 **65.** Which concept refers to where data is stored and processed geographically?  
-A. Data residency  B. Tokenization  C. Temperature  D. Recall
+A. Temperature  B. Data residency  C. Recall  D. Tokenization
