@@ -25,7 +25,7 @@ Study notes for the **AWS Certified AI Practitioner (AIF-C01)** exam, built from
 - [09 · Amazon Bedrock in depth](notes/09-amazon-bedrock.md): model choice, Knowledge Bases, Agents, Guardrails, evaluation, customisation, pricing (beyond the slides)
 - [10 · Vector stores and GenAI building blocks](notes/10-vector-stores-and-genai-building-blocks.md): tokens, embeddings, context windows, vector stores on AWS, GenAI metrics, cost/latency trade-offs (beyond the slides)
 - [11 · Cheat sheet and flashcards](notes/11-cheat-sheet.md): service ↔ use case, definitions, metric ↔ task, 20 flashcards
-- [Practice questions](practice/practice-questions.md): 125 original questions, each followed directly by its answer and explanation
+- [Practice questions](practice/practice-questions.md): 160 original questions, each followed directly by its answer and explanation
 - [Practice questions — round 2](practice/practice-questions-round2.md): 55 original questions, including multiple-response, ordering and matching items
 - [12 · GenAI challenges and risks](notes/12-genai-challenges-and-risks.md): toxicity, hallucinations, plagiarism, prompt misuse
 - [13 · Exam format and cloud basics](notes/13-exam-format-and-cloud-basics.md): question types, scoring, cloud models
@@ -96,3 +96,12 @@ References for iteration 6:
 - [AWS Artifact email notifications](https://aws.amazon.com/about-aws/whats-new/2023/08/aws-artifact-email-notifications/)
 - [Bedrock encryption of knowledge base resources](https://docs.aws.amazon.com/bedrock/latest/userguide/encryption-kb.html)
 - [Amazon Transcribe custom language models](https://docs.aws.amazon.com/transcribe/latest/dg/custom-language-models.html)
+
+## Iteration 7
+
+Added 35 original questions (Q126–Q160) to [practice questions](practice/practice-questions.md), using one more practice-question PDF supplied by Ron ("Set 4", 10 pages, 26 questions, CloudExpert Solutions bootcamp) as a topic and style guide. No question text from the PDF is reproduced. Each new question is followed directly by its answer and explanation. The file now has 160 questions. Short "Iteration 7 (from practice set 4)" additions were added to notes 09, 10 and 16, including one Mermaid diagram of offline and query-time steps in a RAG pipeline.
+
+References for iteration 7:
+
+- Practice-question PDF "Set 4" supplied by Ron for iteration 7 (CloudExpert Solutions AIF-C01 bootcamp). Used only as a guide to topics and style; the PDF is not committed.
+- [Bedrock encryption of custom models](https://docs.aws.amazon.com/bedrock/latest/userguide/encryption-custom-job.html) (fine-tuned models can replay fine-tuning data).
