@@ -12,6 +12,8 @@ Summarised in our own words from the kananinirav study notes (MIT license), whic
 | Unscored questions | 15 (not identified; used to evaluate future questions) |
 | Scoring | Scaled score 100–1,000; passing score 700 |
 | Scoring model | Compensatory: you only need to pass overall, not each domain |
+
+For registration, ID, retakes, accommodations and a study plan, see [17 · Study plan, hands-on labs and exam logistics](17-study-plan-labs-and-logistics.md#exam-logistics).
 | Guessing penalty | None; unanswered questions are scored as incorrect |
 | Target candidate | Up to 6 months of exposure to AI/ML on AWS; uses but does not necessarily build AI/ML solutions |
 

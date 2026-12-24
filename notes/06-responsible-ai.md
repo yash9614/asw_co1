@@ -23,7 +23,7 @@ Bias types and examples are in [01 · AI/ML fundamentals](01-ai-ml-fundamentals.
 - Use diverse, representative datasets.
 - Detect bias before training (data) and after training (model) with **SageMaker Clarify**.
 - Monitor bias drift in production with **SageMaker Model Monitor**.
-- Include humans in review with **SageMaker Ground Truth** or **Amazon A2I**.
+- Include humans in review with **SageMaker Ground Truth** or **Amazon A2I** (⚠️ A2I is no longer open to new customers).
 
 ## Transparency and explainability
 

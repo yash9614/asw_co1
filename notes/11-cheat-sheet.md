@@ -7,7 +7,7 @@ One page for last-minute revision.
 | Service | Use case |
 |---|---|
 | Amazon Bedrock | Build GenAI apps with foundation models via API |
-| Amazon Q Business | Employee assistant over company data, permission-aware |
+| Amazon Q Business ⚠️ | Employee assistant over company data, permission-aware |
 | Amazon Q Developer | Coding assistant |
 | Amazon SageMaker | Build, train, deploy custom ML models |
 | SageMaker JumpStart | Pre-trained and foundation models hub |
@@ -26,10 +26,10 @@ One page for last-minute revision.
 | Amazon Translate | Translation |
 | Amazon Lex | Conversational bots |
 | Amazon Personalize | Recommendations |
-| Amazon Forecast | Time-series forecasting |
-| Amazon Kendra | Enterprise search |
-| Amazon A2I | Human review |
-| Amazon Fraud Detector | Online fraud detection |
+| Amazon Forecast ⚠️ | Time-series forecasting (closed to new customers) |
+| Amazon Kendra ⚠️ | Enterprise search (closed to new customers) |
+| Amazon A2I ⚠️ | Human review (closed to new customers) |
+| Amazon Fraud Detector ⚠️ | Online fraud detection (closed to new customers since November 7, 2025) |
 | Amazon Macie | Sensitive data discovery in S3 |
 | AWS KMS | Encryption keys |
 | AWS CloudTrail | API audit logs |
@@ -90,7 +90,7 @@ One page for last-minute revision.
 | Step-by-step reasoning prompt? | Chain-of-thought |
 | What not to include? | Negative prompt |
 | Company documents, no retraining? | RAG / Knowledge Bases |
-| Employees asking about internal policies? | Amazon Q Business |
+| Employees asking about internal policies? | Amazon Q Business ⚠️ |
 | Custom pronunciation? | Polly lexicons |
 | Who spoke when? | Transcribe speaker diarization |
 | Low-confidence predictions to people? | Amazon A2I |
@@ -165,3 +165,21 @@ Practice: [round 1](../practice/practice-questions.md) · [round 2](../practice/
 | Email when new compliance reports appear | AWS Artifact notifications |
 | Bedrock cannot read SSE-KMS encrypted S3 data | Grant the Bedrock role permission to use the KMS key |
 | Private VPC to Bedrock without internet | AWS PrivateLink (VPC endpoint) |
+
+## Service availability (iteration 8)
+
+Some services taught in these notes are no longer open to new AWS customers. They can still appear as background or in older material, so learn what they do, but know their status. None of the services below is in the in-scope list of exam guide 1.2, except that Amazon Q appears in this repository as background. Status checked against AWS documentation on December 24, 2026.
+
+| Service | Status | Suggested alternative named by AWS | Source | In exam guide 1.2? |
+|---|---|---|---|---|
+| Amazon Fraud Detector | No longer open to new customers as of November 7, 2025 | Amazon SageMaker AI, AutoGluon, AWS WAF | [What is Amazon Fraud Detector?](https://docs.aws.amazon.com/frauddetector/latest/ug/what-is-frauddetector.html) | No |
+| Amazon Forecast | No longer available to new customers; existing customers can continue | (not stated on the page) | [What Is Amazon Forecast?](https://docs.aws.amazon.com/forecast/latest/dg/what-is-forecast.html) | No |
+| Amazon Kendra | Maintenance mode from June 30, 2026; no longer open to new customers from July 30, 2026 | Amazon Bedrock Knowledge Bases | [Amazon Kendra availability change](https://docs.aws.amazon.com/kendra/latest/dg/kendra-availability-change.html) | No |
+| Amazon SageMaker A2I | No longer open to new customers; existing customers can continue | (not stated on the page) | [Using Amazon Augmented AI for Human Review](https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html) | No |
+| Amazon Q Business | No longer open to new customers | Amazon Quick | [Amazon Q Business availability change](https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/qbusiness-availability-change.html) | No (Amazon Quick is listed) |
+| Amazon CodeGuru Reviewer | No new repository associations since November 7, 2025 | Amazon Q Developer code reviews, Amazon Inspector code scans | [Amazon CodeGuru Reviewer availability change](https://docs.aws.amazon.com/codeguru/latest/reviewer-ug/codeguru-reviewer-availability-change.html) | No |
+| Amazon CodeGuru Profiler | No availability notice found in its documentation | – | [What is Amazon CodeGuru Profiler?](https://docs.aws.amazon.com/codeguru/latest/profiler-ug/what-is-codeguru-profiler.html) | No |
+| Amazon DevOps Guru | No new customers beginning October 29, 2026; end of support September 30, 2027 | Amazon CloudWatch, Amazon DevOps Agent | [Amazon DevOps Guru end of support](https://docs.aws.amazon.com/devops-guru/latest/userguide/devops-guru-end-of-support.html) | No |
+| Amazon Elastic Inference | Discontinued | SageMaker | See [04 · Service status flags](04-aws-ai-services.md#service-status-flags) | No |
+
+Amazon Personalize is still in scope and its documentation shows no new-customer restriction.

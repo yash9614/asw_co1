@@ -26,11 +26,11 @@ B. A rule-based Lambda function
 C. Asynchronous inference  
 D. Real-time inference
 
-**4.** Which statements correctly compare AI, ML, deep learning, generative AI and agentic AI? (Select TWO)  
+**4.** Which statements correctly compare AI, ML, deep learning, generative AI and agentic AI? (Select TWO.)  
 A. Deep learning uses multi-layer neural networks  
 B. Agentic AI never uses generative models  
 C. ML is a subset of AI that learns patterns from data  
-D. Generative AI is a type of unsupervised clustering only  
+D. Generative AI is only a type of unsupervised clustering  
 E. Deep learning is broader than AI
 
 **5.** A retailer wants to group customers with similar buying behaviour, and no labels exist. Which technique fits?  
@@ -75,7 +75,7 @@ B. RMSE
 C. Recall  
 D. R-squared
 
-**12.** Which of the following are business metrics for evaluating an ML solution? (Select TWO)  
+**12.** Which of the following are business metrics for evaluating an ML solution? (Select TWO.)  
 A. Cost per user  
 B. F1 score  
 C. Precision  
@@ -114,7 +114,7 @@ B. It is an open standard for connecting AI models and agents to external tools 
 C. It is a type of neural network layer  
 D. It compresses model weights
 
-**18.** Which of the following are foundational agentic AI concepts named in the exam guide? (Select THREE)  
+**18.** Which of the following are foundational agentic AI concepts named in the exam guide? (Select THREE.)  
 A. Tool usage  
 B. Memory management  
 C. Min-max scaling  
@@ -146,24 +146,24 @@ C. Recall
 D. BLEU
 
 **23.** A company wants to build a custom generative AI application using foundation models through an API, without managing infrastructure. Which service fits best?  
-A. Amazon EC2 bare metal  
-B. AWS Backup  
+A. Amazon EC2 with self-managed model hosting  
+B. Amazon SageMaker AI training jobs from scratch  
 C. Amazon Route 53  
 D. Amazon Bedrock
 
 **24.** Which service is an agentic platform for deploying and operating AI agents securely at scale, working with any framework and foundation model?  
-A. AWS Budgets  
+A. Amazon SageMaker AI Pipelines  
 B. Amazon Bedrock AgentCore  
-C. Amazon Polly  
-D. Amazon S3 Glacier
+C. Amazon Q Developer  
+D. AWS Step Functions
 
 **25.** Which is an open-source SDK for building AI agents, listed under Developer Tools in the exam guide?  
-A. Amazon Macie  
-B. AWS Config  
+A. Kiro  
+B. Amazon Bedrock Agents  
 C. Strands Agents  
-D. AWS Artifact
+D. Amazon Q Developer
 
-**26.** Which of the following are advantages of using AWS generative AI services? (Select TWO)  
+**26.** Which of the following are advantages of using AWS generative AI services? (Select TWO.)  
 A. No need for any security controls  
 B. Faster time to market  
 C. Lower barrier to entry  
@@ -183,10 +183,10 @@ C. Amazon Kendra
 D. Amazon Quick
 
 **29.** Which AI-powered assistant for work automates tasks, analyses data, builds apps and conducts research through natural-language chat, and evolved from Amazon QuickSight?  
-A. Amazon Textract  
+A. Amazon Q Developer  
 B. Amazon Quick  
-C. Amazon Translate  
-D. AWS Glue
+C. Amazon Bedrock  
+D. AWS Transform
 
 ## Domain 3 · Applications of Foundation Models (questions 30–47)
 
@@ -220,11 +220,11 @@ B. Retrieval Augmented Generation (RAG)
 C. Fine-tuning  
 D. Pre-training
 
-**35.** Which AWS services are named in the exam guide as options for storing embeddings in vector databases? (Select TWO)  
-A. Amazon GuardDuty  
-B. Amazon Route 53  
+**35.** Which AWS services are named in the exam guide as options for storing embeddings in vector databases? (Select TWO.)  
+A. Amazon DynamoDB  
+B. Amazon ElastiCache  
 C. Amazon Aurora  
-D. AWS Backup  
+D. Amazon Redshift  
 E. Amazon OpenSearch Service
 
 **36.** Which feature of Amazon Bedrock lets teams create reusable prompts with variables, compare variants and save versions?  
@@ -319,7 +319,7 @@ B. Underfitting
 C. Cold start  
 D. Data drift
 
-**51.** Which dataset characteristics support responsible AI? (Select TWO)  
+**51.** Which dataset characteristics support responsible AI? (Select TWO.)  
 A. Diverse data  
 B. Unreviewed labels of unknown quality  
 C. Balanced representation of groups  
@@ -333,9 +333,9 @@ C. Batch transform
 D. Prompt caching
 
 **53.** Which AWS tool documents a model's intended use, training data, evaluation results and limitations to support transparency?  
-A. AWS Budgets  
-B. Amazon Polly  
-C. Amazon Translate  
+A. AWS AI Service Cards  
+B. Amazon SageMaker Clarify  
+C. Amazon SageMaker Model Dashboard  
 D. Amazon SageMaker Model Cards
 
 **54.** Why might a company limit how much detail it reveals about a model's safety rules?  
@@ -360,14 +360,14 @@ D. Provisioned throughput
 
 **57.** Which AgentCore capability manages identity, access and authentication for AI agents?  
 A. Amazon Bedrock AgentCore Identity  
-B. Amazon S3 Glacier  
-C. Amazon Polly  
-D. AWS Cost Explorer
+B. AWS Artifact  
+C. Amazon Inspector  
+D. AWS Trusted Advisor
 
 **58.** Which AgentCore capability enforces deterministic, fine-grained rules about which actions or tools an agent may use?  
-A. Amazon Rekognition  
-B. Amazon Quick Sight  
-C. AWS Glue DataBrew  
+A. AgentCore Identity  
+B. AgentCore Gateway  
+C. Amazon Bedrock Guardrails  
 D. Policy in AgentCore
 
 **59.** Which practice records where training data came from, including licences?  
@@ -378,11 +378,11 @@ D. Prompt caching
 
 **60.** Which AWS service discovers sensitive data such as personally identifiable information in Amazon S3?  
 A. Amazon Macie  
-B. Amazon Polly  
-C. AWS Lambda  
-D. Amazon Lex
+B. Amazon Comprehend PII detection  
+C. Amazon Inspector  
+D. AWS Config
 
-**61.** Which of the following help detect or reduce hallucinations? (Select TWO)  
+**61.** Which of the following help detect or reduce hallucinations? (Select TWO.)  
 A. Validating outputs against trusted sources  
 B. Grounding answers with RAG  
 C. Raising temperature to maximum  
@@ -408,7 +408,7 @@ C. Scope 3: Pre-trained models
 D. Scope 5
 
 **65.** Which AWS service lets you download compliance reports such as SOC and ISO reports?  
-A. Amazon Kendra  
-B. Amazon Personalize  
-C. Amazon Transcribe  
+A. AWS Audit Manager  
+B. AWS Config  
+C. AWS CloudTrail  
 D. AWS Artifact
