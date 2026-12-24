@@ -14,81 +14,81 @@ Original questions on topics added from the kananinirav study notes: ML project 
 ## AI and ML fundamentals
 
 **T1.** A supermarket wants to find which products are frequently bought together. Which technique fits?  
-A. Association rule learning  B. Linear regression  C. Reinforcement learning  D. Image classification
+A. Image classification  B. Linear regression  C. Reinforcement learning  D. Association rule learning
 
 **T2.** Which algorithm is classically associated with association rule learning?  
-A. Apriori  B. DeepAR  C. ResNet  D. BERT
+A. Apriori  B. ResNet  C. BERT  D. DeepAR
 
 **T3.** Which hyperparameter controls the step size when updating model weights?  
-A. Learning rate  B. Epoch count only  C. Batch output  D. Number of classes
+A. Epoch count only  B. Learning rate  C. Batch output  D. Number of classes
 
 **T4.** Training for too many epochs most commonly leads to:  
-A. Overfitting  B. Underfitting  C. Lower data quality  D. Data leakage from the test set
+A. Underfitting  B. Lower data quality  C. Overfitting  D. Data leakage from the test set
 
 **T5. (Multiple response)** Which TWO can help reduce overfitting?  
 A. Early stopping  B. Training longer on the same small dataset  C. More diverse training data  D. Removing the validation set
 
 **T6.** Which tuning method tries every combination of hyperparameter values?  
-A. Grid search  B. Random search  C. Early stopping  D. Data augmentation
+A. Grid search  B. Data augmentation  C. Random search  D. Early stopping
 
 **T7. (Ordering)** Put these ML project phases in order.  
 1. Deployment  2. Define business goals  3. Model development  4. Data processing  5. Monitoring
 
 **T8.** RLHF mainly helps to:  
-A. Align model outputs with human preferences  B. Compress images  C. Encrypt training data  D. Replace all labelled data
+A. Compress images  B. Encrypt training data  C. Replace all labelled data  D. Align model outputs with human preferences
 
 ## AWS AI services
 
 **T9.** A media company wants Rekognition to detect its own product logos. Which feature fits?  
-A. Rekognition Custom Labels  B. Amazon Polly lexicons  C. Amazon Translate custom terminology  D. Amazon Kendra incremental learning
+A. Amazon Kendra incremental learning  B. Rekognition Custom Labels  C. Amazon Polly lexicons  D. Amazon Translate custom terminology
 
 **T10.** Which service can detect protected health information (PHI) in clinical text?  
-A. Amazon Comprehend Medical  B. Amazon Polly  C. Amazon Forecast  D. Amazon Personalize
+A. Amazon Polly  B. Amazon Forecast  C. Amazon Comprehend Medical  D. Amazon Personalize
 
 **T11.** Which Transcribe feature detects toxic content using tone, pitch and transcribed words?  
-A. Toxicity detection  B. Channel identification  C. Speech marks  D. Custom Labels
+A. Custom Labels  B. Speech marks  C. Channel identification  D. Toxicity detection
 
 **T12.** What is the difference between a Transcribe custom vocabulary and a custom language model?  
-A. Vocabulary adds specific words; custom language model adds domain context  B. They are identical  C. Vocabulary is for images  D. Custom language models only work for translation
+A. Custom language models only work for translation  B. Vocabulary is for images  C. Vocabulary adds specific words; custom language model adds domain context  D. They are identical
 
 **T13.** Which Polly feature provides timing information for words to support lip-syncing?  
-A. Speech marks  B. Lexicons  C. Recipes  D. Slots
+A. Lexicons  B. Speech marks  C. Recipes  D. Slots
 
 **T14.** Which Kendra capability uses user feedback to promote preferred results?  
-A. Incremental learning  B. Speaker diarization  C. Speech marks  D. Custom Labels
+A. Incremental learning  B. Speech marks  C. Custom Labels  D. Speaker diarization
 
 **T15.** Which service provides a crowdsourced workforce for human intelligence tasks such as labelling images?  
-A. Amazon Mechanical Turk  B. Amazon Macie  C. AWS Artifact  D. Amazon Kendra
+A. Amazon Macie  B. Amazon Mechanical Turk  C. Amazon Kendra  D. AWS Artifact
 
 **T16. (Matching)** Match the hardware to its main purpose.  
 1. AWS Trainium  2. AWS Inferentia  3. Amazon Mechanical Turk  
 A. Low-cost, high-throughput inference  B. Training deep learning models  C. Human task marketplace
 
 **T17.** A2I sends which predictions to human reviewers?  
-A. Low-confidence predictions  B. All predictions always  C. Only high-confidence predictions  D. None
+A. All predictions always  B. None  C. Low-confidence predictions  D. Only high-confidence predictions
 
 ## Generative AI and foundation models
 
 **T18.** An LLM gives outdated answers about recent events because of its:  
-A. Knowledge cutoff  B. Batch size  C. Speech marks  D. Lexicon
+A. Lexicon  B. Batch size  C. Speech marks  D. Knowledge cutoff
 
 **T19.** Which fine-tuning type uses unlabelled domain text?  
-A. Continued pre-training  B. Instruction-based fine-tuning  C. Zero-shot prompting  D. RAG
+A. Continued pre-training  B. Zero-shot prompting  C. Instruction-based fine-tuning  D. RAG
 
 **T20.** Instruction-based fine-tuning data consists of:  
-A. Prompt–completion pairs  B. Only images  C. Unlabelled text only  D. IAM policies
+A. Prompt–completion pairs  B. IAM policies  C. Only images  D. Unlabelled text only
 
 **T21.** Fine-tuning is a form of:  
-A. Transfer learning  B. Clustering  C. Tokenization  D. Encryption
+A. Clustering  B. Encryption  C. Tokenization  D. Transfer learning
 
 **T22.** In Bedrock automatic model evaluation, what compares model answers with benchmark answers?  
-A. Metrics or a judge model  B. A human only  C. Amazon Polly  D. AWS Config
+A. AWS Config  B. Metrics or a judge model  C. A human only  D. Amazon Polly
 
 **T23.** Which Bedrock feature records model inputs and outputs for monitoring?  
-A. Model invocation logging  B. Speech marks  C. Custom Labels  D. Recipes
+A. Recipes  B. Custom Labels  C. Model invocation logging  D. Speech marks
 
 **T24.** Which Bedrock feature checks whether an image was generated by Amazon Titan Image Generator?  
-A. Watermark detection  B. Model Registry  C. Feature Store  D. Lexicon
+A. Watermark detection  B. Feature Store  C. Model Registry  D. Lexicon
 
 **T25. (Multiple response)** Which TWO do NOT affect Bedrock pricing?  
 A. Temperature  B. Number of input tokens  C. Top-p  D. Chosen model
@@ -98,27 +98,27 @@ A. Temperature  B. Number of input tokens  C. Top-p  D. Chosen model
 A. Need consistent output format  B. Need external or current information  C. Quick task relying on model knowledge  D. Complex multi-step reasoning
 
 **T27.** Which prompt attack is also described as making the model ignore the prompt template?  
-A. Prompt injection  B. Overfitting  C. Data drift  D. Tokenization
+A. Data drift  B. Tokenization  C. Prompt injection  D. Overfitting
 
 ## Responsible AI, security and governance
 
 **T28.** Which term describes how easily a person can directly understand a model's decision process?  
-A. Interpretability  B. Latency  C. Throughput  D. Residency
+A. Throughput  B. Interpretability  C. Residency  D. Latency
 
 **T29.** Which model type is generally highly interpretable?  
-A. Decision tree  B. Deep neural network  C. Large ensemble  D. LLM
+A. Large ensemble  B. LLM  C. Deep neural network  D. Decision tree
 
 **T30.** Which plot shows how one feature affects predictions while others are held constant?  
-A. Partial dependence plot  B. Confusion matrix  C. ROC curve  D. Histogram
+A. ROC curve  B. Histogram  C. Partial dependence plot  D. Confusion matrix
 
 **T31.** Which service lets you download AWS compliance reports such as SOC or ISO?  
-A. AWS Artifact  B. Amazon Inspector  C. Amazon Macie  D. Amazon Polly
+A. AWS Artifact  B. Amazon Inspector  C. Amazon Polly  D. Amazon Macie
 
 **T32.** Which service scans EC2, container images and Lambda for software vulnerabilities?  
-A. Amazon Inspector  B. AWS Artifact  C. Amazon Kendra  D. Amazon Translate
+A. Amazon Translate  B. Amazon Inspector  C. AWS Artifact  D. Amazon Kendra
 
 **T33.** A resource was deleted and you need to find who did it. Which service do you check first?  
-A. AWS CloudTrail  B. Amazon Polly  C. Amazon Personalize  D. Amazon Forecast
+A. Amazon Forecast  B. Amazon Personalize  C. Amazon Polly  D. AWS CloudTrail
 
 **T34. (Multiple response)** Which TWO are examples of prompt misuse risks?  
 A. Jailbreaking  B. Prompt leaking  C. Min-max scaling  D. One-hot encoding
@@ -128,15 +128,15 @@ A. Jailbreaking  B. Prompt leaking  C. Min-max scaling  D. One-hot encoding
 A. Bypassing model safety constraints  B. Injecting malicious data into training data  C. Confident but false output
 
 **T36.** Which data lineage element records licences and terms of use of datasets?  
-A. Source citation  B. Temperature  C. Speech marks  D. Slot filling
+A. Temperature  B. Source citation  C. Slot filling  D. Speech marks
 
 ## Exam format and cloud basics
 
 **T37.** How is the AIF-C01 exam scored overall?  
-A. Compensatory scaled score; pass overall  B. Must pass every domain separately  C. Negative marking for wrong answers  D. Pass/fail per question type
+A. Pass/fail per question type  B. Must pass every domain separately  C. Negative marking for wrong answers  D. Compensatory scaled score; pass overall
 
 **T38.** Which cloud characteristic means resources can scale up or down quickly?  
-A. Rapid elasticity  B. Measured service  C. Resource pooling  D. Broad network access
+A. Measured service  B. Broad network access  C. Rapid elasticity  D. Resource pooling
 
 **T39. (Matching)** Match the cloud service model.  
 1. IaaS  2. PaaS  3. SaaS  
@@ -147,13 +147,13 @@ A. Use a finished application  B. Virtual servers such as EC2  C. Platform to de
 *Scenario:* A healthcare company wants an internal assistant that answers staff questions using frequently updated clinical guidelines stored in Amazon S3. Answers must cite sources. The assistant must not reveal patient identifiers, and low-confidence or sensitive answers should be reviewed by clinicians. The company also needs records of who accessed the system.
 
 **T40.** Which approach best keeps answers current without retraining?  
-A. RAG with a Bedrock knowledge base  B. Continued pre-training every day  C. Raising temperature  D. Batch transform
+A. RAG with a Bedrock knowledge base  B. Raising temperature  C. Batch transform  D. Continued pre-training every day
 
 **T41. (Multiple response)** Which TWO help prevent exposure of patient identifiers?  
 A. Guardrails sensitive information filters  B. Amazon Comprehend Medical PHI detection  C. Increasing top-k  D. Removing logging
 
 **T42.** Which service records API activity for access auditing?  
-A. AWS CloudTrail  B. Amazon Polly  C. Amazon Personalize  D. Amazon Forecast
+A. Amazon Forecast  B. AWS CloudTrail  C. Amazon Personalize  D. Amazon Polly
 
 ---
 
@@ -161,47 +161,47 @@ A. AWS CloudTrail  B. Amazon Polly  C. Amazon Personalize  D. Amazon Forecast
 
 | Q | Answer | Explanation |
 |---|---|---|
-| T1 | A | Association rules find items that occur together. [01](../notes/01-ai-ml-fundamentals.md) |
+| T1 | D | Association rules find items that occur together. [01](../notes/01-ai-ml-fundamentals.md) |
 | T2 | A | Apriori. |
-| T3 | A | Learning rate is the step size. |
-| T4 | A | Too many epochs can overfit. |
+| T3 | B | Learning rate is the step size. |
+| T4 | C | Too many epochs can overfit. |
 | T5 | A, C | Early stopping and more diverse data reduce overfitting. |
 | T6 | A | Grid search is exhaustive. |
 | T7 | 2 → 4 → 3 → 1 → 5 | Goals, data, modelling, deployment, monitoring. |
-| T8 | A | RLHF aligns outputs with human feedback. |
-| T9 | A | Custom Labels trains on your own images. [04](../notes/04-aws-ai-services.md) |
-| T10 | A | Comprehend Medical detects PHI. |
-| T11 | A | Transcribe toxicity detection. |
-| T12 | A | Words vs context. |
-| T13 | A | Speech marks give timing. |
+| T8 | D | RLHF aligns outputs with human feedback. |
+| T9 | B | Custom Labels trains on your own images. [04](../notes/04-aws-ai-services.md) |
+| T10 | C | Comprehend Medical detects PHI. |
+| T11 | D | Transcribe toxicity detection. |
+| T12 | C | Words vs context. |
+| T13 | B | Speech marks give timing. |
 | T14 | A | Incremental learning. |
-| T15 | A | Mechanical Turk. |
+| T15 | B | Mechanical Turk. |
 | T16 | 1-B, 2-A, 3-C | Hardware and workforce. |
-| T17 | A | Low-confidence predictions go to review. |
-| T18 | A | Knowledge cutoff. [02](../notes/02-generative-ai-fundamentals.md) |
+| T17 | C | Low-confidence predictions go to review. |
+| T18 | D | Knowledge cutoff. [02](../notes/02-generative-ai-fundamentals.md) |
 | T19 | A | Continued pre-training uses unlabelled data. [09](../notes/09-amazon-bedrock.md) |
 | T20 | A | Prompt–completion pairs. |
-| T21 | A | Fine-tuning is transfer learning. |
-| T22 | A | Automatic evaluation uses metrics or a judge model. |
-| T23 | A | Invocation logging. |
+| T21 | D | Fine-tuning is transfer learning. |
+| T22 | B | Automatic evaluation uses metrics or a judge model. |
+| T23 | C | Invocation logging. |
 | T24 | A | Watermark detection. |
 | T25 | A, C | Sampling parameters change behaviour, not price. |
 | T26 | 1-C, 2-A, 3-D, 4-B | Technique selection. [05](../notes/05-foundation-model-applications.md) |
-| T27 | A | Prompt injection. [12](../notes/12-genai-challenges-and-risks.md) |
-| T28 | A | Interpretability. [06](../notes/06-responsible-ai.md) |
-| T29 | A | Decision trees. |
-| T30 | A | Partial dependence plot. |
+| T27 | C | Prompt injection. [12](../notes/12-genai-challenges-and-risks.md) |
+| T28 | B | Interpretability. [06](../notes/06-responsible-ai.md) |
+| T29 | D | Decision trees. |
+| T30 | C | Partial dependence plot. |
 | T31 | A | Artifact reports. [07](../notes/07-security-compliance-governance.md) |
-| T32 | A | Inspector. |
-| T33 | A | CloudTrail. |
+| T32 | B | Inspector. |
+| T33 | D | CloudTrail. |
 | T34 | A, B | Jailbreaking and prompt leaking. |
 | T35 | 1-B, 2-A, 3-C | Risk definitions. |
-| T36 | A | Source citation. |
-| T37 | A | Compensatory scoring. [13](../notes/13-exam-format-and-cloud-basics.md) |
-| T38 | A | Rapid elasticity. |
+| T36 | B | Source citation. |
+| T37 | D | Compensatory scoring. [13](../notes/13-exam-format-and-cloud-basics.md) |
+| T38 | C | Rapid elasticity. |
 | T39 | 1-B, 2-C, 3-A | Service models. |
 | T40 | A | RAG updates with documents and supports citations. |
 | T41 | A, B | Guardrails filters and Comprehend Medical PHI detection. |
-| T42 | A | CloudTrail. |
+| T42 | B | CloudTrail. |
 
 Previous: [round 2](practice-questions-round2.md) · [mock exam](mock-exam.md)
