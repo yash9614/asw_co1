@@ -1,0 +1,112 @@
+# 02 · Fundamentals of Generative AI (Domain 2, 24%)
+
+Covers task statements 2.1 (basic generative AI concepts), 2.2 (capabilities and limitations) and 2.3 (AWS infrastructure and technologies for generative AI). Sources: PDF 1 (transformers, diffusion, GANs, services overview), PDF 4 (prompt performance, Amazon Q). Sections marked *General AWS knowledge* fill gaps the PDFs do not cover.
+
+## Core concepts
+
+| Concept | Meaning |
+|---|---|
+| Generative AI | AI that creates new content (text, images, audio, video, code) |
+| Foundation model (FM) | A large model pre-trained on broad data that can be adapted to many tasks |
+| LLM | A foundation model specialised in language |
+| Token | A piece of text (word or sub-word) processed by the model |
+| Embedding | A numeric vector representing a token or document; similar meanings are close in vector space |
+| Context window | The maximum number of tokens a model can consider at once |
+| Multimodal model | Handles more than one data type, such as text and images |
+| Hallucination | Plausible-sounding but incorrect or invented output |
+| Non-determinism | The same prompt can produce different outputs because the next token is sampled from a probability distribution |
+
+## How LLMs generate text
+
+1. The prompt is split into tokens and turned into embeddings.
+2. Transformer layers with self-attention relate tokens to each other.
+3. The model outputs probabilities for the next token.
+4. A token is chosen (influenced by temperature, top-p and top-k), appended, and the process repeats.
+
+Because tokens are sampled, outputs are **non-deterministic** unless randomness is reduced.
+
+## Capabilities and limitations
+
+| Capabilities | Limitations and risks |
+|---|---|
+| Content generation, summarisation, translation, question answering | Hallucinations and factual errors |
+| Code generation and explanation | Non-deterministic output |
+| Chatbots and virtual assistants | Knowledge limited by training data and context |
+| Personalisation and recommendations | Bias inherited from training data |
+| Search and knowledge retrieval | Cost and latency of large models |
+| Image, audio and video generation | Copyright, privacy and safety concerns |
+
+Choosing generative AI makes sense when the task needs flexible language understanding or content creation; rule-based automation is better for fixed, deterministic logic.
+
+## Inference parameters
+
+| Parameter | Low value | High value |
+|---|---|---|
+| Temperature | ~0.2: more deterministic and focused | ~1.0: more diverse and unpredictable |
+| Top-p (nucleus sampling) | ~0.1: only the most probable tokens | ~0.9: wider set of tokens, more varied |
+| Top-k | ~10: top 10 tokens | ~250: many candidate tokens |
+| Max length | Short responses | Longer responses |
+| Stop sequences | Tell the model when to stop generating | — |
+
+**System prompts** are predefined instructions that set context or behaviour, for example "You are an expert in machine learning."
+
+**Latency** is the time to generate a response. It is influenced by model size and complexity, model type, number of input tokens and number of output tokens. The slides note that temperature, top-p and top-k do not affect latency.
+
+## AWS generative AI services
+
+| Service | What it is | Typical use |
+|---|---|---|
+| Amazon Bedrock | Fully managed service to build and scale generative AI applications using foundation models from Amazon and third-party providers through an API | Chatbots, summarisation, RAG, agents |
+| Amazon Q Business | Generative AI assistant for enterprises that answers questions from company data with citations, respecting user permissions | HR, IT help desk, sales support |
+| Amazon Q Developer | Assistant for developers: code completion, error fixes, refactoring, documentation, AWS questions | Software development |
+| Amazon Q in QuickSight | Natural-language questions, visuals and summaries in BI dashboards | Business intelligence |
+| Amazon SageMaker JumpStart | Hub of foundation models, built-in algorithms and prebuilt solutions that can be deployed and fine-tuned | Custom ML and FM deployment |
+| PartyRock | No-code playground for building generative AI apps | Learning and prototyping |
+
+### Amazon Bedrock features (from the slides and general AWS knowledge)
+
+- Model catalog with models from multiple providers; playgrounds for chat/text, image and video.
+- Prompt management and prompt templates.
+- **Guardrails** to filter harmful content and block denied topics.
+- Watermark detection for generated images (shown in the console screenshots).
+- *General AWS knowledge:* knowledge bases for RAG, agents, model evaluation, fine-tuning and continued pre-training, and provisioned throughput.
+
+### Amazon Q Business
+
+- Connects to 40+ managed data source connectors (Amazon S3, RDS, Aurora, and external sources such as SharePoint, Slack, Google Drive) and supports custom connectors.
+- 50+ plugins for third-party apps such as Jira, ServiceNow and Salesforce.
+- **Personalised responses** based on the user's profile and permissions: users only get answers from content they can access.
+- User management through **IAM Identity Center**, which can federate external identity providers via SAML or OpenID Connect.
+- **CloudTrail** integration for audit trails.
+- **Admin controls (guardrails):** global controls (for all users, e.g. file upload, personalisation) and topic-level controls (e.g. handle HR topics differently from IT).
+- **Amazon Q Apps:** create generative AI apps from natural-language prompts without code.
+
+### Amazon Q Developer
+
+- Answers questions about AWS documentation and resources in your account.
+- Code completion, error detection and fixes, refactoring, examples, architecture advice.
+- Integrates with IDEs such as VS Code, Visual Studio and JetBrains, and with the AWS console and CLI.
+- Data encrypted in transit and at rest; access controlled with IAM.
+- Free tier with limits, and a Pro tier (the slides show 19 USD per month — check current pricing).
+
+## Choosing an approach (*General AWS knowledge*)
+
+```mermaid
+flowchart TD
+    Q[What does the business need?] --> A{Ready-made assistant?}
+    A -->|Employees asking about company data| QB[Amazon Q Business]
+    A -->|Help writing code| QD[Amazon Q Developer]
+    A -->|No| B{Build a custom GenAI app?}
+    B -->|Yes, via API, minimal infrastructure| BR[Amazon Bedrock]
+    B -->|Need full control over model training and hosting| SM[SageMaker JumpStart / SageMaker]
+    B -->|No-code experiment| PR[PartyRock]
+```
+
+## Pricing models (*General AWS knowledge*)
+
+- **On-demand:** pay per input and output token (or per image); good for variable workloads.
+- **Batch:** discounted price for large asynchronous jobs.
+- **Provisioned throughput:** reserved model capacity for consistent, high-volume workloads or custom models.
+- Cost drivers: model choice, token counts, customisation, and throughput commitments.
+
+Next: [03 · Amazon SageMaker](03-sagemaker.md)

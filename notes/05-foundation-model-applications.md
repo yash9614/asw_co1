@@ -1,0 +1,103 @@
+# 05 · Applications of Foundation Models (Domain 3, 28%)
+
+The largest exam domain. Task statements: 3.1 design considerations for FM applications, 3.2 prompt engineering techniques, 3.3 training and fine-tuning, 3.4 evaluating FM performance. Source: PDF 4 (prompt engineering and optimisation). Training, fine-tuning, RAG and evaluation are only lightly covered by the PDFs, so those sections are marked *General AWS knowledge*.
+
+## Design considerations (3.1)
+
+| Consideration | Questions to ask |
+|---|---|
+| Model selection | Does the task need text, images or multimodal input? What accuracy, context length, language support? |
+| Cost | Token volume, model size, on-demand vs provisioned throughput |
+| Latency | Interactive chat needs low latency; batch summarisation can tolerate more |
+| Customisation | Is prompting enough, or is RAG or fine-tuning needed? |
+| Safety | Guardrails, content filtering, sensitive data handling |
+| Output control | Temperature, top-p, top-k, max length, stop sequences (see [02](02-generative-ai-fundamentals.md)) |
+
+## Prompt engineering (3.2)
+
+A **prompt** is natural-language text that asks a generative AI model to perform a task. **Prompt engineering** is designing prompts to get better outputs.
+
+**Prompt components**
+
+| Component | Purpose | Example |
+|---|---|---|
+| Instruction | What to do | "Explain the concept of supervised learning" |
+| Context | Background or audience | "I am a high school teacher teaching 10th grade students" |
+| Input data (optional) | Content to work on | A review to classify |
+| Output indicator | Desired format or constraints | "Answer in three bullet points" |
+| Negative prompt | What to avoid | "Do not include technical jargon or formulas" |
+
+**Techniques**
+
+| Technique | Description | Best for |
+|---|---|---|
+| Zero-shot | No examples; relies on pre-trained knowledge | Simple tasks: translation, summaries, factual questions |
+| One-shot (single-shot) | One example | Showing the expected format |
+| Few-shot | A few examples | Tasks needing a specific format, style or context |
+| Chain-of-thought | Ask the model to reason step by step | Logic, maths and multi-step problems |
+| Negative prompting | Tell the model what not to include | Content filtering, simplifying explanations, bias mitigation, customer service |
+| System prompt | Set role or behaviour | Consistent assistant persona |
+| Prompt templates | Reusable prompt structures with variables | Consistency, efficiency, scalability |
+
+> Exam tip: phrases like "think step by step" or "break down the reasoning" indicate chain-of-thought prompting.
+
+```mermaid
+flowchart TD
+    S[Start with a clear instruction and context] --> Z{Output good?}
+    Z -->|Yes| D[Done]
+    Z -->|Format or style wrong| F[Add few-shot examples]
+    Z -->|Reasoning errors| C[Use chain-of-thought]
+    Z -->|Unwanted content| N[Add negative prompt or guardrails]
+    Z -->|Missing company knowledge| R[Add RAG / knowledge base]
+    F --> Z
+    C --> Z
+    N --> Z
+```
+
+## Customisation options (*General AWS knowledge*)
+
+| Approach | Changes the model? | Data needed | Cost and effort | Use when |
+|---|---|---|---|---|
+| Prompt engineering | No | None | Lowest | Task can be solved with instructions and examples |
+| Retrieval Augmented Generation (RAG) | No | Company documents indexed for retrieval | Low to medium | Answers must use current, private or domain data with citations |
+| Fine-tuning | Yes | Labelled prompt–response pairs | Higher | Consistent style, format or domain behaviour |
+| Continued pre-training | Yes | Large unlabelled domain corpus | High | Domain language differs strongly from general text |
+| Distillation | Creates a smaller model | Teacher model outputs | Medium | Lower cost and latency with similar quality |
+
+```mermaid
+flowchart LR
+    Q[Need better answers?] --> P[Try prompt engineering]
+    P --> K{Needs up-to-date or private knowledge?}
+    K -->|Yes| RAG[RAG with a knowledge base]
+    K -->|No| B{Needs specific style or task behaviour?}
+    B -->|Yes| FT[Fine-tuning]
+    B -->|No| OK[Keep prompting]
+```
+
+**RAG flow:** documents are chunked, converted to embeddings and stored in a vector store. At query time, relevant chunks are retrieved and added to the prompt so the model answers using that context. Amazon Bedrock Knowledge Bases provide managed RAG.
+
+**Agents:** foundation models that plan steps and call tools or APIs to complete tasks (for example Amazon Bedrock Agents).
+
+## Training and fine-tuning terms (3.3) (*General AWS knowledge*)
+
+- **Pre-training:** training on large amounts of broad data, often self-supervised.
+- **Fine-tuning:** further training on task- or domain-specific labelled data.
+- **Instruction tuning:** fine-tuning on instruction–response pairs so the model follows instructions.
+- **RLHF:** reinforcement learning from human feedback; humans rank outputs and the model learns preferences. SageMaker Ground Truth supports human feedback workflows.
+- **Parameter-efficient fine-tuning** (e.g. adapters) updates a small part of the model.
+
+## Evaluating foundation models (3.4) (*General AWS knowledge*)
+
+| Metric | Measures |
+|---|---|
+| ROUGE | Overlap between generated and reference summaries |
+| BLEU | Overlap for translation |
+| BERTScore | Semantic similarity using embeddings |
+| Perplexity | How well a language model predicts text (lower is better) |
+| Benchmark datasets | Standardised tasks for comparing models |
+
+- **Human evaluation:** reviewers rate helpfulness, relevance, coherence and safety. Amazon Bedrock model evaluation supports automatic and human evaluation; SageMaker Clarify supports foundation model evaluation.
+- **Business metrics:** user satisfaction, task completion, cost per interaction.
+- Evaluate for robustness, toxicity and bias as well as accuracy.
+
+Next: [06 · Responsible AI](06-responsible-ai.md)
