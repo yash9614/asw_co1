@@ -175,8 +175,9 @@ Workflow: explore data → define event → upload historical events → create 
 
 ### Service status flags
 
-- The slides present **Amazon Forecast** and **Amazon Personalize** as current services. AWS has changed availability of some services for new customers over time; verify current availability in the AWS docs before relying on them.
-- Amazon Elastic Inference (overview slide) is discontinued.
+- **Amazon Forecast:** no longer available to new customers; existing customers can continue to use it ([What is Amazon Forecast?](https://docs.aws.amazon.com/forecast/latest/dg/what-is-forecast.html)). Confirmed in iteration 4.
+- **Amazon Personalize:** still listed as an in-scope machine learning service in exam guide 1.2, and its documentation shows no new-customer restriction ([What is Amazon Personalize?](https://docs.aws.amazon.com/personalize/latest/dg/what-is-personalize.html)).
+- **Amazon Elastic Inference** (overview slide) is discontinued. Iteration 4: the AWS CLI changelog records a service shutdown notice for Elastic Inference (CLI 1.35.4) and later marks Elastic Inference accelerator parameters as deprecated ([AWS CLI changelog](https://github.com/aws/aws-cli/blob/develop/CHANGELOG.rst)); the old product page now redirects to SageMaker.
 
 ## Iteration 3 · additions from the kananinirav study notes
 
@@ -208,6 +209,12 @@ Pre-trained services solve specific tasks without building models. They are avai
 | AWS Trainium | Training | Designed for large deep learning models; the reference cites cost savings vs comparable GPU instances |
 | AWS Inferentia | Inference | Designed for high-throughput, low-cost inference |
 
-Performance and cost figures quoted by sources vary by workload; check current AWS documentation.
+Iteration 4, from AWS pages: Inf1 instances (first-generation Inferentia) deliver up to 2.3x higher throughput and up to 70% lower cost per inference than comparable EC2 instances, and Inf2 instances offer up to 50% better performance per watt than comparable EC2 instances ([AWS Inferentia](https://aws.amazon.com/machine-learning/inferentia/)). AWS describes Trainium as purpose-built for high-performance training and inference at lower cost ([AWS Trainium](https://aws.amazon.com/machine-learning/trainium/)). Actual savings depend on the workload.
 
 Next: [05 · Applications of foundation models](05-foundation-model-applications.md)
+
+## Iteration 4 · services added by exam guide 1.2
+
+- **Amazon Nova:** Amazon's foundation models (understanding, image and video generation, speech), accessed through Amazon Bedrock.
+- **AWS Transform:** agentic AI service for modernising and migrating infrastructure, applications and code.
+- See [15 · Agentic AI and new AWS generative AI services](15-agentic-ai-and-new-aws-genai-services.md).

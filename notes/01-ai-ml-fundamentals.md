@@ -292,3 +292,12 @@ Causes: too little or unrepresentative data, training too long, a model complex 
 - **Perplexity:** how well the model predicts the next token; lower is better.
 
 Next: [02 · Generative AI fundamentals](02-generative-ai-fundamentals.md)
+
+## Iteration 4 · additions from exam guide 1.2
+
+- **Agentic AI** is now a basic term in task 1.1, and agentic AI is listed among real-world AI applications in task 1.2. See [15 · Agentic AI](15-agentic-ai-and-new-aws-genai-services.md#agentic-ai).
+- **Generative AI** is also named among the basic terms; it creates new content using foundation models.
+- **Inferencing types** named in the guide: batch, real-time, asynchronous and serverless. See [03 · SageMaker](03-sagemaker.md#deployment-and-inference-options).
+- **When AI/ML is not appropriate:** also consider a cost-benefit analysis, and situations where a specific, deterministic outcome is needed instead of a prediction.
+- **Traditional ML model or foundation model?** Choose a traditional ML model when the task is well defined with structured data, when explainability or regulatory requirements favour simpler models, or when operational constraints (cost, latency, limited infrastructure) matter. Choose a foundation model for open-ended language, content generation or tasks that benefit from broad pre-trained knowledge.
+- **Services for each stage of an AI/ML pipeline:** the guide names Amazon Bedrock, Amazon Quick, Kiro and SageMaker AI. See [03](03-sagemaker.md#iteration-4--naming-and-pipeline-services).

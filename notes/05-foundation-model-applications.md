@@ -123,3 +123,27 @@ The improved prompt is labelled with its parts: **instruction**, **context** ("I
 **Latency factors:** model size and complexity, model type, input tokens, output tokens. Not affected by temperature, top-p or top-k.
 
 Next: [06 · Responsible AI](06-responsible-ai.md)
+
+## Iteration 4 · additions from exam guide 1.2
+
+| Guide item | Where it is covered |
+|---|---|
+| FM selection criteria include prompt caching | [15 · Prompt caching](15-agentic-ai-and-new-aws-genai-services.md#prompt-caching) |
+| Cost trade-offs of pre-training, fine-tuning, in-context learning, RAG and model distillation | [15 · In-context learning](15-agentic-ai-and-new-aws-genai-services.md#in-context-learning), [15 · Model distillation](15-agentic-ai-and-new-aws-genai-services.md#model-distillation) and the customisation table above |
+| Role of AI agents and their business applications | [15 · Agentic AI](15-agentic-ai-and-new-aws-genai-services.md#agentic-ai) |
+| Prompt versioning and management with Amazon Bedrock Prompt Management | [15 · Prompt versioning](15-agentic-ai-and-new-aws-genai-services.md#prompt-versioning-and-management) |
+| Training elements include distillation | [15 · Model distillation](15-agentic-ai-and-new-aws-genai-services.md#model-distillation) |
+| Evaluation metrics include LLM-as-a-judge | [15 · LLM-as-a-judge](15-agentic-ai-and-new-aws-genai-services.md#llm-as-a-judge) |
+| Evaluating RAG, agents and workflows; task completion rate, user satisfaction, cost per interaction | [15 · Evaluating RAG, agents and workflows](15-agentic-ai-and-new-aws-genai-services.md#evaluating-rag-agents-and-workflows) |
+| Vector databases: OpenSearch Service, Aurora, Neptune, RDS for PostgreSQL | [10 · Vector stores](10-vector-stores-and-genai-building-blocks.md#vector-stores-on-aws) |
+
+**Cost trade-offs of customisation approaches (summary):**
+
+| Approach | Upfront cost | Ongoing cost | Notes |
+|---|---|---|---|
+| In-context learning (prompting with examples) | Very low | Tokens for examples on every request | No training; limited by context window |
+| RAG | Low to medium (indexing, vector store) | Retrieval plus extra context tokens | Keeps knowledge current without retraining |
+| Fine-tuning | Medium to high (training job, labelled data) | Hosting the custom model | Changes weights for style or task behaviour |
+| Continued pre-training | High (large unlabelled corpus) | Hosting | Domain adaptation |
+| Pre-training from scratch | Very high | Hosting | Rarely needed |
+| Model distillation | Medium (teacher outputs, student training) | Lower inference cost | Smaller model with similar quality for a task |

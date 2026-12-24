@@ -47,3 +47,7 @@ flowchart LR
 Toxicity is about harmful content, hallucinations about false content, plagiarism about ethical and legal risk, and prompt misuse about security. Mitigation combines guardrails, human review and governance.
 
 Related: [06 · Responsible AI](06-responsible-ai.md) · [07 · Security, compliance and governance](07-security-compliance-governance.md)
+
+## Iteration 4 · hallucination detection and grounding
+
+Guide 1.2 adds hallucination detection and grounding techniques: RAG grounding, output validation and confidence scoring. See [16](16-responsible-ai-security-governance-additions.md#hallucination-detection-and-grounding).
