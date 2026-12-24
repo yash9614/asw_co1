@@ -72,3 +72,38 @@ Domains 2 and 3 together are 52% of scored content, so prioritise generative AI,
 Practice: [practice question bank](../practice/practice-questions.md)
 
 More prep: [cheat sheet](11-cheat-sheet.md) · [round 2 questions](../practice/practice-questions-round2.md) · [mock exam](../practice/mock-exam.md) · [Bedrock in depth](09-amazon-bedrock.md)
+
+## Iteration 5 · exam-style patterns
+
+Based on the topics and question styles that came up often in the practice sets supplied for iteration 5. See [exam-style patterns](../practice/exam-style-patterns.md) for the full list and practice with the [exam-style questions](../practice/exam-style-questions.md).
+
+**Stem qualifiers**
+
+- **LEAST operational overhead / LEAST effort:** choose the managed, purpose-built AWS feature over custom code or manual work.
+- **MOST cost-effectively:** look for pay-per-use pricing, smaller models, fewer tokens, caching or lifecycle rules.
+- **Select TWO / THREE:** every correct option must be chosen; questions often pair a prevention step with a detection step.
+
+**Keyword → answer (high-frequency topics)**
+
+| Keywords | Answer |
+|---|---|
+| Captions or subtitles from audio/video | Amazon Transcribe |
+| Read text aloud | Amazon Polly |
+| Forms and tables from scanned documents | Amazon Textract |
+| Configurable safeguards, denied topics, PII filters | Amazon Bedrock Guardrails |
+| Answers from changing company documents, with citations | RAG with Bedrock Knowledge Bases |
+| Bias detection and explainability | SageMaker Clarify |
+| Human review of predictions | Amazon A2I |
+| Model documentation for governance | SageMaker Model Cards |
+| Audit trail of API calls | AWS CloudTrail |
+| Prompts and responses logged | Bedrock model invocation logging |
+| Compliance reports | AWS Artifact |
+| Configuration compliance checks | AWS Config |
+| Sensitive data discovery in S3 | Amazon Macie |
+| Accuracy drops months after deployment | Data drift |
+| Minimise missed positives | Recall |
+| Multi-step reasoning | Chain-of-thought prompting |
+| Repeated long context, lower latency and cost | Prompt caching |
+| Connect agents to tools with a standard interface | Model Context Protocol (MCP) |
+
+**Distractors to watch for:** the opposite-direction service (Polly vs Transcribe), a service from the right family with the wrong job (Clarify for human review), an over-powered option (fine-tuning when prompting is enough), a metric from the wrong task type (F1 for regression), and temperature offered as a fix for problems it cannot solve.
