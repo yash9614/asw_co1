@@ -237,3 +237,19 @@ Topics raised by the three practice-question PDFs and where they are covered now
 | Bedrock agents, pricing, customisation trade-offs | [09 · Iteration 6](09-amazon-bedrock.md#iteration-6-from-the-practice-sets) |
 | Multimodal embedding models | [10 · Iteration 6](10-vector-stores-and-genai-building-blocks.md#iteration-6-from-the-practice-sets) |
 | Prompt attack mitigation with prompt templates | [12 · Iteration 6](12-genai-challenges-and-risks.md#iteration-6-from-the-practice-sets) |
+
+## Iteration 8 review follow-up
+
+The external review listed topics it believed had no mentions. Most were already covered by earlier iterations; the table shows where each is covered now.
+
+| Topic | Where covered | Status after iteration 8 |
+|---|---|---|
+| Bedrock Agents | [09 · Bedrock Agents recap](09-amazon-bedrock.md#bedrock-agents-recap), [15 · Agentic AI](15-agentic-ai-and-new-aws-genai-services.md#agentic-ai) | Covered (recap added) |
+| Vector database options (Aurora/pgvector, Neptune, and others) | [10 · Vector stores on AWS](10-vector-stores-and-genai-building-blocks.md#vector-stores-on-aws) | Covered |
+| Amazon Titan and Amazon Nova | [09 · Amazon Titan and Amazon Nova](09-amazon-bedrock.md#amazon-titan-and-amazon-nova), [15 · Amazon Nova](15-agentic-ai-and-new-aws-genai-services.md#amazon-nova) | Covered (recap added) |
+| AWS Audit Manager | [07 · Governance and compliance](07-security-compliance-governance.md), [16 · Audit Manager recap](16-responsible-ai-security-governance-additions.md#audit-manager-recap) | Covered (recap added) |
+| Legal and copyright risk | [16 · Legal risks of GenAI](16-responsible-ai-security-governance-additions.md#legal-risks-of-working-with-generative-ai), [16 · Legal and copyright risk in more depth](16-responsible-ai-security-governance-additions.md#legal-and-copyright-risk-in-more-depth), [12 · GenAI challenges](12-genai-challenges-and-risks.md) | Covered (detail added) |
+| Data cards vs model cards | [16 · Data cards vs model cards](16-responsible-ai-security-governance-additions.md#data-cards-vs-model-cards) | Added (was missing) |
+| Sustainability | [16 · Sustainability](16-responsible-ai-security-governance-additions.md#responsible-model-selection-environmental-considerations-and-sustainability) | Covered |
+| Study plan, labs, exam logistics | [17 · Study plan, hands-on labs and exam logistics](17-study-plan-labs-and-logistics.md) | Added |
+| Service availability | [11 · Service availability](11-cheat-sheet.md#service-availability-iteration-8), [04 · Service status flags](04-aws-ai-services.md#service-status-flags) | Added |

@@ -25,7 +25,7 @@ Study notes for the **AWS Certified AI Practitioner (AIF-C01)** exam, built from
 - [09 · Amazon Bedrock in depth](notes/09-amazon-bedrock.md): model choice, Knowledge Bases, Agents, Guardrails, evaluation, customisation, pricing (beyond the slides)
 - [10 · Vector stores and GenAI building blocks](notes/10-vector-stores-and-genai-building-blocks.md): tokens, embeddings, context windows, vector stores on AWS, GenAI metrics, cost/latency trade-offs (beyond the slides)
 - [11 · Cheat sheet and flashcards](notes/11-cheat-sheet.md): service ↔ use case, definitions, metric ↔ task, 20 flashcards
-- [Practice questions](practice/practice-questions.md): 160 original questions, each followed directly by its answer and explanation
+- [Practice questions](practice/practice-questions.md): 188 original questions, each followed directly by its answer and explanation
 - [Practice questions — round 2](practice/practice-questions-round2.md): 55 original questions, including multiple-response, ordering and matching items
 - [12 · GenAI challenges and risks](notes/12-genai-challenges-and-risks.md): toxicity, hallucinations, plagiarism, prompt misuse
 - [13 · Exam format and cloud basics](notes/13-exam-format-and-cloud-basics.md): question types, scoring, cloud models
@@ -38,6 +38,7 @@ Study notes for the **AWS Certified AI Practitioner (AIF-C01)** exam, built from
 - [Domain drills](practice/domain-drills.md): five 10-question drills, one per domain, on topics that were thin or missing
 - [Exam-style questions](practice/exam-style-questions.md): 90 original scenario-based questions in the exam format (multiple choice and multiple response), with explanations for every option
 - [Exam-style question patterns](practice/exam-style-patterns.md): stem patterns, keyword → answer mappings and common distractors
+- [17 · Study plan, hands-on labs and exam logistics](notes/17-study-plan-labs-and-logistics.md): 4-week and 2-week study plans, official preparation links, four console labs, exam logistics, AIF-C01 vs AIP-C01
 
 ## Sources
 
@@ -105,3 +106,11 @@ References for iteration 7:
 
 - Practice-question PDF "Set 4" supplied by Ron for iteration 7 (CloudExpert Solutions AIF-C01 bootcamp). Used only as a guide to topics and style; the PDF is not committed.
 - [Bedrock encryption of custom models](https://docs.aws.amazon.com/bedrock/latest/userguide/encryption-custom-job.html) (fine-tuned models can replay fine-tuning data).
+
+References for iteration 8:
+
+- Service availability: [What is Amazon Fraud Detector?](https://docs.aws.amazon.com/frauddetector/latest/ug/what-is-frauddetector.html), [What Is Amazon Forecast?](https://docs.aws.amazon.com/forecast/latest/dg/what-is-forecast.html), [Amazon Kendra availability change](https://docs.aws.amazon.com/kendra/latest/dg/kendra-availability-change.html), [Using Amazon Augmented AI for Human Review](https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html), [Amazon Q Business availability change](https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/qbusiness-availability-change.html), [Amazon CodeGuru Reviewer availability change](https://docs.aws.amazon.com/codeguru/latest/reviewer-ug/codeguru-reviewer-availability-change.html), [What is Amazon CodeGuru Profiler?](https://docs.aws.amazon.com/codeguru/latest/profiler-ug/what-is-codeguru-profiler.html), [Amazon DevOps Guru end of support](https://docs.aws.amazon.com/devops-guru/latest/userguide/devops-guru-end-of-support.html).
+- Data cards: [The Data Cards Playbook](https://research.google/blog/the-data-cards-playbook-a-toolkit-for-transparency-in-dataset-documentation/).
+- Preparation and logistics: [AI Practitioner certification page](https://aws.amazon.com/certification/certified-ai-practitioner/), [Before testing](https://aws.amazon.com/certification/policies/before-testing/), [After testing](https://aws.amazon.com/certification/policies/after-testing/), [AI Practitioner exam prep on Skill Builder](https://skillbuilder.aws/category/exam-prep/ai-practitioner-AIF-C01), [Introducing AWS SimuLearn learning plan badges](https://aws.amazon.com/blogs/training-and-certification/introducing-aws-simulearn-learning-plan-badges-verifiable-proof-of-hands-on-cloud-skills/).
+- Labs: [Bedrock playgrounds](https://docs.aws.amazon.com/bedrock/latest/userguide/playgrounds.html), [Create your guardrail](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-components.html), [Create a knowledge base](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base-create.html), [PartyRock](https://partyrock.aws/), [Comprehend console analysis](https://docs.aws.amazon.com/comprehend/latest/dg/get-started-console.html).
+- AIP-C01: [Generative AI Developer – Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/).

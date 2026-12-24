@@ -180,3 +180,17 @@ Training data is stored in Amazon S3. **Transfer learning** reuses a pre-trained
 - **Confidential data in fine-tuning data:** a fine-tuned model can repeat parts of its fine-tuning data in responses. If confidential data was used by mistake, remove the customised model, strip the confidential details out of the training set and run the customisation again; masking or encrypting responses does not stop the model from generating it ([Encryption of custom models](https://docs.aws.amazon.com/bedrock/latest/userguide/encryption-custom-job.html)).
 - **Fine-tuning data format:** prompt–completion records in JSON Lines (JSONL), stored in Amazon S3.
 - **RAG pipeline timing:** embeddings of the source content and the vector search index can be built and refreshed offline in batch; embedding the user query, retrieving passages and generating the answer happen at query time.
+
+## Iteration 8 · review follow-up
+
+### Bedrock Agents recap
+
+- **Agents for Amazon Bedrock** let a foundation model break a request into steps, call APIs or AWS Lambda functions (action groups), optionally query knowledge bases, and combine the results.
+- Typical use: automating repetitive tasks and orchestrating multi-step workflows, for example "check my claim status" or "update my address".
+- Agents differ from a plain model call because they plan and act, and from Knowledge Bases because they can take actions, not only retrieve information.
+- For running agents in production at scale with any framework, see **Amazon Bedrock AgentCore** ([15](15-agentic-ai-and-new-aws-genai-services.md#amazon-bedrock-agentcore)).
+
+### Amazon Titan and Amazon Nova
+
+- **Amazon Titan** is an earlier family of Amazon-built foundation models on Bedrock, including text, embeddings and image generation models (for example Titan Text Embeddings and Titan Image Generator, whose images can carry a watermark that Bedrock watermark detection can check).
+- **Amazon Nova** is Amazon's newer family of foundation models on Bedrock, with models for understanding and for generating images, video and speech. Exam guide 1.2 lists Amazon Nova among in-scope machine learning services. See [15 · Amazon Nova](15-agentic-ai-and-new-aws-genai-services.md#amazon-nova).

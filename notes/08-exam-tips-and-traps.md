@@ -16,9 +16,9 @@ Domains 2 and 3 together are 52% of scored content, so prioritise generative AI,
 
 | If the question says… | Think… |
 |---|---|
-| Forecasting demand or time series | Amazon Forecast (or DeepAR in SageMaker) |
+| Forecasting demand or time series | Amazon Forecast (or DeepAR in SageMaker). ⚠️ Forecast is closed to new customers |
 | Recommendations | Amazon Personalize |
-| Document search, natural-language enterprise search | Amazon Kendra |
+| Document search, natural-language enterprise search | Amazon Kendra ⚠️ (closed to new customers; AWS points to Bedrock Knowledge Bases) |
 | Extract tables/forms from scanned documents | Amazon Textract |
 | Sentiment, entities, key phrases | Amazon Comprehend |
 | Speech to text | Amazon Transcribe |
@@ -26,8 +26,8 @@ Domains 2 and 3 together are 52% of scored content, so prioritise generative AI,
 | Chatbot / conversational interface | Amazon Lex (traditional) or Bedrock/Amazon Q (generative) |
 | Translate | Amazon Translate |
 | Image/video analysis | Amazon Rekognition |
-| Fraud detection, no ML team | Amazon Fraud Detector |
-| Human review of predictions | Amazon A2I / SageMaker Ground Truth |
+| Fraud detection, no ML team | Amazon Fraud Detector ⚠️ (closed to new customers since November 7, 2025; alternatives: SageMaker AI, AutoGluon, AWS WAF) |
+| Human review of predictions | Amazon A2I / SageMaker Ground Truth. ⚠️ A2I is closed to new customers |
 | Bias detection or explainability | SageMaker Clarify |
 | Data preparation, visual ETL | SageMaker Data Wrangler |
 | Share features across teams | SageMaker Feature Store |

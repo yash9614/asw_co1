@@ -156,3 +156,25 @@ The guide's service lists are in [14 · Exam guide coverage map](14-exam-guide-c
 
 - **Pillars of sustainability:** sustainability is commonly described through three pillars: social, economic and environmental.
 - **Efficient training hardware:** AWS Trainium (Amazon EC2 Trn instances) is designed for energy-efficient deep learning training; pairing efficient hardware with the smallest model that meets the quality requirement lowers environmental impact.
+
+## Iteration 8 · review follow-up
+
+### Data cards vs model cards
+
+- **Data cards** (also called dataset cards or dataset documentation) describe a **dataset**: where the data came from, how it was collected and annotated, what it is intended to be used for, and known limitations or factors that affect model performance. They help people judge whether a dataset is suitable and responsible to use.
+- **SageMaker Model Cards** describe a **trained model**: intended use, risk rating, training details, evaluation results and limitations.
+- Rule of thumb: data card = about the data; model card = about the model; **AWS AI Service Cards** = about an AWS AI service such as Rekognition.
+- Background: the term "data cards" comes from a dataset documentation framework for transparency ([The Data Cards Playbook](https://research.google/blog/the-data-cards-playbook-a-toolkit-for-transparency-in-dataset-documentation/)). Exam guide 1.2 does not use the term, but it does list documenting data origins, data lineage and model cards.
+
+### Legal and copyright risk in more depth
+
+- **Training data rights:** using text, images, audio or code without a licence or permission can create intellectual property risk. Check licences and terms of use, and record them through source citation and data lineage.
+- **Output similarity:** generated text, images, music or code can closely resemble protected works, which can lead to copyright or other IP infringement claims.
+- **Voice and likeness:** imitating a real person's voice or appearance without consent raises legal and ethical issues.
+- **Knock-on risks:** IP problems can lead to loss of customer trust, legal costs and harm to end users who publish infringing output.
+- **Reducing risk:** use licensed or approved data and models, check model and data licences (including open-source licences), filter or review outputs, keep humans in the loop before publishing, and document data sources. Amazon Q Developer can show the source and licence of code suggestions that resemble open-source code.
+
+### Audit Manager recap
+
+- **AWS Audit Manager** automates the collection of evidence for audits and maps it to frameworks such as SOC 2, PCI DSS, HIPAA and GDPR.
+- Compare: **AWS Artifact** = download AWS compliance reports and agreements; **AWS Config** = check resource configurations against rules; **AWS CloudTrail** = record API calls.

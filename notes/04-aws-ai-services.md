@@ -16,12 +16,12 @@ Pre-trained AI services solve common tasks through an API without building a mod
 | Build conversational voice or text bots | Amazon Lex |
 | Extract text, forms and tables from scanned documents | Amazon Textract |
 | Personalised recommendations | Amazon Personalize |
-| Time-series forecasting | Amazon Forecast |
-| Detect online fraud | Amazon Fraud Detector |
-| Enterprise search with natural-language questions | Amazon Kendra |
-| Human review of ML predictions | Amazon Augmented AI (A2I) |
-| Automated code reviews and performance recommendations | Amazon CodeGuru |
-| Detect operational issues in applications | Amazon DevOps Guru |
+| Time-series forecasting | Amazon Forecast ⚠️ (closed to new customers) |
+| Detect online fraud | Amazon Fraud Detector ⚠️ (closed to new customers since November 7, 2025) |
+| Enterprise search with natural-language questions | Amazon Kendra ⚠️ (closed to new customers since July 30, 2026) |
+| Human review of ML predictions | Amazon Augmented AI (A2I) ⚠️ (closed to new customers) |
+| Automated code reviews and performance recommendations | Amazon CodeGuru ⚠️ (CodeGuru Reviewer: no new repository associations since November 7, 2025) |
+| Detect operational issues in applications | Amazon DevOps Guru ⚠️ (no new customers from October 29, 2026; end of support September 30, 2027) |
 | Store and analyse health data | Amazon HealthLake |
 | Build custom ML models | Amazon SageMaker |
 | Build generative AI applications | Amazon Bedrock |
@@ -82,6 +82,8 @@ Pre-trained AI services solve common tasks through an API without building a mod
 > Exam tip: Personalize is for recommendations, not forecasting.
 
 ### Amazon Forecast
+
+> ⚠️ **Availability:** Amazon Forecast is no longer available to new customers; existing customers can continue to use it ([What Is Amazon Forecast?](https://docs.aws.amazon.com/forecast/latest/dg/what-is-forecast.html)). It is not listed in exam guide 1.2. For forecasting with SageMaker, DeepAR and SageMaker Canvas are alternatives.
 - Fully managed time-series forecasting with AutoML; no deep ML expertise needed.
 - Can use related data such as holidays, promotions and weather.
 - Metrics: MAPE and weighted quantile loss (wQL); explainability available.
@@ -90,6 +92,8 @@ Pre-trained AI services solve common tasks through an API without building a mod
 > Exam tip: "forecasting" in a question often points to Amazon Forecast.
 
 ### Amazon Kendra
+
+> ⚠️ **Availability:** Amazon Kendra entered maintenance mode on June 30, 2026 and has not been open to new customers since July 30, 2026. AWS recommends Amazon Bedrock Knowledge Bases for similar capabilities ([Amazon Kendra availability change](https://docs.aws.amazon.com/kendra/latest/dg/kendra-availability-change.html)). It is not listed in exam guide 1.2.
 - ML-powered intelligent enterprise search; natural-language questions, FAQ matching, indexing documents across repositories, relevance tuning.
 - Use cases: enterprise search, customer service, knowledge management, R&D.
 
@@ -103,12 +107,16 @@ Pre-trained AI services solve common tasks through an API without building a mod
 ## Human review and fraud
 
 ### Amazon Augmented AI (A2I)
+
+> ⚠️ **Availability:** Amazon SageMaker A2I is no longer open to new customers; existing customers can continue to use it ([Using Amazon Augmented AI for Human Review](https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html)). It is not listed in exam guide 1.2.
 - Adds human review to ML predictions, especially low-confidence ones.
 - Integrates with AWS AI services and custom SageMaker models.
 - Reviewers: your own team, Mechanical Turk, or third-party vendors.
 - Reasons for human review: accuracy and quality assurance, edge cases, ethical or sensitive decisions, continuous improvement.
 
 ### Amazon Fraud Detector
+
+> ⚠️ **Availability:** Amazon Fraud Detector is no longer open to new customers as of November 7, 2025. AWS suggests Amazon SageMaker AI, AutoGluon and AWS WAF for similar capabilities ([What is Amazon Fraud Detector?](https://docs.aws.amazon.com/frauddetector/latest/ug/what-is-frauddetector.html)). Learn the concepts (events, detectors, rules, outcomes) as background, but do not expect it to be the recommended choice for a new project. It is not listed in exam guide 1.2.
 - Fully managed, AutoML-powered online fraud detection; no ML expertise needed.
 - Components: **event** (activity) → **event type** (template of variables) → **entity**; **labels** (fraud/legit); **model**; **rules**; **detector** (model + rules); **outcome**.
 - Model types: Online Fraud Insights (new account and online payment fraud), Transaction Fraud Insights (payment transactions), Account Takeover Insights (login anomalies).
@@ -178,6 +186,14 @@ Workflow: explore data → define event → upload historical events → create 
 - **Amazon Forecast:** no longer available to new customers; existing customers can continue to use it ([What is Amazon Forecast?](https://docs.aws.amazon.com/forecast/latest/dg/what-is-forecast.html)). Confirmed in iteration 4.
 - **Amazon Personalize:** still listed as an in-scope machine learning service in exam guide 1.2, and its documentation shows no new-customer restriction ([What is Amazon Personalize?](https://docs.aws.amazon.com/personalize/latest/dg/what-is-personalize.html)).
 - **Amazon Elastic Inference** (overview slide) is discontinued. Iteration 4: the AWS CLI changelog records a service shutdown notice for Elastic Inference (CLI 1.35.4) and later marks Elastic Inference accelerator parameters as deprecated ([AWS CLI changelog](https://github.com/aws/aws-cli/blob/develop/CHANGELOG.rst)); the old product page now redirects to SageMaker.
+- **Amazon Fraud Detector:** no longer open to new customers as of November 7, 2025 ([What is Amazon Fraud Detector?](https://docs.aws.amazon.com/frauddetector/latest/ug/what-is-frauddetector.html)). Added in iteration 8.
+- **Amazon Kendra:** maintenance mode from June 30, 2026; no longer open to new customers from July 30, 2026 ([Amazon Kendra availability change](https://docs.aws.amazon.com/kendra/latest/dg/kendra-availability-change.html)). Added in iteration 8.
+- **Amazon SageMaker A2I:** no longer open to new customers ([Using Amazon Augmented AI for Human Review](https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html)). Added in iteration 8.
+- **Amazon CodeGuru Reviewer:** as of November 7, 2025, you cannot create new repository associations; AWS points to Amazon Q Developer code reviews and Amazon Inspector code scans ([Amazon CodeGuru Reviewer availability change](https://docs.aws.amazon.com/codeguru/latest/reviewer-ug/codeguru-reviewer-availability-change.html)). The CodeGuru Profiler documentation shows no similar notice (checked December 24, 2026). Added in iteration 8.
+- **Amazon DevOps Guru:** will not accept new customers beginning October 29, 2026, and support ends on September 30, 2027 ([Amazon DevOps Guru end of support](https://docs.aws.amazon.com/devops-guru/latest/userguide/devops-guru-end-of-support.html)). Added in iteration 8.
+- **Amazon Q Business:** no longer open to new customers; AWS points to Amazon Quick ([Amazon Q Business availability change](https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/qbusiness-availability-change.html)).
+
+See the consolidated [service availability table](11-cheat-sheet.md#service-availability-iteration-8) in the cheat sheet.
 
 ## Iteration 3 · additions from the kananinirav study notes
 
