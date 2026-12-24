@@ -22,10 +22,10 @@ A. Sequence-to-sequence  B. Linear Learner  C. Semantic segmentation  D. DeepAR
 A. Semantic segmentation  B. Object detection  C. Clustering  D. Image classification
 
 **R4. (Multiple response)** Which TWO are examples of unsupervised learning tasks?  
-A. Customer segmentation  B. Spam classification  C. Dimensionality reduction  D. House price prediction  E. Next-word generation with labels
+A. Dimensionality reduction  B. Next-word generation with labels  C. Spam classification  D. Customer segmentation  E. House price prediction
 
 **R5. (Multiple response)** Which TWO describe small language models as presented in the course?  
-A. Lower compute and memory needs  B. Best for the most complex reasoning tasks  C. Suitable for mobile and edge devices  D. Always more accurate than LLMs
+A. Best for the most complex reasoning tasks  B. Always more accurate than LLMs  C. Lower compute and memory needs  D. Suitable for mobile and edge devices
 
 **R6. (Ordering)** Put these ML workflow stages in order.  
 1. Model deployment  2. Data collection  3. Model training and tuning  4. Data preparation  5. Monitoring
@@ -61,7 +61,7 @@ A. Amazon Transcribe  B. Amazon OpenSearch Service  C. AWS Artifact  D. Amazon P
 A. Aurora PostgreSQL with pgvector  B. Amazon Kendra  C. AWS Glue  D. Amazon Lex
 
 **R16. (Multiple response)** Which TWO usually increase the cost of a Bedrock on-demand request?  
-A. More input tokens  B. Lower temperature  C. More output tokens  D. Changing top-k
+A. More input tokens  B. Lower temperature  C. Changing top-k  D. More output tokens
 
 **R17.** Which pricing option suits steady, high-volume Bedrock traffic that needs guaranteed throughput?  
 A. On-demand  B. Free tier only  C. Spot instances  D. Provisioned throughput
@@ -76,7 +76,7 @@ A. It removes the need for a foundation model  B. It retrieves relevant document
 A. Data warehouse storage  B. Image labelling only  C. Ability to plan steps and call APIs or functions to complete tasks  D. Speech synthesis
 
 **R21. (Multiple response)** Which TWO are Bedrock Guardrails capabilities?  
-A. Denied topics  B. Automatic model retraining  C. Sensitive information (PII) filters  D. Cluster autoscaling
+A. Cluster autoscaling  B. Sensitive information (PII) filters  C. Automatic model retraining  D. Denied topics
 
 **R22.** Which no-code playground lets you build small generative AI apps?  
 A. PartyRock  B. Amazon Forecast  C. Amazon Fraud Detector  D. AWS Config
@@ -103,7 +103,7 @@ A. Fine-tuning  B. One-shot  C. Few-shot  D. Zero-shot
 A. One-shot (single-shot)  B. Zero-shot  C. Continued pre-training  D. Chain-of-thought
 
 **R29. (Multiple response)** Which TWO inference parameters control output diversity?  
-A. Temperature  B. Top-p  C. Region  D. IAM role
+A. Top-p  B. Region  C. Temperature  D. IAM role
 
 **R30.** A company has a large unlabelled corpus of legal documents and wants the model to learn legal language. Which customisation fits best?  
 A. Zero-shot prompting  B. Batch transform  C. Lowering top-k  D. Continued pre-training
@@ -134,12 +134,12 @@ A. Knowledge Bases  B. Guardrails  C. Model evaluation  D. PartyRock
 A. Automatic fine-tuning  B. Free inference  C. Removing hallucinations completely  D. Consistent prompts across tasks
 
 **R39. (Multiple response)** Which TWO help reduce hallucinations?  
-A. Grounding answers with RAG  B. Raising temperature to maximum  C. Guardrails with grounding checks  D. Removing all context
+A. Removing all context  B. Grounding answers with RAG  C. Guardrails with grounding checks  D. Raising temperature to maximum
 
 ## Responsible AI
 
 **R40. (Multiple response)** Which TWO are dimensions of responsible AI?  
-A. Fairness  B. Explainability  C. Vendor lock-in  D. Instance size
+A. Fairness  B. Instance size  C. Explainability  D. Vendor lock-in
 
 **R41.** Which AWS documents describe intended uses, limitations and responsible AI design of AWS AI services?  
 A. AWS pricing pages  B. AWS AI Service Cards  C. IAM policies  D. CloudFormation templates
@@ -154,7 +154,7 @@ A. Histogram only  B. Confusion matrix  C. ROC curve  D. Partial dependence plot
 A. Amazon Translate  B. Amazon A2I  C. Amazon Polly  D. AWS KMS
 
 **R45. (Multiple response)** Which TWO help detect or monitor bias?  
-A. SageMaker Clarify  B. SageMaker Model Monitor bias drift  C. Amazon Polly lexicons  D. Amazon Translate custom terminology
+A. Amazon Polly lexicons  B. SageMaker Model Monitor bias drift  C. SageMaker Clarify  D. Amazon Translate custom terminology
 
 **R46.** Which model type is generally easier to interpret directly?  
 A. Decision tree  B. Large ensemble  C. LLM  D. Deep neural network
@@ -181,10 +181,10 @@ A. AWS Artifact  B. AWS PrivateLink  C. Amazon Polly  D. Amazon Translate
 A. Prompt injection  B. Tokenization  C. Data drift  D. Overfitting
 
 **R53. (Multiple response)** Which TWO are customer responsibilities under the shared responsibility model for managed AI services?  
-A. Managing IAM access to data  B. Physical security of data centres  C. Classifying and protecting customer data  D. Maintaining AWS global network hardware
+A. Physical security of data centres  B. Maintaining AWS global network hardware  C. Classifying and protecting customer data  D. Managing IAM access to data
 
 **R54. (Multiple response)** Which TWO help protect data used by AI systems?  
-A. Encryption at rest with KMS  B. Public S3 buckets  C. Least-privilege IAM policies  D. Sharing credentials in prompts
+A. Least-privilege IAM policies  B. Public S3 buckets  C. Encryption at rest with KMS  D. Sharing credentials in prompts
 
 **R55. (Matching)** Match the governance need to the tool.  
 1. Download compliance reports  2. Record API activity  3. Track ML artifact lineage  
@@ -199,8 +199,8 @@ A. AWS CloudTrail  B. SageMaker ML Lineage Tracking  C. AWS Artifact
 | R1 | B | Random Cut Forest detects anomalies. [03](../notes/03-sagemaker.md) |
 | R2 | D | DeepAR is for time-series forecasting. |
 | R3 | A | Pixel-level labelling is semantic segmentation. |
-| R4 | A, C | Segmentation (clustering) and dimensionality reduction use unlabeled data. |
-| R5 | A, C | SLMs are lightweight and suited to mobile/edge. [01](../notes/01-ai-ml-fundamentals.md) |
+| R4 | A, D | Segmentation (clustering) and dimensionality reduction use unlabeled data. |
+| R5 | C, D | SLMs are lightweight and suited to mobile/edge. [01](../notes/01-ai-ml-fundamentals.md) |
 | R6 | 2 → 4 → 3 → 1 → 5 | Collect, prepare, train/tune, deploy, monitor. |
 | R7 | C | Different collection methods causing different results is measurement bias. |
 | R8 | B | RMSE penalises large errors more. |
@@ -211,12 +211,12 @@ A. AWS CloudTrail  B. SageMaker ML Lineage Tracking  C. AWS Artifact
 | R13 | C | Context window is measured in tokens. |
 | R14 | B | OpenSearch supports vector search. |
 | R15 | A | pgvector adds vector search to PostgreSQL. |
-| R16 | A, C | On-demand pricing is based on input and output tokens. [09](../notes/09-amazon-bedrock.md) |
+| R16 | A, D | On-demand pricing is based on input and output tokens. [09](../notes/09-amazon-bedrock.md) |
 | R17 | D | Provisioned throughput gives committed capacity. |
 | R18 | B | RAG retrieves context without retraining. |
 | R19 | 2 → 3 → 4 → 1 | Embed question, retrieve, build prompt, generate. |
 | R20 | C | Agents plan and call actions. |
-| R21 | A, C | Guardrails include denied topics and sensitive information filters. |
+| R21 | B, D | Guardrails include denied topics and sensitive information filters. |
 | R22 | A | PartyRock is a no-code GenAI playground. |
 | R23 | 1-C, 2-A, 3-B | Q variants. [02](../notes/02-generative-ai-fundamentals.md) |
 | R24 | D | Admin controls include topic-level controls. |
@@ -224,7 +224,7 @@ A. AWS CloudTrail  B. SageMaker ML Lineage Tracking  C. AWS Artifact
 | R26 | B | Negative prompts state what to avoid. |
 | R27 | D | Zero-shot uses no examples. |
 | R28 | A | One example is one-shot. |
-| R29 | A, B | Temperature and top-p affect diversity. |
+| R29 | A, C | Temperature and top-p affect diversity. |
 | R30 | D | Continued pre-training uses unlabelled domain data. |
 | R31 | B | Distillation trains a smaller model from a larger one. |
 | R32 | C | ROUGE for summarisation. |
@@ -234,13 +234,13 @@ A. AWS CloudTrail  B. SageMaker ML Lineage Tracking  C. AWS Artifact
 | R36 | 1-B, 2-A, 3-C | Evaluation methods. |
 | R37 | C | Bedrock model evaluation supports automatic and human evaluation. |
 | R38 | D | Templates give consistency. |
-| R39 | A, C | Grounding reduces hallucinations. [06](../notes/06-responsible-ai.md) |
-| R40 | A, B | Fairness and explainability are responsible AI dimensions. |
+| R39 | B, C | Grounding reduces hallucinations. [06](../notes/06-responsible-ai.md) |
+| R40 | A, C | Fairness and explainability are responsible AI dimensions. |
 | R41 | B | AI Service Cards document responsible AI details. |
 | R42 | C | Local explanations explain one prediction. |
 | R43 | D | Partial dependence plots. |
 | R44 | B | A2I adds human review. |
-| R45 | A, B | Clarify and bias drift monitoring. |
+| R45 | B, C | Clarify and bias drift monitoring. |
 | R46 | A | Trees are relatively interpretable. |
 | R47 | 1-B, 2-A, 3-C | Definitions. |
 | R48 | D | Macie finds sensitive data in S3. [07](../notes/07-security-compliance-governance.md) |
@@ -248,7 +248,7 @@ A. AWS CloudTrail  B. SageMaker ML Lineage Tracking  C. AWS Artifact
 | R50 | C | Config tracks configuration compliance. |
 | R51 | B | PrivateLink provides private connectivity. |
 | R52 | A | Prompt injection manipulates model instructions. |
-| R53 | A, C | Customers manage access and their data. |
+| R53 | C, D | Customers manage access and their data. |
 | R54 | A, C | Encryption and least privilege. |
 | R55 | 1-C, 2-A, 3-B | Artifact, CloudTrail, lineage tracking. |
 

@@ -91,7 +91,7 @@ A. Recipes  B. Custom Labels  C. Model invocation logging  D. Speech marks
 A. Watermark detection  B. Feature Store  C. Model Registry  D. Lexicon
 
 **T25. (Multiple response)** Which TWO do NOT affect Bedrock pricing?  
-A. Temperature  B. Number of input tokens  C. Top-p  D. Chosen model
+A. Top-p  B. Chosen model  C. Temperature  D. Number of input tokens
 
 **T26. (Matching)** Match the prompting technique to the scenario.  
 1. Zero-shot  2. Few-shot  3. Chain-of-thought  4. RAG  
@@ -121,7 +121,7 @@ A. Amazon Translate  B. Amazon Inspector  C. AWS Artifact  D. Amazon Kendra
 A. Amazon Forecast  B. Amazon Personalize  C. Amazon Polly  D. AWS CloudTrail
 
 **T34. (Multiple response)** Which TWO are examples of prompt misuse risks?  
-A. Jailbreaking  B. Prompt leaking  C. Min-max scaling  D. One-hot encoding
+A. Min-max scaling  B. Prompt leaking  C. One-hot encoding  D. Jailbreaking
 
 **T35. (Matching)** Match the risk.  
 1. Poisoning  2. Jailbreaking  3. Hallucination  
@@ -150,7 +150,7 @@ A. Use a finished application  B. Virtual servers such as EC2  C. Platform to de
 A. RAG with a Bedrock knowledge base  B. Raising temperature  C. Batch transform  D. Continued pre-training every day
 
 **T41. (Multiple response)** Which TWO help prevent exposure of patient identifiers?  
-A. Guardrails sensitive information filters  B. Amazon Comprehend Medical PHI detection  C. Increasing top-k  D. Removing logging
+A. Amazon Comprehend Medical PHI detection  B. Removing logging  C. Guardrails sensitive information filters  D. Increasing top-k
 
 **T42.** Which service records API activity for access auditing?  
 A. Amazon Forecast  B. AWS CloudTrail  C. Amazon Personalize  D. Amazon Polly
@@ -194,14 +194,14 @@ A. Amazon Forecast  B. AWS CloudTrail  C. Amazon Personalize  D. Amazon Polly
 | T31 | A | Artifact reports. [07](../notes/07-security-compliance-governance.md) |
 | T32 | B | Inspector. |
 | T33 | D | CloudTrail. |
-| T34 | A, B | Jailbreaking and prompt leaking. |
+| T34 | B, D | Jailbreaking and prompt leaking. |
 | T35 | 1-B, 2-A, 3-C | Risk definitions. |
 | T36 | B | Source citation. |
 | T37 | D | Compensatory scoring. [13](../notes/13-exam-format-and-cloud-basics.md) |
 | T38 | C | Rapid elasticity. |
 | T39 | 1-B, 2-C, 3-A | Service models. |
 | T40 | A | RAG updates with documents and supports citations. |
-| T41 | A, B | Guardrails filters and Comprehend Medical PHI detection. |
+| T41 | A, C | Guardrails filters and Comprehend Medical PHI detection. |
 | T42 | B | CloudTrail. |
 
 Previous: [round 2](practice-questions-round2.md) · [mock exam](mock-exam.md)

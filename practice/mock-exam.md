@@ -41,7 +41,7 @@ A. Of the predicted positives, how many are correct?  B. How many total predicti
 A. Classifying images  B. Calculating sales tax with a fixed formula using ML  C. Predicting churn from history  D. Detecting anomalies
 
 **11. (Multiple response)** Which TWO are business metrics for ML?  
-A. Customer satisfaction  B. Return on investment  C. Gini impurity  D. Learning rate
+A. Customer satisfaction  B. Return on investment  C. Learning rate  D. Gini impurity
 
 **12.** Which SageMaker inference option suits unpredictable, intermittent traffic and can scale to zero?  
 A. Training job  B. Batch transform  C. Real-time  D. Serverless
@@ -63,7 +63,7 @@ A. Shorter context window  B. Lower cost  C. More deterministic output  D. More 
 A. The number of models  B. The number of most probable tokens considered  C. The number of users  D. The context window
 
 **18. (Multiple response)** Which TWO affect prompt latency according to the course?  
-A. Model size  B. Number of output tokens  C. Temperature  D. Top-p
+A. Model size  B. Temperature  C. Top-p  D. Number of output tokens
 
 **19.** Which service gives API access to foundation models from multiple providers?  
 A. Amazon Bedrock  B. Amazon Kendra  C. AWS Config  D. Amazon Textract
@@ -130,7 +130,7 @@ A. RMSE  B. BLEU  C. Silhouette  D. ROUGE
 A. Accuracy  B. BLEU  C. ROUGE  D. MAE
 
 **40. (Multiple response)** Which TWO are design considerations for foundation model applications?  
-A. Latency requirements  B. Cost  C. Colour of the logo  D. Office location
+A. Office location  B. Latency requirements  C. Cost  D. Colour of the logo
 
 **41.** Which Bedrock pricing option is best for large offline batch inference at a discount?  
 A. Provisioned throughput  B. Free tier  C. On-demand only  D. Batch
@@ -169,7 +169,7 @@ A. CloudFormation stack  B. SageMaker Model Card  C. VPC route table  D. IAM pol
 A. SHAP values  B. IP addresses  C. ARNs only  D. Port numbers
 
 **53. (Multiple response)** Which TWO can reduce hallucinations?  
-A. Grounding with retrieved sources  B. Human review  C. Maximising temperature  D. Removing context
+A. Maximising temperature  B. Removing context  C. Grounding with retrieved sources  D. Human review
 
 **54.** Which service adds human review to ML predictions?  
 A. AWS KMS  B. Amazon Forecast  C. Amazon A2I  D. Amazon Translate
@@ -199,7 +199,7 @@ A. AWS Batch  B. Amazon Translate  C. Amazon Kendra  D. Amazon Macie
 A. Normalisation  B. Underfitting  C. Prompt injection  D. Overfitting
 
 **63. (Multiple response)** Which TWO support least-privilege access?  
-A. IAM policies granting only needed actions  B. SageMaker Role Manager personas  C. Sharing root credentials  D. Public buckets
+A. Public buckets  B. Sharing root credentials  C. SageMaker Role Manager personas  D. IAM policies granting only needed actions
 
 **64. (Matching)** Match the governance tool.  
 1. AWS Config  2. AWS Audit Manager  3. SageMaker ML Lineage Tracking  

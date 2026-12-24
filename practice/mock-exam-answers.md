@@ -21,7 +21,7 @@ Questions: [mock-exam.md](mock-exam.md). Count a question only if fully correct.
 | 15 | C | 2 | Tokens are units of text. |
 | 16 | D | 2 | Higher temperature increases diversity. |
 | 17 | B | 2 | Top-k limits candidate tokens. |
-| 18 | A, B | 2 | Size and output tokens affect latency; temperature and top-p do not. |
+| 18 | A, D | 2 | Size and output tokens affect latency; temperature and top-p do not. |
 | 19 | A | 2 | Bedrock. |
 | 20 | A | 2 | Knowledge Bases provide managed RAG. |
 | 21 | D | 2 | Guardrails filter content. |
@@ -43,7 +43,7 @@ Questions: [mock-exam.md](mock-exam.md). Count a question only if fully correct.
 | 37 | A | 3 | RLHF. |
 | 38 | B | 3 | BLEU. |
 | 39 | C | 3 | ROUGE. |
-| 40 | A, B | 3 | Latency and cost. |
+| 40 | B, C | 3 | Latency and cost. |
 | 41 | D | 3 | Batch inference pricing. |
 | 42 | 2 → 3 → 1 | 3 | Start simple, then examples, then fine-tuning. |
 | 43 | C | 3 | Neptune Analytics. |
@@ -56,7 +56,7 @@ Questions: [mock-exam.md](mock-exam.md). Count a question only if fully correct.
 | 50 | A | 4 | Clarify. |
 | 51 | B | 4 | Model Cards. |
 | 52 | A | 4 | SHAP. |
-| 53 | A, B | 4 | Grounding and review. |
+| 53 | C, D | 4 | Grounding and review. |
 | 54 | C | 4 | A2I. |
 | 55 | D | 4 | Bias drift. |
 | 56 | A | 4 | AI Service Cards. |
@@ -66,7 +66,7 @@ Questions: [mock-exam.md](mock-exam.md). Count a question only if fully correct.
 | 60 | A | 5 | Artifact. |
 | 61 | D | 5 | Macie. |
 | 62 | C | 5 | Prompt injection. |
-| 63 | A, B | 5 | Least privilege. |
+| 63 | C, D | 5 | Least privilege. |
 | 64 | 1-B, 2-A, 3-C | 5 | Governance tools. |
 | 65 | B | 5 | Data residency. |
 
