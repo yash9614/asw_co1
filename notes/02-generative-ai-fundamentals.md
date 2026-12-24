@@ -87,7 +87,7 @@ Choosing generative AI makes sense when the task needs flexible language underst
 - Code completion, error detection and fixes, refactoring, examples, architecture advice.
 - Integrates with IDEs such as VS Code, Visual Studio and JetBrains, and with the AWS console and CLI.
 - Data encrypted in transit and at rest; access controlled with IAM.
-- Free tier with limits, and a Pro tier (the slides show 19 USD per month — check current pricing).
+- Free tier with limits, and a Pro tier at 19 USD per user per month, confirmed on the [Amazon Q Developer pricing page](https://aws.amazon.com/q/developer/pricing/) (iteration 4).
 
 ## Choosing an approach (*General AWS knowledge*)
 
@@ -151,3 +151,12 @@ Deeper dives: [09 · Amazon Bedrock in depth](09-amazon-bedrock.md) · [10 · Ve
 
 Next: [03 · Amazon SageMaker](03-sagemaker.md)
 
+## Iteration 4 · additions from exam guide 1.2
+
+- **Amazon Q Business is no longer open to new customers.** AWS describes Amazon Quick as its next evolution and points new users to it ([What is Amazon Q Business?](https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/what-is.html)). Guide 1.2 lists Amazon Quick, not Amazon Q, as in scope. The Q sections above remain useful background.
+- **Token-based pricing:** foundation model APIs usually charge per input and output token; longer prompts and answers cost more and take longer. See [15](15-agentic-ai-and-new-aws-genai-services.md#token-based-pricing).
+- **Context engineering:** managing all the information placed in the model's context (instructions, retrieved documents, history, memory, tool results). See [15](15-agentic-ai-and-new-aws-genai-services.md#context-engineering).
+- **Agentic AI concepts:** agents, tools, memory, workflow orchestration, multi-agent patterns and MCP. See [15](15-agentic-ai-and-new-aws-genai-services.md#agentic-ai).
+- **Business value metrics for generative AI (task 2.2):** cross-domain performance, ROI, efficiency, conversion rate, average revenue per user, accuracy and **customer lifetime value**.
+- **New AWS services for generative AI (task 2.3):** Amazon Bedrock, Amazon SageMaker AI, SageMaker JumpStart, Amazon Quick, Kiro, Strands Agents and Amazon Bedrock AgentCore. See [15](15-agentic-ai-and-new-aws-genai-services.md#aws-services-for-agentic-and-generative-ai-guide-12).
+- **Advantages of AWS generative AI services and infrastructure**, and **cost trade-offs**: see [15](15-agentic-ai-and-new-aws-genai-services.md#why-aws-for-generative-ai).

@@ -85,7 +85,7 @@ Guardrails can be applied across supported models. Check the current list of pol
 | Goal | Teach a task, format or style | Adapt to domain vocabulary and knowledge |
 | Example | Support replies in company tone | Medical or legal text |
 
-Custom models are typically accessed with **provisioned throughput**. Availability depends on the model; verify in the docs.
+Custom models can be used with **provisioned throughput** or deployed for **on-demand inference** with a custom model deployment, where you pay only for what you use; on-demand deployment of custom models is limited to certain Regions and models ([Set up inference for a custom model](https://docs.aws.amazon.com/bedrock/latest/userguide/model-customization-use.html)). Checked in iteration 4; earlier notes said custom models typically need provisioned throughput.
 
 ## Throughput and pricing
 
@@ -117,7 +117,7 @@ Related: [02 · Generative AI fundamentals](02-generative-ai-fundamentals.md) ·
 ### Privacy and model copies
 
 - Bedrock creates a copy of a selected foundation model that is accessible within your account; customisation changes your copy, not the provider's base model.
-- Your prompts, completions and customisation data are not shared with model providers to train their base models (per AWS documentation; verify current wording).
+- Your prompts, completions and customisation data are not shared with model providers: AWS states that content in Bedrock "is not used to improve the base models and is not shared with any model providers" ([Amazon Bedrock FAQs](https://aws.amazon.com/bedrock/faqs/)). Checked in iteration 4.
 
 ### Model choice factors
 
@@ -143,7 +143,7 @@ Training data is stored in Amazon S3. **Transfer learning** reuses a pre-trained
 
 ### RAG details
 
-- Knowledge base data sources can include Amazon S3, Confluence, SharePoint, Salesforce and web pages (verify current supported sources).
+- Knowledge base data sources can include Amazon S3, Confluence, SharePoint, Salesforce, web pages and a custom data source. Checked in iteration 4 ([Connect a data source](https://docs.aws.amazon.com/bedrock/latest/userguide/data-source-connectors.html)). The same page notes that from September 30, 2026, new connectors for Confluence, SharePoint, Salesforce and Web Crawler are no longer supported on customer-managed knowledge bases (existing ones keep working), and recommends Amazon Bedrock Managed Knowledge Base for those connectors.
 - Documents are **chunked**, converted to embeddings by an embedding model (which can differ from the generation model), and stored in a vector store for similarity (nearest-neighbour) search.
 - RAG vs fine-tuning: RAG updates knowledge by updating documents, does not change model weights, and suits frequently changing or proprietary data. Fine-tuning changes weights and suits style, tone or domain behaviour.
 
@@ -158,5 +158,12 @@ Training data is stored in Amazon S3. **Transfer learning** reuses a pre-trained
 
 - On-demand: charged per input/output token for text, per input token for embedding models, per image for image models.
 - Batch: discounted asynchronous processing with output in S3.
-- Provisioned throughput: committed model units for a term; typically required for custom models.
+- Provisioned throughput: committed model units for a term; one option for custom models, which can also be deployed for on-demand inference (iteration 4).
 - Temperature, top-p and top-k change behaviour, not price. Reducing tokens and choosing smaller models reduce cost.
+
+## Iteration 4 · additions from exam guide 1.2
+
+- **Prompt caching** reduces latency and input token cost for repeated long context: [15](15-agentic-ai-and-new-aws-genai-services.md#prompt-caching).
+- **Prompt Management** supports versions and comparing variants: [15](15-agentic-ai-and-new-aws-genai-services.md#prompt-versioning-and-management).
+- **Amazon Bedrock AgentCore** runs agents in production: [15](15-agentic-ai-and-new-aws-genai-services.md#amazon-bedrock-agentcore).
+- **Amazon Nova** models are available through Bedrock: [15](15-agentic-ai-and-new-aws-genai-services.md#amazon-nova).

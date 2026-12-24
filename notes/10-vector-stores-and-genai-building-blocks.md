@@ -1,6 +1,6 @@
 # 10 · Vector Stores and GenAI Building Blocks
 
-**Beyond the slides.** Tokens and embeddings are mentioned briefly in the slides; vector databases are not covered. This note uses well-established AWS knowledge; verify current vector support in the AWS docs.
+**Beyond the slides.** Tokens and embeddings are mentioned briefly in the slides; vector databases are not covered. This note uses well-established AWS knowledge; vector store options for Bedrock Knowledge Bases were checked against the AWS docs in iteration 4 (see below).
 
 ## Tokens, embeddings and context windows
 
@@ -18,7 +18,7 @@
 | Amazon Neptune Analytics | Graph data combined with vector similarity |
 | Amazon DocumentDB | Document database workloads that add vector search |
 | Amazon MemoryDB | In-memory, very low-latency vector search |
-| Amazon S3 Vectors | Storing and querying vectors directly in S3 (newer option; verify availability) |
+| Amazon S3 Vectors | Storing and querying vectors directly in S3; generally available since December 2, 2025 ([AWS announcement](https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-s3-vectors-generally-available/)); suited to infrequent queries and lower cost |
 
 ```mermaid
 flowchart TD
@@ -56,3 +56,7 @@ flowchart TD
 Trade-offs: bigger models and longer outputs usually cost more and take longer; smaller models are cheaper and faster but may be less capable.
 
 Related: [09 · Amazon Bedrock in depth](09-amazon-bedrock.md)
+
+## Iteration 4 · Bedrock Knowledge Bases vector stores
+
+The Bedrock documentation lists these vector stores for knowledge bases: Amazon OpenSearch Serverless, Amazon OpenSearch Service managed clusters, Amazon Aurora PostgreSQL, Amazon Neptune Analytics, Amazon S3 Vectors, and third-party stores Pinecone, Redis Enterprise Cloud and MongoDB Atlas ([Prerequisites for using a vector store](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base-setup.html)). Exam guide 1.2 names Amazon OpenSearch Service, Amazon Aurora, Amazon Neptune and Amazon RDS for PostgreSQL as examples of AWS services that store embeddings.

@@ -153,3 +153,8 @@ Besides AWS-only and customer-only duties, some controls are **shared**, such as
 MLOps extends DevOps to ML: version control of data, code and models; automation; continuous integration, delivery, retraining and monitoring.
 
 Related: [12 · GenAI challenges and risks](12-genai-challenges-and-risks.md) · [13 · Exam format and cloud basics](13-exam-format-and-cloud-basics.md)
+
+## Iteration 4 · additions from exam guide 1.2
+
+- Agent security (Amazon Bedrock AgentCore Identity, Policy in AgentCore), source citation, output filtering and validation, audit trails for AI interactions, hallucination detection and grounding (RAG grounding, output validation, confidence scoring), and the **Generative AI Security Scoping Matrix** are covered in [16](16-responsible-ai-security-governance-additions.md#domain-5--security).
+- **Scope note:** Amazon GuardDuty is mentioned above as a threat detection service, but it is on the **out-of-scope** list of exam guide 1.2. Amazon MSK (mentioned in [01](01-ai-ml-fundamentals.md#ml-development-lifecycle)) is also out of scope. Treat both as background.

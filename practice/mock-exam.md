@@ -2,7 +2,7 @@
 
 65 original questions, weighted roughly like the exam: Domain 1: 13, Domain 2: 17, Domain 3: 17, Domain 4: 9, Domain 5: 9. Includes multiple-response, ordering and matching items.
 
-- **Time:** 90 minutes, the real exam length (verify the current exam guide).
+- **Time:** 90 minutes, the real exam length (confirmed on the [certification page](https://aws.amazon.com/certification/certified-ai-practitioner/), iteration 4).
 - **Rules:** answer every question; for multiple response, select all that apply.
 - **Scoring:** a question counts only if fully correct. Record results on the [scoring sheet](mock-exam-answers.md#scoring-sheet).
 

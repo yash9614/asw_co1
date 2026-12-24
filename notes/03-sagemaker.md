@@ -45,11 +45,13 @@ Amazon SageMaker is a fully managed service for building, training and deploying
 | Option | Latency | Payload | Processing time | Use case |
 |---|---|---|---|---|
 | Real-time | Milliseconds to seconds | Up to 6 MB | Up to 60 s | Web/mobile apps, chatbots; always-on instances |
-| Serverless | Low, but cold starts possible | Up to 6 MB | Up to 60 s | Intermittent or unpredictable traffic; scales to zero |
+| Serverless | Low, but cold starts possible | Up to 6 MB (slides); up to 4 MB per current AWS docs | Up to 60 s | Intermittent or unpredictable traffic; scales to zero |
 | Asynchronous | Near real-time | Up to 1 GB | Up to 1 hour | Large payloads or long processing; queued requests, results in S3; can scale to zero |
 | Batch transform | Minutes to hours | Large datasets | Up to hours | Bulk scoring; no persistent endpoint |
 
-Limits are those given in the slides; AWS can change them, so check current documentation.
+Limits checked against the AWS documentation in iteration 4 ([Supported features](https://docs.aws.amazon.com/sagemaker/latest/dg/model-deploy-feature-matrix.html)): real-time payload under 6 MB with a request timeout under 60 seconds; serverless payload up to 4 MB (see the correction below); asynchronous payload up to 1 GB with processing up to one hour; batch transform up to 100 MB per invocation.
+
+**Iteration 4 correction:** the slides give a 6 MB serverless payload. Current AWS documentation lists the serverless payload as **up to 4 MB** (under 60 seconds timeout) ([Invoke a serverless endpoint](https://docs.aws.amazon.com/sagemaker/latest/dg/serverless-endpoints-invoke.html)). The table above keeps the slide value; use 4 MB.
 
 ## Pipelines steps
 
@@ -127,7 +129,7 @@ Proactive actions: retrain the model, audit upstream systems, fix data quality i
 - **Serverless:** configure memory size and maximum concurrent invocations; scales down to zero when idle; tolerates cold starts.
 - **Asynchronous:** the request is queued; the response returns an identifier and output location; input and output in S3; can send a notification when done; scales to zero.
 - **Batch transform:** input in S3 (CSV or JSON), output written to S3, no persistent endpoint.
-- The comparison table in the slides lists batch transform at up to 100 MB per invocation. Limits change, so verify in the AWS docs.
+- The comparison table in the slides lists batch transform at up to 100 MB per invocation. Confirmed in iteration 4: batch transform payload size is up to 100 MB ([Supported features](https://docs.aws.amazon.com/sagemaker/latest/dg/model-deploy-feature-matrix.html)).
 
 ### Data Wrangler details
 
@@ -171,3 +173,9 @@ Next: [04 · AWS AI services](04-aws-ai-services.md)
 - JumpStart supports fine-tuning pre-trained and foundation models with your data.
 - Data Wrangler can balance datasets, which can help reduce bias before training.
 - Ground Truth and A2I can use the Mechanical Turk workforce for labelling and review.
+
+## Iteration 4 · naming and pipeline services
+
+- **Amazon SageMaker AI:** Amazon SageMaker was renamed Amazon SageMaker AI on December 3, 2024 ([What is Amazon SageMaker AI?](https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html)). Exam guide 1.2 uses "Amazon SageMaker AI". The content of this note still applies.
+- **Services for each stage of an AI/ML pipeline (task 1.3):** the guide names Amazon Bedrock, Amazon Quick, Kiro and SageMaker AI as examples. SageMaker AI covers data preparation, training, deployment and monitoring; Bedrock gives API access to foundation models; Kiro is an AI development environment for building software; Amazon Quick helps business users analyse data and automate work. See [15 · Agentic AI and new AWS generative AI services](15-agentic-ai-and-new-aws-genai-services.md).
+- **Inference options:** the guide lists batch, real-time, asynchronous and serverless inferencing in task 1.1. See the table at the top of this note.

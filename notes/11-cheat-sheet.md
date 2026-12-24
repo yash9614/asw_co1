@@ -120,3 +120,29 @@ Practice: [round 1](../practice/practice-questions.md) · [round 2](../practice/
 | AWS Artifact Reports / Agreements | Download reports / accept agreements (e.g. BAA) |
 | Interpretability vs explainability | Understand directly vs explain with methods |
 | Exam scoring | 50 scored + 15 unscored; scaled 100–1,000; pass 700 |
+
+## Iteration 4 additions (exam guide 1.2)
+
+| Service / term | Remember |
+|---|---|
+| Agentic AI | Plans and acts over multiple steps with tools and memory |
+| Model Context Protocol (MCP) | Open standard connecting agents to tools and data |
+| Amazon Bedrock AgentCore | Deploy and operate agents securely at scale |
+| AgentCore Identity / Policy in AgentCore | Agent identity and access / rules limiting agent actions |
+| Strands Agents | Open-source SDK for building agents |
+| Kiro | AI-powered development environment |
+| Amazon Quick | AI assistant for work: analysis, automation, research (evolved from QuickSight) |
+| Amazon Nova | Amazon's foundation models in Bedrock |
+| AWS Transform | Agentic modernisation and migration |
+| Context engineering | Managing everything in the model's context |
+| Prompt caching | Reuse repeated long context: lower latency and input token cost |
+| In-context learning | Learn from examples in the prompt, no weight change |
+| Model distillation | Smaller student model imitates larger teacher |
+| Bedrock Prompt Management | Reusable prompts, variants and versions |
+| LLM-as-a-judge | A model scores another model's outputs |
+| Task completion rate / cost per interaction | Business alignment metrics for AI apps |
+| Generative AI Security Scoping Matrix | Scopes 1–5, from consumer app to self-trained model |
+| Confidence scoring / output validation | Hallucination detection |
+| Subgroup analysis | Compare performance across demographic groups |
+| Serverless inference payload | Up to 4 MB per current AWS docs (slides: 6 MB) |
+| Exam question types (guide 1.2) | Multiple choice and multiple response only |

@@ -122,3 +122,7 @@ Responsible AI applies at design, development, deployment, and monitoring and ev
 - **Amplified decision-making:** clarity and simplicity, especially under pressure; support reflection and accountability.
 - **Unbiased decision-making:** processes that identify and mitigate bias.
 - **Human and AI learning:** learning from experts, personalisation, accessible user-centered design.
+
+## Iteration 4 · additions from exam guide 1.2
+
+Guide 1.2 adds inclusivity, sustainability, legal risks, dataset characteristics, label quality, human audits, subgroup analysis, and human-centered design points (user feedback, AI decision transparency). These are covered in [16 · Responsible AI, security and governance additions](16-responsible-ai-security-governance-additions.md#domain-4--guidelines-for-responsible-ai).
