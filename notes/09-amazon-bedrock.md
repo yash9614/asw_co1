@@ -174,3 +174,9 @@ Training data is stored in Amazon S3. **Transfer learning** reuses a pre-trained
 - **Bedrock pricing:** on-demand charges per token with no commitment, which suits small budgets and flexibility; Provisioned Throughput reserves capacity.
 - **Trade-offs of customising a model:** training or heavily customising a model usually brings higher cost and higher implementation complexity than using a pre-trained model through an API.
 - **Fine-tuning data format:** labelled prompt and completion pairs.
+
+## Iteration 7 (from practice set 4)
+
+- **Confidential data in fine-tuning data:** a fine-tuned model can repeat parts of its fine-tuning data in responses. If confidential data was used by mistake, remove the customised model, strip the confidential details out of the training set and run the customisation again; masking or encrypting responses does not stop the model from generating it ([Encryption of custom models](https://docs.aws.amazon.com/bedrock/latest/userguide/encryption-custom-job.html)).
+- **Fine-tuning data format:** prompt–completion records in JSON Lines (JSONL), stored in Amazon S3.
+- **RAG pipeline timing:** embeddings of the source content and the vector search index can be built and refreshed offline in batch; embedding the user query, retrieving passages and generating the answer happen at query time.

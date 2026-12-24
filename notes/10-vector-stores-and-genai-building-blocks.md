@@ -73,3 +73,22 @@ flowchart LR
     M --> V[(Vector store: shared embedding space)]
     V --> R[Similarity search results]
 ```
+
+## Iteration 7 (from practice set 4)
+
+- **Amazon OpenSearch Service for RAG:** its k-nearest neighbour (k-NN) vector search finds the stored embeddings closest to a query embedding, which is what makes it usable as a vector store.
+
+```mermaid
+flowchart LR
+    subgraph Offline [Offline batch processing]
+        D[Source documents] --> C[Chunk documents]
+        C --> E[Create content embeddings]
+        E --> I[(Build or update vector index)]
+    end
+    subgraph Online [At query time]
+        U[User question] --> QE[Embed query]
+        QE --> R[Retrieve similar chunks]
+        I --> R
+        R --> G[Generate grounded answer]
+    end
+```

@@ -151,3 +151,8 @@ The guide's service lists are in [14 · Exam guide coverage map](14-exam-guide-c
 - **Amazon GuardDuty** and **Amazon MSK** appear in earlier notes but are on the guide's **out-of-scope** list. Know them as background only.
 - **Amazon Q Business** is no longer open to new customers; Amazon Quick is the in-scope assistant named in guide 1.2.
 - **Amazon Forecast** is no longer available to new customers ([Amazon Forecast](https://docs.aws.amazon.com/forecast/latest/dg/what-is-forecast.html)).
+
+## Iteration 7 (from practice set 4)
+
+- **Pillars of sustainability:** sustainability is commonly described through three pillars: social, economic and environmental.
+- **Efficient training hardware:** AWS Trainium (Amazon EC2 Trn instances) is designed for energy-efficient deep learning training; pairing efficient hardware with the smallest model that meets the quality requirement lowers environmental impact.

@@ -1,14 +1,14 @@
 # Practice Questions (AIF-C01 style)
 
-125 original practice questions written for this repo, not exam dumps. Each question is followed directly by its answer and explanation. Review links point to the notes. Questions are grouped by domain; Q1–Q40 are the original set, Q41–Q100 were added earlier, and Q101–Q125 are new in iteration 6.
+160 original practice questions written for this repo, not exam dumps. Each question is followed directly by its answer and explanation. Review links point to the notes. Questions are grouped by domain; Q1–Q40 are the original set, Q41–Q100 were added earlier, and Q101–Q125 were added in iteration 6, and Q126–Q160 are new in iteration 7.
 
 | Section | Questions |
 |---|---|
-| [Domain 1 · AI and ML fundamentals](#domain-1--ai-and-ml-fundamentals) | Q1–Q12, Q41–Q48, Q101–Q105 (25) |
-| [Domain 2 · Generative AI fundamentals](#domain-2--generative-ai-fundamentals) | Q13–Q20, Q49–Q64, Q106–Q111 (30) |
-| [Domain 3 · Foundation model applications](#domain-3--foundation-model-applications) | Q21–Q29, Q65–Q83, Q112–Q118 (35) |
-| [Domain 4 · Responsible AI](#domain-4--responsible-ai) | Q30–Q34, Q84–Q92, Q119–Q121 (17) |
-| [Domain 5 · Security, compliance and governance](#domain-5--security-compliance-and-governance) | Q35–Q40, Q93–Q100, Q122–Q125 (18) |
+| [Domain 1 · AI and ML fundamentals](#domain-1--ai-and-ml-fundamentals) | Q1–Q12, Q41–Q48, Q101–Q105, Q126–Q132 (32) |
+| [Domain 2 · Generative AI fundamentals](#domain-2--generative-ai-fundamentals) | Q13–Q20, Q49–Q64, Q106–Q111, Q133–Q140 (38) |
+| [Domain 3 · Foundation model applications](#domain-3--foundation-model-applications) | Q21–Q29, Q65–Q83, Q112–Q118, Q141–Q150 (45) |
+| [Domain 4 · Responsible AI](#domain-4--responsible-ai) | Q30–Q34, Q84–Q92, Q119–Q121, Q151–Q155 (22) |
+| [Domain 5 · Security, compliance and governance](#domain-5--security-compliance-and-governance) | Q35–Q40, Q93–Q100, Q122–Q125, Q156–Q160 (23) |
 
 ## Domain 1 · AI and ML fundamentals
 
@@ -310,6 +310,90 @@
 
 **Answer:** A
 **Explanation:** A multimodal embedding model maps text and images into one shared vector space, so a text query can match images and an image query can match similar images. A text-only embedding model cannot process images, and generation or summarisation models create content rather than support similarity search. ([10](../notes/10-vector-stores-and-genai-building-blocks.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q126. A logistics company trained a model that predicts delivery delays. When the deployed model receives data for a new shipment and returns a delay estimate, what is this process called?
+
+- A. Inference
+- B. Feature engineering
+- C. Hyperparameter tuning
+- D. Training
+
+**Answer:** A
+**Explanation:** Using a trained model to make predictions on new data is inference. Training is learning from historical data, feature engineering prepares inputs, and tuning searches training settings. ([01](../notes/01-ai-ml-fundamentals.md#key-terms))
+
+---
+
+### Q127. A team building its own large language model from private data wants to lower the environmental impact of training. Which Amazon EC2 instance family is built on AWS chips designed for efficient model training?
+
+- A. C series (compute optimised)
+- B. Trn series (AWS Trainium)
+- C. T series (burstable)
+- D. G series (graphics GPUs)
+
+**Answer:** B
+**Explanation:** Trn instances use AWS Trainium, which AWS designed for efficient deep learning training. C and T instances use CPUs, and G instances use GPUs aimed largely at graphics and lighter ML workloads. ([04](../notes/04-aws-ai-services.md#ai-hardware))
+
+---
+
+### Q128. A business analyst with no coding or ML experience wants to forecast holiday demand from internal sales data and external data. Which SageMaker capability lets the analyst build the forecast by selecting values in a visual interface?
+
+- A. Amazon SageMaker Ground Truth
+- B. SageMaker Model Monitor
+- C. Amazon SageMaker Canvas
+- D. Amazon SageMaker Neo
+
+**Answer:** C
+**Explanation:** SageMaker Canvas is a no-code visual tool for building models and forecasts. Ground Truth labels data, Model Monitor watches deployed models, and Neo optimises trained models for hardware. ([03](../notes/03-sagemaker.md#tools-suite))
+
+---
+
+### Q129. During training, an engineer sees that validation accuracy is still short of the target, and the model is not overfitting. Which change is most likely to improve accuracy with little extra effort?
+
+- A. Increase the temperature
+- B. Reduce the size of the training dataset
+- C. Reduce the number of epochs
+- D. Train for more epochs so the model sees the data more times
+
+**Answer:** D
+**Explanation:** Training for more epochs lets the model learn more from the data, as long as it does not start overfitting. Fewer epochs or less data usually lowers accuracy, and temperature is a setting used when generating output, not during training. ([01](../notes/01-ai-ml-fundamentals.md#hyperparameters))
+
+---
+
+### Q130. A security team wants to spot IP addresses that behave unusually compared with normal traffic, without having labelled examples of attacks. Which approach fits?
+
+- A. Anomaly detection
+- B. Linear regression
+- C. Speech recognition
+- D. Named entity recognition
+
+**Answer:** A
+**Explanation:** Anomaly detection learns normal patterns and flags unusual ones, and can work without labelled attacks. Named entity recognition and speech recognition process text and audio, and linear regression predicts numeric values. ([01](../notes/01-ai-ml-fundamentals.md#learning-types))
+
+---
+
+### Q131. A company is deciding between supervised and unsupervised learning for a project. Which statement correctly distinguishes them?
+
+- A. Supervised learning can only be used for images
+- B. Supervised learning uses labelled training data, while unsupervised learning finds patterns in unlabelled data
+- C. Unsupervised learning always needs more labels than supervised learning
+- D. Unsupervised learning requires a reward signal
+
+**Answer:** B
+**Explanation:** Supervised learning trains on labelled examples; unsupervised learning finds structure such as clusters in unlabelled data. Unsupervised learning needs no labels, supervised learning works on many data types, and rewards belong to reinforcement learning. ([01](../notes/01-ai-ml-fundamentals.md#learning-types))
+
+---
+
+### Q132. A furniture maker wants to predict the selling price of used furniture from its age, material and condition, using past sales with known prices. Which type of ML problem is this?
+
+- A. Clustering
+- B. Anomaly detection
+- C. Regression
+- D. Reinforcement learning
+
+**Answer:** C
+**Explanation:** Predicting a continuous numeric value such as price from labelled history is regression. Clustering groups unlabelled data, anomaly detection finds unusual records, and reinforcement learning learns from rewards. ([01](../notes/01-ai-ml-fundamentals.md#learning-types))
 
 ---
 
@@ -676,6 +760,104 @@
 
 **Answer:** B, D
 **Explanation:** Training or heavily customising a model usually costs more and is more complex to implement than using a pre-trained model. It also needs suitable training data, so the other options are wrong. ([09](../notes/09-amazon-bedrock.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q133. A clothing brand plans to use generative AI to write product descriptions for its online store. Which limitation of generative AI should the brand plan for?
+
+- A. The output can be biased, inaccurate or inappropriate, so human review is needed
+- B. Generative AI cannot produce text
+- C. Generative AI cannot follow product details given in the prompt
+- D. Generative AI cannot work with large datasets
+
+**Answer:** A
+**Explanation:** Generative AI can produce biased, inaccurate or inappropriate content, so outputs need review. It generates text, is trained on large datasets, and can use product details supplied in the prompt or through retrieval. ([02](../notes/02-generative-ai-fundamentals.md#capabilities-and-limitations))
+
+---
+
+### Q134. A product manager asks what a foundation model is. Which description is correct?
+
+- A. A database that stores model files
+- B. A big, general model trained beforehand on wide-ranging data, which teams can adapt to many later tasks
+- C. A theory of how neural networks represent data
+- D. A model trained for one narrow task in one domain only
+
+**Answer:** B
+**Explanation:** A foundation model is a big general model trained in advance on varied data, and it can be adapted to many tasks. It is not limited to one task, is not a theory, and is not a storage system. ([02](../notes/02-generative-ai-fundamentals.md#core-concepts))
+
+---
+
+### Q135. A company wants to deploy a pre-trained foundation model quickly from a catalogue of models and host it on endpoints in its own AWS account, including inside its VPC. Which SageMaker capability fits best?
+
+- A. Amazon Personalize
+- B. PartyRock
+- C. Amazon SageMaker JumpStart
+- D. Amazon SageMaker Ground Truth
+
+**Answer:** C
+**Explanation:** SageMaker JumpStart offers pre-trained and foundation models that can be deployed to SageMaker endpoints in your account. PartyRock is a no-code playground, Personalize gives recommendations, and Ground Truth labels data. ([03](../notes/03-sagemaker.md#tools-suite))
+
+---
+
+### Q136. A company must train a model on its private data and wants the training to have the least environmental impact. Which TWO practices support this goal? (Select TWO.)
+
+- A. Keep idle training instances running
+- B. Use energy-efficient training hardware such as AWS Trainium
+- C. Choose the smallest model that meets the quality requirement
+- D. Always train the largest possible model
+- E. Retrain from scratch for every experiment
+
+**Answer:** B, C
+**Explanation:** Efficient hardware and the smallest adequate model reduce energy use. Oversized models, idle instances and unnecessary retraining increase environmental impact. ([16](../notes/16-responsible-ai-security-governance-additions.md#responsible-model-selection-environmental-considerations-and-sustainability))
+
+---
+
+### Q137. A sustainability team asks which three pillars are commonly used to describe sustainability. Which answer is correct?
+
+- A. Social, economic and entrepreneurial
+- B. Technical, legal and environmental
+- C. Scientific, environmental and financial
+- D. Social, economic and environmental
+
+**Answer:** D
+**Explanation:** Sustainability is commonly described through social, economic and environmental pillars. The other combinations replace one of these pillars. ([16](../notes/16-responsible-ai-security-governance-additions.md#responsible-model-selection-environmental-considerations-and-sustainability))
+
+---
+
+### Q138. A company runs an application that uses few-shot prompting with many examples on Amazon Bedrock on-demand pricing. The application works well, and the company wants to lower its monthly cost. Which change helps?
+
+- A. Reduce the number of tokens in the prompt, for example by using fewer examples
+- B. Switch to Provisioned Throughput for a once-a-day workload
+- C. Add more examples to the prompt
+- D. Fine-tune the model
+
+**Answer:** A
+**Explanation:** On-demand pricing depends on tokens, so a shorter prompt with fewer examples lowers cost if quality stays acceptable. Fine-tuning adds training and hosting cost, more examples add tokens, and Provisioned Throughput is meant for steady high-volume traffic. ([15](../notes/15-agentic-ai-and-new-aws-genai-services.md#token-based-pricing))
+
+---
+
+### Q139. A travel company wants a generative AI assistant that writes itineraries, answers questions in several languages and summarises reviews. Which TWO are capabilities of generative AI that support this? (Select TWO.)
+
+- A. Summarising long documents
+- B. Guaranteeing factually correct answers
+- C. Generating new text from a prompt
+- D. Running only on labelled tabular data
+- E. Finding patterns in unlabelled data only
+
+**Answer:** A, C
+**Explanation:** Generating text and summarising documents are generative AI capabilities. Generative AI cannot guarantee correctness, is not limited to finding patterns or to labelled tabular data. ([02](../notes/02-generative-ai-fundamentals.md#capabilities-and-limitations))
+
+---
+
+### Q140. A company wants employees to experiment with foundation models and build small generative AI apps without writing code. Which AWS offering fits?
+
+- A. AWS Glue
+- B. PartyRock
+- C. Amazon Inspector
+- D. Amazon Macie
+
+**Answer:** B
+**Explanation:** PartyRock is a no-code playground for building generative AI apps. Inspector scans for vulnerabilities, Glue is data integration, and Macie finds sensitive data in S3. ([09](../notes/09-amazon-bedrock.md#partyrock))
 
 ---
 
@@ -1104,6 +1286,128 @@
 
 ---
 
+### Q141. A support team prepares examples for customising a Bedrock text model so it replies in the company style. Which TWO requirements must the training data meet? (Select TWO.)
+
+- A. The data is stored as image files
+- B. The dataset is in JSON Lines (JSONL) format
+- C. Each record contains a prompt and a completion
+- D. The data must be unlabelled
+- E. The data must be stored in a CSV text file only
+
+**Answer:** B, C
+**Explanation:** Bedrock fine-tuning for text uses labelled prompt–completion records in JSONL format. Images, unlabelled data and CSV-only files do not meet this format. ([09](../notes/09-amazon-bedrock.md#fine-tuning-data-formats))
+
+---
+
+### Q142. A company fine-tuned a Bedrock model on data that contained confidential customer details. It now worries that the model could repeat that data in its responses. What should the company do?
+
+- A. Encrypt the responses with AWS KMS
+- B. Turn on Amazon Macie for the responses
+- C. Mask the responses with dynamic data masking
+- D. Remove the fine-tuned model, strip the confidential details out of its training data, and run customisation once more
+
+**Answer:** D
+**Explanation:** A customised model can echo what it was trained on, so the fix is to remove it, strip the sensitive details from the data and customise again. Masking or encrypting responses does not stop the model from generating the data, and Macie finds sensitive data in S3. ([09](../notes/09-amazon-bedrock.md#iteration-7-from-practice-set-4))
+
+---
+
+### Q143. A RAG application uses Amazon OpenSearch Service as its vector store. Which OpenSearch capability makes it suitable for finding the most similar document chunks?
+
+- A. Nearest neighbour (k-NN) vector search
+- B. Integration with S3 for snapshots
+- C. SQL support only
+- D. Geospatial queries
+
+**Answer:** A
+**Explanation:** OpenSearch supports k-nearest neighbour vector search, which finds embeddings closest to the query embedding. Geospatial queries, snapshots and SQL do not perform vector similarity search. ([10](../notes/10-vector-stores-and-genai-building-blocks.md#vector-stores-on-aws))
+
+---
+
+### Q144. A publisher runs a RAG application over content that is updated daily and wants fast responses for users. Which TWO steps of the RAG pipeline can run offline as batch processing? (Select TWO.)
+
+- A. Creating embeddings for the published content
+- B. Generating the answer for the user
+- C. Creating embeddings for each user query
+- D. Building or updating the search index
+- E. Retrieving relevant content for a user query
+
+**Answer:** A, D
+**Explanation:** Content embeddings and the search index can be prepared ahead of time in batch, and refreshed when content changes. Query embeddings, retrieval and answer generation happen when the user asks a question. ([09](../notes/09-amazon-bedrock.md#rag-details))
+
+---
+
+### Q145. A children's education app uses Amazon Bedrock to generate new stories. The company must keep hateful or racist content and topics unsuitable for minors out of the stories. Which feature fits?
+
+- A. Amazon Bedrock playgrounds
+- B. Amazon Bedrock Guardrails
+- C. Amazon GuardDuty
+- D. AWS Artifact
+
+**Answer:** B
+**Explanation:** Guardrails filter harmful content and block denied topics in generative AI applications. GuardDuty detects threats in AWS accounts and is out of scope for the exam, playgrounds are for testing prompts, and Artifact provides compliance reports. ([09](../notes/09-amazon-bedrock.md#guardrails))
+
+---
+
+### Q146. A support chatbot on Amazon Bedrock was hit by a prompt template attack. Which measure helps reduce the risk of the model being manipulated into unwanted actions or revealing sensitive data?
+
+- A. Use a smaller model only
+- B. Reduce the number of input tokens
+- C. Use a hardened prompt template that tells the model to detect and refuse attack patterns
+- D. Raise the temperature
+
+**Answer:** C
+**Explanation:** A well-designed prompt template or system prompt can instruct the model to recognise and refuse manipulative requests, ideally together with Guardrails. Temperature, token limits and model size do not prevent prompt attacks. ([12](../notes/12-genai-challenges-and-risks.md#prompt-misuse))
+
+---
+
+### Q147. A retailer wants to generate personalised product descriptions with a foundation model, with the least operational effort and no training. Which technique fits?
+
+- A. Fine-tuning
+- B. Few-shot prompting with many examples
+- C. Continued pre-training
+- D. Zero-shot prompting
+
+**Answer:** D
+**Explanation:** Zero-shot prompting needs only a clear instruction, so it has the least effort. Few-shot needs examples, and fine-tuning and continued pre-training need training data and compute. ([05](../notes/05-foundation-model-applications.md#prompt-engineering-32))
+
+---
+
+### Q148. An online retailer wants its support assistant on Amazon Bedrock to handle repetitive requests and carry out multi-step workflows by calling company APIs. Which Bedrock capability provides this?
+
+- A. Agents for Amazon Bedrock
+- B. Model evaluation jobs
+- C. Amazon Bedrock playgrounds
+- D. Batch inference
+
+**Answer:** A
+**Explanation:** Bedrock agents automate repetitive tasks and orchestrate multi-step workflows by calling APIs. Evaluation jobs compare models, batch inference processes offline jobs, and playgrounds test prompts. ([09](../notes/09-amazon-bedrock.md#agents))
+
+---
+
+### Q149. A developer wants to reduce hallucinations in a support bot by giving the model relevant passages from company documents at query time. Which design pattern is this?
+
+- A. Prompt caching
+- B. Retrieval Augmented Generation (RAG)
+- C. Model distillation
+- D. Continued pre-training
+
+**Answer:** B
+**Explanation:** RAG retrieves relevant passages and adds them to the prompt so answers are grounded in company data. Distillation makes smaller models, prompt caching reuses repeated context, and continued pre-training changes model weights. ([05](../notes/05-foundation-model-applications.md#customisation-options-general-aws-knowledge))
+
+---
+
+### Q150. A team wants generated answers to be shorter and stop once the model writes a specific marker. Which inference setting controls this?
+
+- A. Temperature
+- B. Top-p
+- C. A stop sequence
+- D. Top-k
+
+**Answer:** C
+**Explanation:** A stop sequence ends generation when the marker appears. Top-p, temperature and top-k control how varied the output is. ([02](../notes/02-generative-ai-fundamentals.md#inference-parameters))
+
+---
+
 ## Domain 4 · Responsible AI
 
 ### Q30. A facial recognition model is trained mostly on one demographic group. Which bias is this?
@@ -1310,6 +1614,67 @@
 
 **Answer:** D
 **Explanation:** Grounding answers in verified sources supports accuracy and truthfulness, which are responsible AI concerns, and can reduce hallucinations. RAG does not make output deterministic, replace access control, or guarantee correctness. ([06](../notes/06-responsible-ai.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q151. A diagnostic tool built on a foundation model must be transparent, and its predictions must be explainable to meet regulatory requirements. Which approach fits?
+
+- A. Collect more unlabelled data
+- B. Use Amazon Inspector to configure compliance
+- C. Encrypt training data with Amazon Macie
+- D. Generate metrics, reports and examples with Amazon SageMaker Clarify
+
+**Answer:** D
+**Explanation:** SageMaker Clarify provides explainability through feature attributions, reports and examples. Inspector scans for vulnerabilities, Macie finds sensitive data, and more unlabelled data does not explain predictions. ([03](../notes/03-sagemaker.md#clarify-explainability))
+
+---
+
+### Q152. A law firm builds an LLM to help prepare legal documents and wants to avoid harmful or unfair outcomes. Which TWO responsible AI practices should it use? (Select TWO.)
+
+- A. Adjust the temperature
+- B. Evaluate the model with fairness metrics
+- C. Avoid checking outputs
+- D. Increase max tokens
+- E. Augment or modify the training data to reduce bias
+
+**Answer:** B, E
+**Explanation:** Fairness metrics reveal unfair outcomes, and improving the training data can reduce bias. Temperature and max tokens change generation settings, and skipping output checks increases risk. ([16](../notes/16-responsible-ai-security-governance-additions.md#detecting-and-monitoring-bias-trustworthiness-and-truthfulness))
+
+---
+
+### Q153. A forecasting team writes a report explaining its models to stakeholders. Which item best helps stakeholders see how a single feature influences predictions while other features are held constant?
+
+- A. A partial dependence plot
+- B. A table of convergence values
+- C. A sample of the training data
+- D. The model training code
+
+**Answer:** A
+**Explanation:** A partial dependence plot shows how one feature affects predictions while others are held constant. Code, data samples and convergence tables do not show feature effects. ([06](../notes/06-responsible-ai.md#explainability-and-transparency))
+
+---
+
+### Q154. A company uses a generative AI image tool and is worried about harmful or offensive images. Which practice best supports responsible use?
+
+- A. Increase the temperature to maximum
+- B. Apply content filters and review outputs before publishing
+- C. Publish all outputs without review
+- D. Disable logging
+
+**Answer:** B
+**Explanation:** Content filters such as Guardrails and human review reduce the chance that harmful outputs reach users. Unreviewed publishing, high temperature and disabled logging increase risk. ([12](../notes/12-genai-challenges-and-risks.md#toxicity))
+
+---
+
+### Q155. A bank wants customers to understand why an AI system declined their application and to be able to give feedback. Which responsible AI feature does this support?
+
+- A. Larger context windows
+- B. Higher throughput
+- C. Explainability and human-centered design
+- D. Lower storage cost
+
+**Answer:** C
+**Explanation:** Explaining decisions and collecting feedback are part of explainability and human-centered design. Throughput, storage cost and context windows are technical properties. ([16](../notes/16-responsible-ai-security-governance-additions.md#human-centered-design-for-explainable-ai))
 
 ---
 
@@ -1530,6 +1895,67 @@
 
 **Answer:** C, D
 **Explanation:** Responsibility grows with ownership: Scope 1 (consumer app) has the least, and Scope 5 (self-trained model) has the most. Fine-tuning (Scope 4) gives more ownership than a consumer app, and Region does not define the scope. ([16](../notes/16-responsible-ai-security-governance-additions.md#generative-ai-security-scoping-matrix))
+
+---
+
+### Q156. A media company runs workloads on Amazon EC2 and containers. It wants to find software vulnerabilities in EC2 instances and ECR container images and get remediation recommendations. Which AWS service fits?
+
+- A. Amazon Inspector
+- B. AWS CloudTrail
+- C. AWS Config
+- D. AWS Artifact
+
+**Answer:** A
+**Explanation:** Amazon Inspector scans EC2 instances, container images and Lambda for vulnerabilities and provides findings. CloudTrail logs API calls, Config tracks configurations, and Artifact provides compliance reports. ([07](../notes/07-security-compliance-governance.md#security-service-details))
+
+---
+
+### Q157. A financial firm wants an audit trail of every API call to Amazon Bedrock, including the time, the identity of the caller and the model accessed. Which AWS service provides this?
+
+- A. AWS Trusted Advisor
+- B. AWS CloudTrail
+- C. Amazon GuardDuty
+- D. AWS Audit Manager
+
+**Answer:** B
+**Explanation:** AWS CloudTrail records API calls with details such as time, identity and requested resources. Audit Manager collects audit evidence, Trusted Advisor gives best-practice checks, and GuardDuty detects threats. ([07](../notes/07-security-compliance-governance.md#security-services))
+
+---
+
+### Q158. A company maps its generative AI projects with the AWS framework that ranks them by how much of the solution the company owns. Which of these options leaves the company with the greatest ownership of security responsibilities?
+
+- A. Fine-tuning an existing foundation model with business data
+- B. Using a third-party enterprise application with embedded generative AI features
+- C. Creating its own generative model entirely from the ground up, using data the company owns
+- D. Building an application on an existing third-party foundation model
+
+**Answer:** C
+**Explanation:** The highest scope, where the organisation trains its own model from the ground up, gives it the most ownership and therefore the most security responsibility. Enterprise apps, pre-trained models and fine-tuned models are lower scopes. ([16](../notes/16-responsible-ai-security-governance-additions.md#generative-ai-security-scoping-matrix))
+
+---
+
+### Q159. A company wants to control which users and roles can invoke specific Amazon Bedrock models. Which AWS service should it use?
+
+- A. Amazon QuickSight
+- B. Amazon Macie
+- C. Amazon Rekognition
+- D. AWS Identity and Access Management (IAM)
+
+**Answer:** D
+**Explanation:** IAM policies define who can call which Bedrock models and actions. Macie finds sensitive data, Rekognition analyses images, and QuickSight is business intelligence. ([07](../notes/07-security-compliance-governance.md#securing-ai-systems))
+
+---
+
+### Q160. A clinic keeps records that feed its prediction models in Amazon S3 buckets and must keep them protected both while stored and while moving across networks. Which TWO measures help? (Select TWO.)
+
+- A. Share access keys in application code
+- B. Make the bucket public for easier access
+- C. Turn off access logging
+- D. Use TLS for data in transit
+- E. Encrypt data at rest with AWS KMS
+
+**Answer:** D, E
+**Explanation:** KMS encryption protects data at rest and TLS protects data in transit. Public buckets, exposed keys and disabled logging weaken security. ([07](../notes/07-security-compliance-governance.md#securing-ai-systems))
 
 ---
 
