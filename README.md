@@ -25,7 +25,7 @@ Study notes for the **AWS Certified AI Practitioner (AIF-C01)** exam, built from
 - [09 · Amazon Bedrock in depth](notes/09-amazon-bedrock.md): model choice, Knowledge Bases, Agents, Guardrails, evaluation, customisation, pricing (beyond the slides)
 - [10 · Vector stores and GenAI building blocks](notes/10-vector-stores-and-genai-building-blocks.md): tokens, embeddings, context windows, vector stores on AWS, GenAI metrics, cost/latency trade-offs (beyond the slides)
 - [11 · Cheat sheet and flashcards](notes/11-cheat-sheet.md): service ↔ use case, definitions, metric ↔ task, 20 flashcards
-- [Practice questions](practice/practice-questions.md): 100 original questions, each followed directly by its answer and explanation
+- [Practice questions](practice/practice-questions.md): 125 original questions, each followed directly by its answer and explanation
 - [Practice questions — round 2](practice/practice-questions-round2.md): 55 original questions, including multiple-response, ordering and matching items
 - [12 · GenAI challenges and risks](notes/12-genai-challenges-and-risks.md): toxicity, hallucinations, plagiarism, prompt misuse
 - [13 · Exam format and cloud basics](notes/13-exam-format-and-cloud-basics.md): question types, scoring, cloud models
@@ -81,3 +81,18 @@ Checked the notes against the official AIF-C01 exam guide version 1.2 (October 2
 Added exam-style practice based on six practice-question PDFs (bootcamp practice sets) supplied by Ron. The PDFs were used only to identify frequently tested topics and question patterns; no question text from them is reproduced. New: [exam-style questions](practice/exam-style-questions.md), [exam-style patterns](practice/exam-style-patterns.md), and an Iteration 5 section in [08 · Exam tips and traps](notes/08-exam-tips-and-traps.md).
 - Six practice-question PDFs supplied for iteration 5 (practice sets from the AIF-C01 bootcamp provider). Used only as a guide to topic frequency and question style; all questions written for iteration 5 are original.
 - Official AIF-C01 exam guide version 1.2 for the question types used.
+
+## Iteration 6
+
+Added material from three practice-question PDFs supplied by Ron (two labelled "set 2" and one labelled "Set III", 7, 13 and 22 image-only pages, about 68 questions in total). The PDFs were used only to find topics that the notes covered thinly; no question text is reproduced. New "Iteration 6 (from the practice sets)" sections were added to notes 01, 02, 03, 04, 05, 06, 07, 09, 10 and 12, with four Mermaid diagrams (vision task choice, SageMaker inference option choice, multilingual call analytics pipeline, multimodal embedding search). 25 original questions (Q101–Q125) were added to [practice questions](practice/practice-questions.md), each followed directly by its answer and explanation.
+
+References for iteration 6:
+
+- Three practice-question PDFs supplied by Ron for iteration 6 (image-only; two labelled "set 2", one labelled "Set III"). Used only as a guide to topics; the PDFs are not committed and no question text is reproduced.
+- [Amazon SageMaker Ground Truth Plus](https://docs.aws.amazon.com/sagemaker/latest/dg/gtp.html)
+- [SageMaker Neo](https://docs.aws.amazon.com/sagemaker/latest/dg/neo.html)
+- [Titan Multimodal Embeddings G1 model card](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-multimodal-embeddings-g1.html)
+- [Amazon Q Developer code references](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/code-reference.html)
+- [AWS Artifact email notifications](https://aws.amazon.com/about-aws/whats-new/2023/08/aws-artifact-email-notifications/)
+- [Bedrock encryption of knowledge base resources](https://docs.aws.amazon.com/bedrock/latest/userguide/encryption-kb.html)
+- [Amazon Transcribe custom language models](https://docs.aws.amazon.com/transcribe/latest/dg/custom-language-models.html)

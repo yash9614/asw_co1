@@ -167,3 +167,10 @@ Training data is stored in Amazon S3. **Transfer learning** reuses a pre-trained
 - **Prompt Management** supports versions and comparing variants: [15](15-agentic-ai-and-new-aws-genai-services.md#prompt-versioning-and-management).
 - **Amazon Bedrock AgentCore** runs agents in production: [15](15-agentic-ai-and-new-aws-genai-services.md#amazon-bedrock-agentcore).
 - **Amazon Nova** models are available through Bedrock: [15](15-agentic-ai-and-new-aws-genai-services.md#amazon-nova).
+
+## Iteration 6 (from the practice sets)
+
+- **Agents for Amazon Bedrock** automate repetitive tasks and orchestrate multi-step workflows by calling APIs, which helps handle large volumes of support requests.
+- **Bedrock pricing:** on-demand charges per token with no commitment, which suits small budgets and flexibility; Provisioned Throughput reserves capacity.
+- **Trade-offs of customising a model:** training or heavily customising a model usually brings higher cost and higher implementation complexity than using a pre-trained model through an API.
+- **Fine-tuning data format:** labelled prompt and completion pairs.

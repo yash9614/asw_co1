@@ -158,3 +158,12 @@ Related: [12 · GenAI challenges and risks](12-genai-challenges-and-risks.md) ·
 
 - Agent security (Amazon Bedrock AgentCore Identity, Policy in AgentCore), source citation, output filtering and validation, audit trails for AI interactions, hallucination detection and grounding (RAG grounding, output validation, confidence scoring), and the **Generative AI Security Scoping Matrix** are covered in [16](16-responsible-ai-security-governance-additions.md#domain-5--security).
 - **Scope note:** Amazon GuardDuty is mentioned above as a threat detection service, but it is on the **out-of-scope** list of exam guide 1.2. Amazon MSK (mentioned in [01](01-ai-ml-fundamentals.md#ml-development-lifecycle)) is also out of scope. Treat both as background.
+
+## Iteration 6 (from the practice sets)
+
+- **KMS permissions for Bedrock:** if Bedrock reads data encrypted with a customer managed KMS key (for example S3 data for a knowledge base or fine-tuning), the IAM role Bedrock uses needs permission to use that key, such as `kms:Decrypt`. Making buckets public or changing prompts does not fix key permissions ([Encryption of knowledge base resources](https://docs.aws.amazon.com/bedrock/latest/userguide/encryption-kb.html)).
+- **AWS PrivateLink:** use interface VPC endpoints so workloads in a private VPC reach Amazon Bedrock without internet access. NAT and internet gateways route to the internet; Site-to-Site VPN connects on-premises networks.
+- **AWS CloudTrail** records API calls, including denied calls to Bedrock, so it helps find unauthorised access attempts. **IAM** controls who can call Bedrock.
+- **AWS Artifact notifications:** subscribe to email notifications when new reports or agreements, or new versions, become available ([AWS Artifact notifications](https://aws.amazon.com/about-aws/whats-new/2023/08/aws-artifact-email-notifications/)).
+- **AWS KMS** protects data privacy through encryption; CloudTrail, Shield and WAF cover logging, DDoS protection and web filtering.
+- **Amazon Bedrock Guardrails vs IAM:** Guardrails check inputs and outputs for safety policies, filter harmful content and block denied topics; IAM manages identities, roles and permissions.

@@ -160,3 +160,10 @@ Next: [03 · Amazon SageMaker](03-sagemaker.md)
 - **Business value metrics for generative AI (task 2.2):** cross-domain performance, ROI, efficiency, conversion rate, average revenue per user, accuracy and **customer lifetime value**.
 - **New AWS services for generative AI (task 2.3):** Amazon Bedrock, Amazon SageMaker AI, SageMaker JumpStart, Amazon Quick, Kiro, Strands Agents and Amazon Bedrock AgentCore. See [15](15-agentic-ai-and-new-aws-genai-services.md#aws-services-for-agentic-and-generative-ai-guide-12).
 - **Advantages of AWS generative AI services and infrastructure**, and **cost trade-offs**: see [15](15-agentic-ai-and-new-aws-genai-services.md#why-aws-for-generative-ai).
+
+## Iteration 6 (from the practice sets)
+
+- **Context window:** the maximum number of tokens a model can handle in one request. Check it when a question asks how much information fits into a prompt.
+- **Amazon Q Developer:** generates code suggestions, explains and upgrades code, and offers **reference tracking**: it can flag suggestions similar to open-source code and show the source repository and licence ([Using code references](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/code-reference.html)). It is not a serverless runtime, a voice interface or a speech-to-text service.
+- **Runtime efficiency metric:** average response time (latency) measures how quickly a deployed model answers; training time per epoch and instance counts describe training, not runtime.
+- **Business use cases of LLMs:** summarising documents, answering questions, classification such as sentiment, generating text or code, and turning natural language into SQL.

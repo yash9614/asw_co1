@@ -1,14 +1,14 @@
 # Practice Questions (AIF-C01 style)
 
-100 original practice questions written for this repo, not exam dumps. Each question is followed directly by its answer and explanation. Review links point to the notes. Questions are grouped by domain; Q1–Q40 are the original set and Q41–Q100 are new.
+125 original practice questions written for this repo, not exam dumps. Each question is followed directly by its answer and explanation. Review links point to the notes. Questions are grouped by domain; Q1–Q40 are the original set, Q41–Q100 were added earlier, and Q101–Q125 are new in iteration 6.
 
 | Section | Questions |
 |---|---|
-| [Domain 1 · AI and ML fundamentals](#domain-1--ai-and-ml-fundamentals) | Q1–Q12, Q41–Q48 (20) |
-| [Domain 2 · Generative AI fundamentals](#domain-2--generative-ai-fundamentals) | Q13–Q20, Q49–Q64 (24) |
-| [Domain 3 · Foundation model applications](#domain-3--foundation-model-applications) | Q21–Q29, Q65–Q83 (28) |
-| [Domain 4 · Responsible AI](#domain-4--responsible-ai) | Q30–Q34, Q84–Q92 (14) |
-| [Domain 5 · Security, compliance and governance](#domain-5--security-compliance-and-governance) | Q35–Q40, Q93–Q100 (14) |
+| [Domain 1 · AI and ML fundamentals](#domain-1--ai-and-ml-fundamentals) | Q1–Q12, Q41–Q48, Q101–Q105 (25) |
+| [Domain 2 · Generative AI fundamentals](#domain-2--generative-ai-fundamentals) | Q13–Q20, Q49–Q64, Q106–Q111 (30) |
+| [Domain 3 · Foundation model applications](#domain-3--foundation-model-applications) | Q21–Q29, Q65–Q83, Q112–Q118 (35) |
+| [Domain 4 · Responsible AI](#domain-4--responsible-ai) | Q30–Q34, Q84–Q92, Q119–Q121 (17) |
+| [Domain 5 · Security, compliance and governance](#domain-5--security-compliance-and-governance) | Q35–Q40, Q93–Q100, Q122–Q125 (18) |
 
 ## Domain 1 · AI and ML fundamentals
 
@@ -250,6 +250,66 @@
 
 **Answer:** A
 **Explanation:** Suggesting items based on the behaviour of similar users is a recommendation task (Amazon Personalize is the AWS service for it). Anomaly detection finds unusual records, forecasting predicts future values, and speech recognition turns audio into text. ([01](../notes/01-ai-ml-fundamentals.md#iteration-4--additions-from-exam-guide-12))
+
+---
+
+### Q101. A credit union wants a model that sorts loan applications into approved or declined, and regulators require the team to document exactly how the model reaches each decision by following its internal steps. Which model type best meets this requirement?
+
+- A. A decision tree
+- B. A diffusion model
+- C. A deep neural network
+- D. A large language model
+
+**Answer:** A
+**Explanation:** A decision tree follows a visible path of if-then splits, so the team can document how each decision is made. Neural networks, LLMs and diffusion models are complex black-box models that need separate explanation methods. ([06](../notes/06-responsible-ai.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q102. A manufacturer has a small dataset of images of a new machine part. Instead of training a vision model from scratch, it starts from a model already trained on millions of general images and adapts it to its parts. Which strategy is this?
+
+- A. Rule-based programming
+- B. Unsupervised clustering
+- C. Increasing the number of epochs
+- D. Transfer learning
+
+**Answer:** D
+**Explanation:** Transfer learning reuses knowledge from a pre-trained model for a related task, which saves data, time and compute. Clustering finds groups without labels, changing epochs only changes training length, and rules do not learn from data. ([01](../notes/01-ai-ml-fundamentals.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q103. A labelling company wants AWS to run the whole data labelling workflow, including supplying a trained expert workforce, so its own staff do not have to build labelling applications or manage labellers. Which SageMaker offering fits?
+
+- A. SageMaker Feature Store
+- B. SageMaker Ground Truth Plus
+- C. SageMaker Model Monitor
+- D. SageMaker Clarify
+
+**Answer:** B
+**Explanation:** SageMaker Ground Truth Plus is a turnkey labelling service in which AWS sets up the workflow and an expert workforce labels the data. Ground Truth lets you choose and manage the workforce yourself. Model Monitor watches deployed models, Clarify detects bias and explains predictions, and Feature Store stores features. ([03](../notes/03-sagemaker.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q104. A team has trained an image model and wants to compile and optimise it so it runs faster and uses fewer resources on edge devices and cloud instances. Which SageMaker capability does this?
+
+- A. SageMaker Canvas
+- B. SageMaker Ground Truth
+- C. SageMaker Neo
+- D. SageMaker Model Cards
+
+**Answer:** C
+**Explanation:** SageMaker Neo compiles and optimises trained models for the target hardware so they run faster with less memory. Ground Truth labels data, Canvas builds models without code, and Model Cards document models. ([03](../notes/03-sagemaker.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q105. An online photo library wants users to search its catalogue by typing a description or by uploading a picture, and get visually and semantically similar photos back. Which type of model should power the search?
+
+- A. A multimodal embedding model
+- B. A text-only embedding model
+- C. A text summarisation model
+- D. An image generation model
+
+**Answer:** A
+**Explanation:** A multimodal embedding model maps text and images into one shared vector space, so a text query can match images and an image query can match similar images. A text-only embedding model cannot process images, and generation or summarisation models create content rather than support similarity search. ([10](../notes/10-vector-stores-and-genai-building-blocks.md#iteration-6-from-the-practice-sets))
 
 ---
 
@@ -543,6 +603,79 @@
 
 **Answer:** B
 **Explanation:** Short-term memory holds context within a session, while long-term memory keeps information across sessions. A vector index stores embeddings, and model weights are learned parameters. ([15](../notes/15-agentic-ai-and-new-aws-genai-services.md#core-agentic-concepts-named-in-the-exam-guide))
+
+---
+
+### Q106. A software team wants an AI coding assistant that suggests code, shows the source and licence of suggestions that resemble open-source code, and helps upgrade applications. Which AWS service fits?
+
+- A. Amazon Q Developer
+- B. AWS Lambda
+- C. Amazon Transcribe
+- D. Amazon Comprehend
+
+**Answer:** A
+**Explanation:** Amazon Q Developer suggests and explains code and can flag suggestions similar to open-source code with reference and licence information. Transcribe converts speech to text, Lambda runs code, and Comprehend analyses text. ([02](../notes/02-generative-ai-fundamentals.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q107. A publishing company wants to know the maximum amount of text a foundation model can take in and produce in a single request, so it can decide how long its documents can be. Which model attribute should it check?
+
+- A. Temperature
+- B. The context window
+- C. Batch size
+- D. Top-k
+
+**Answer:** B
+**Explanation:** The context window is the maximum number of tokens a model can handle in one request. Temperature and top-k control output variety, and batch size is how many samples are processed together. ([02](../notes/02-generative-ai-fundamentals.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q108. A startup wants to call foundation models on Amazon Bedrock and pay only for what it uses, with no long-term commitment. Which pricing model fits?
+
+- A. On-demand
+- B. Spot Instances
+- C. Provisioned Throughput
+- D. Reserved capacity for one year
+
+**Answer:** A
+**Explanation:** On-demand pricing charges per token used and needs no commitment. Provisioned Throughput reserves capacity, usually with a commitment, and Spot Instances are an EC2 pricing option, not a Bedrock one. ([09](../notes/09-amazon-bedrock.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q109. A research library wants an LLM application that pulls out the main points from scanned reports, transcripts and web articles. Which type of application meets this need?
+
+- A. A translation system
+- B. A summarisation application
+- C. A speech recognition system
+- D. A recommendation engine
+
+**Answer:** B
+**Explanation:** Extracting the main points from long texts is summarisation, a core generative AI task. Recommendations suggest items, translation changes language, and speech recognition converts audio to text. ([02](../notes/02-generative-ai-fundamentals.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q110. An operations team wants to measure how quickly its deployed generative AI application responds to user requests at runtime. Which metric fits?
+
+- A. Number of model parameters
+- B. Training time per epoch
+- C. Average response time (latency)
+- D. Customer lifetime value
+
+**Answer:** C
+**Explanation:** Average response time measures how long the application takes to answer at runtime. Training time per epoch and parameter counts describe training or model size, and customer lifetime value is a business metric. ([02](../notes/02-generative-ai-fundamentals.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q111. A company compares two ways to build a generative AI solution: using a pre-trained foundation model through an API, or training its own model on its proprietary data. Which TWO are typical trade-offs of training or heavily customising its own model? (Select TWO.)
+
+- A. Lower cost
+- B. Higher cost
+- C. No need for training data
+- D. Higher implementation complexity
+- E. Less implementation effort
+
+**Answer:** B, D
+**Explanation:** Training or heavily customising a model usually costs more and is more complex to implement than using a pre-trained model. It also needs suitable training data, so the other options are wrong. ([09](../notes/09-amazon-bedrock.md#iteration-6-from-the-practice-sets))
 
 ---
 
@@ -886,6 +1019,91 @@
 
 ---
 
+### Q112. A retailer wants an LLM on Amazon Bedrock to label product reviews as positive or negative. Its prompt shows three reviews with their correct labels before the new review to classify. Which prompting technique is this?
+
+- A. Few-shot prompting
+- B. Chain-of-thought prompting
+- C. Zero-shot prompting
+- D. Negative prompting
+
+**Answer:** A
+**Explanation:** Giving a few labelled examples in the prompt is few-shot prompting. Zero-shot gives no examples, negative prompting says what to avoid, and chain-of-thought asks for step-by-step reasoning. ([05](../notes/05-foundation-model-applications.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q113. A bank wants its LLM to give more consistent answers when the same question is asked repeatedly. Which change to the inference parameters helps most?
+
+- A. Increase max tokens
+- B. Decrease the temperature
+- C. Increase the temperature
+- D. Increase top-k
+
+**Answer:** B
+**Explanation:** A lower temperature makes the model favour the most likely tokens, so outputs are more focused and consistent. Higher temperature or top-k increases variety, and max tokens only limits length. ([05](../notes/05-foundation-model-applications.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q114. An online shop wants an LLM to write product descriptions from a clear instruction, with the least operational overhead. It does not want to prepare examples or train the model. Which technique fits?
+
+- A. Continued pre-training
+- B. Fine-tuning
+- C. Zero-shot prompting
+- D. Few-shot prompting
+
+**Answer:** C
+**Explanation:** Zero-shot prompting needs only a clear instruction, so it has the least overhead. Few-shot needs prepared examples, and fine-tuning and continued pre-training need training data and compute. ([05](../notes/05-foundation-model-applications.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q115. A medical research group wants an LLM to answer questions using the group's own knowledge base, FAQs and policies, so answers are more consistent and grounded. Which technique fits?
+
+- A. Reducing the context window
+- B. Raising the temperature
+- C. Increasing max tokens
+- D. Retrieval Augmented Generation (RAG)
+
+**Answer:** D
+**Explanation:** RAG retrieves relevant passages from the knowledge base and adds them to the prompt, which grounds answers in the organisation's content. The other options change generation settings or limits, not the information available. ([05](../notes/05-foundation-model-applications.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q116. A retailer plans to use Agents for Amazon Bedrock to handle thousands of customer support requests each day. Which TWO benefits do Bedrock agents provide? (Select TWO.)
+
+- A. They train new foundation models from scratch
+- B. They replace the need for any permissions
+- C. They automate repetitive tasks
+- D. They orchestrate multi-step workflows by calling APIs
+- E. They remove all hallucinations
+
+**Answer:** C, D
+**Explanation:** Bedrock agents automate repetitive tasks and orchestrate multi-step workflows by calling APIs or Lambda functions. They use existing foundation models, still need permissions, and do not remove hallucinations. ([09](../notes/09-amazon-bedrock.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q117. A company wants to fine-tune a text model on Amazon Bedrock with its own data. What format should the labelled training examples have?
+
+- A. Prompt and completion pairs
+- B. Only images with bounding boxes
+- C. Unlabelled audio files
+- D. A list of model hyperparameters
+
+**Answer:** A
+**Explanation:** Fine-tuning for text generation uses labelled prompt–completion pairs, commonly stored as JSONL. Bounding boxes are for object detection, unlabelled audio is not labelled text data, and hyperparameters are training settings. ([09](../notes/09-amazon-bedrock.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q118. A team evaluates a foundation model used for image classification and wants an automatic accuracy measure with low operational overhead. Which approach fits?
+
+- A. Hire human reviewers to rate every image
+- B. Measure accuracy on a predefined benchmark dataset with labels
+- C. Collect user opinions on social media
+- D. Measure the cost of the resources used
+
+**Answer:** B
+**Explanation:** Automatic evaluation compares the model's predictions with the labels in a benchmark dataset, which is fast and low overhead. Human review costs more effort, social media opinions are not a measure of accuracy, and cost is not an accuracy metric. ([05](../notes/05-foundation-model-applications.md#iteration-6-from-the-practice-sets))
+
+---
+
 ## Domain 4 · Responsible AI
 
 ### Q30. A facial recognition model is trained mostly on one demographic group. Which bias is this?
@@ -1058,6 +1276,43 @@
 
 ---
 
+### Q119. An analyst prepares a report for non-technical executives explaining a forecasting model. Which visual shows how changing one feature affects the model's predictions while the other features are held constant?
+
+- A. A list of training samples
+- B. A confusion matrix
+- C. A partial dependence plot
+- D. The model training code
+
+**Answer:** C
+**Explanation:** A partial dependence plot shows how a feature's value affects predictions while other features stay constant, and is easy for non-technical readers to follow. A confusion matrix counts classification outcomes, and code or samples do not explain feature effects. ([06](../notes/06-responsible-ai.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q120. A team generates images of people in different jobs and finds that the training data mostly shows one ethnicity, so the outputs are biased. Which TWO actions help address this? (Select TWO.)
+
+- A. Increase the temperature
+- B. Remove the evaluation step
+- C. Add more diverse training images for under-represented groups
+- D. Evaluate outputs separately for different demographic groups
+- E. Use only the original data
+
+**Answer:** C, D
+**Explanation:** Balancing and diversifying the training data, for example with augmentation for under-represented groups, and checking results per demographic group help find and reduce bias. Temperature, skipping evaluation and keeping biased data do not help. ([06](../notes/06-responsible-ai.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q121. A customer service chatbot built with Amazon Bedrock uses RAG to answer from the company's verified knowledge base. Why does this support responsible AI?
+
+- A. It guarantees that the model never makes mistakes
+- B. It removes the need for access control
+- C. It makes the model deterministic
+- D. It grounds answers in trusted information and can reduce hallucinations
+
+**Answer:** D
+**Explanation:** Grounding answers in verified sources supports accuracy and truthfulness, which are responsible AI concerns, and can reduce hallucinations. RAG does not make output deterministic, replace access control, or guarantee correctness. ([06](../notes/06-responsible-ai.md#iteration-6-from-the-practice-sets))
+
+---
+
 ## Domain 5 · Security, compliance and governance
 
 ### Q35. Which service manages encryption keys for data at rest?
@@ -1226,6 +1481,55 @@
 
 **Answer:** B, E
 **Explanation:** AgentCore Identity manages identities and credentials for agents, and AgentCore Policy enforces fine-grained rules on agent actions. Temperature, disabled authentication and exposed credentials do not secure agents. ([16](../notes/16-responsible-ai-security-governance-additions.md#securing-agents-agentcore-identity-and-policy-in-agentcore))
+
+---
+
+### Q122. A Bedrock knowledge base uses documents in an S3 bucket that are encrypted with a customer managed AWS KMS key. Ingestion fails with an access error. What should the team check?
+
+- A. That the S3 bucket is publicly readable
+- B. That the documents contain no sensitive information
+- C. That the IAM role used by Bedrock is allowed to decrypt with the KMS key
+- D. That the prompt asks the model to decrypt the data
+
+**Answer:** C
+**Explanation:** Reading SSE-KMS encrypted objects requires permission to use the KMS key, so the role Bedrock uses needs decrypt permission. Making the bucket public is a security risk and does not fix key permissions, prompts cannot grant permissions, and sensitivity is unrelated to the error. ([07](../notes/07-security-compliance-governance.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q123. A software vendor wants an email whenever AWS publishes a new compliance report or a new version of an agreement. Which AWS service provides this?
+
+- A. Amazon CloudWatch alarms
+- B. AWS Data Exchange
+- C. Amazon Simple Email Service
+- D. AWS Artifact notifications
+
+**Answer:** D
+**Explanation:** AWS Artifact lets you subscribe to notifications for new reports and agreements or new versions of them. SES sends email but does not track reports, Data Exchange shares third-party data, and CloudWatch alarms monitor metrics. ([07](../notes/07-security-compliance-governance.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q124. A company hosts an AI application in a private VPC with no internet access and needs it to call Amazon Bedrock without traffic going over the public internet. Which option fits?
+
+- A. AWS PrivateLink with a VPC endpoint
+- B. An internet gateway
+- C. AWS Site-to-Site VPN
+- D. A NAT gateway
+
+**Answer:** A
+**Explanation:** AWS PrivateLink, through interface VPC endpoints, connects a VPC privately to AWS services. Internet and NAT gateways send traffic to the internet, and Site-to-Site VPN connects on-premises networks to AWS. ([07](../notes/07-security-compliance-governance.md#iteration-6-from-the-practice-sets))
+
+---
+
+### Q125. Using the AWS framework that ranks generative AI solutions by how much of the solution the organisation owns, which TWO statements about security responsibility are correct? (Select TWO.)
+
+- A. Responsibility decreases as the organisation builds more of the solution
+- B. Scope depends only on the cloud Region
+- C. Using a public consumer generative AI app gives the organisation the least ownership
+- D. Training a model from scratch gives the organisation the most ownership
+- E. Fine-tuning a model gives less ownership than using a public consumer app
+
+**Answer:** C, D
+**Explanation:** Responsibility grows with ownership: Scope 1 (consumer app) has the least, and Scope 5 (self-trained model) has the most. Fine-tuning (Scope 4) gives more ownership than a consumer app, and Region does not define the scope. ([16](../notes/16-responsible-ai-security-governance-additions.md#generative-ai-security-scoping-matrix))
 
 ---
 

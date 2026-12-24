@@ -179,3 +179,23 @@ Next: [04 · AWS AI services](04-aws-ai-services.md)
 - **Amazon SageMaker AI:** Amazon SageMaker was renamed Amazon SageMaker AI on December 3, 2024 ([What is Amazon SageMaker AI?](https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html)). Exam guide 1.2 uses "Amazon SageMaker AI". The content of this note still applies.
 - **Services for each stage of an AI/ML pipeline (task 1.3):** the guide names Amazon Bedrock, Amazon Quick, Kiro and SageMaker AI as examples. SageMaker AI covers data preparation, training, deployment and monitoring; Bedrock gives API access to foundation models; Kiro is an AI development environment for building software; Amazon Quick helps business users analyse data and automate work. See [15 · Agentic AI and new AWS generative AI services](15-agentic-ai-and-new-aws-genai-services.md).
 - **Inference options:** the guide lists batch, real-time, asynchronous and serverless inferencing in task 1.1. See the table at the top of this note.
+
+## Iteration 6 (from the practice sets)
+
+- **SageMaker Ground Truth Plus:** a turnkey data labelling service. You upload data and labelling requirements to Amazon S3, and AWS sets up the workflow and uses an expert workforce (Amazon-employed or vetted vendors) to label it, so you do not build labelling apps or manage labellers. Ground Truth, by contrast, lets you choose your own workforce, vendors or Mechanical Turk ([Ground Truth Plus](https://docs.aws.amazon.com/sagemaker/latest/dg/gtp.html)). Human review in labelling helps reduce incorrect annotations.
+- **SageMaker Neo:** compiles and optimises trained models to run faster and use less memory on cloud instances and edge devices ("train once, run anywhere") ([SageMaker Neo](https://docs.aws.amazon.com/sagemaker/latest/dg/neo.html)). Exam cue: "optimise a trained model for performance on target hardware".
+- **SageMaker Model Governance:** the umbrella name for governance features such as Model Cards, the Model Registry, Role Manager and the Model Dashboard, used to document, track and control models.
+- **Serverless deployment:** SageMaker Serverless Inference hosts a model without managing servers and scales with demand, which suits teams with little infrastructure experience. A standard SageMaker endpoint is managed but still uses instances you choose.
+- **Monitoring:** use Model Monitor for model quality and drift; Amazon CloudWatch is the general, scalable service for metrics and logs of ML systems and endpoints.
+- **Choosing an inference option:**
+
+```mermaid
+flowchart TD
+    A[Deploy a model for inference] --> B{Are results needed right away?}
+    B -->|No, score large datasets offline| C[Batch transform]
+    B -->|Yes| D{Payload up to 1 GB or processing up to 1 hour?}
+    D -->|Yes| E[Asynchronous inference]
+    D -->|No| F{Traffic intermittent, cold starts acceptable, no servers to manage?}
+    F -->|Yes| G[Serverless inference]
+    F -->|No, steady low-latency traffic| H[Real-time inference]
+```

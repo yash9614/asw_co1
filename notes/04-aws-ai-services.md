@@ -218,3 +218,18 @@ Next: [05 · Applications of foundation models](05-foundation-model-applications
 - **Amazon Nova:** Amazon's foundation models (understanding, image and video generation, speech), accessed through Amazon Bedrock.
 - **AWS Transform:** agentic AI service for modernising and migrating infrastructure, applications and code.
 - See [15 · Agentic AI and new AWS generative AI services](15-agentic-ai-and-new-aws-genai-services.md).
+
+## Iteration 6 (from the practice sets)
+
+- **Multilingual call analytics pipeline:** Amazon Transcribe turns call recordings into text, Amazon Translate converts other languages to one language, and Amazon Comprehend can then extract entities, key phrases or sentiment. Lex builds chatbots and does not analyse existing recordings.
+- **Amazon Transcribe custom language model:** trained on domain text to improve accuracy for specialised vocabulary; a custom vocabulary only boosts specific words.
+- **Amazon Textract** extracts text, forms and tables from scanned documents such as invoices.
+- **Amazon Personalize** gives personalised recommendations, including personalised search ranking.
+
+```mermaid
+flowchart LR
+    A[Multilingual call recordings] --> B[Amazon Transcribe: speech to text]
+    B --> C[Amazon Translate: translate to one language]
+    C --> D[Amazon Comprehend: entities, key phrases, sentiment]
+    D --> E[Insights for the contact centre]
+```

@@ -51,3 +51,7 @@ Related: [06 · Responsible AI](06-responsible-ai.md) · [07 · Security, compli
 ## Iteration 4 · hallucination detection and grounding
 
 Guide 1.2 adds hallucination detection and grounding techniques: RAG grounding, output validation and confidence scoring. See [16](16-responsible-ai-security-governance-additions.md#hallucination-detection-and-grounding).
+
+## Iteration 6 (from the practice sets)
+
+- **Prompt attack mitigation:** a strong system prompt or prompt template can instruct the model to recognise and refuse manipulative requests. Combine it with Guardrails prompt attack filters, input validation and least-privilege access for anything the model can call. Limiting input tokens or raising temperature does not prevent prompt injection.
