@@ -100,4 +100,26 @@ flowchart LR
 - **Business metrics:** user satisfaction, task completion, cost per interaction.
 - Evaluate for robustness, toxicity and bias as well as accuracy.
 
+## Iteration 2 · prompt engineering detail from the slides
+
+The slides show a prompt improving in stages:
+
+| Stage | Example |
+|---|---|
+| Naive | "What is weather?" |
+| Enhanced | "Can you provide a detailed weather forecast for Washington DC for the next three days?" |
+| Improved | "Explain the concept of supervised learning in machine learning. Start with a definition, then describe the key components such as labeled data and algorithms, and finally provide a real-world example like spam email detection, and please keep the answer less than 200 words." |
+
+The improved prompt is labelled with its parts: **instruction**, **context** ("I am a high school teacher and want to teach the concept to 10th grade students"), **output indicator** ("keep the answer less than 200 words") and **negative prompt** ("Do not include any technical jargon or complex mathematical formulas").
+
+**Negative prompting is useful for:** content filtering, simplifying technical explanations, bias mitigation and customer service.
+
+**System prompts** are predefined instructions that set context or behaviour, for example "You are an expert in machine learning."
+
+**Bedrock console features shown:** playgrounds for chat/text, image and video; prompt management; guardrails; watermark detection.
+
+**Prompt templates** are reusable structures with variables (the slides show a Titan template with placeholders for text, question and choices). Benefits: consistency, efficiency, clarity, scalability.
+
+**Latency factors:** model size and complexity, model type, input tokens, output tokens. Not affected by temperature, top-p or top-k.
+
 Next: [06 · Responsible AI](06-responsible-ai.md)

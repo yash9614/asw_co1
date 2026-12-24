@@ -191,4 +191,47 @@ MAE example: actual 15, 20, 25 °C and predicted 16, 18, 23 °C → absolute err
 
 > Exam tip: for rule-based workflows, services such as AWS Lambda may be the answer; use ML only when prediction or pattern discovery is needed.
 
+## Iteration 2 · more detail from the slides
+
+### Small vs large language models (slide: edge inferencing)
+
+| | Small language models (SLMs) | Large language models (LLMs) |
+|---|---|---|
+| Strengths | Lightweight, fast, low compute and memory | High accuracy, handle complex tasks, wide range of tasks |
+| Limits | Good for simpler tasks | Higher compute and memory needs |
+| Use cases | Mobile apps, edge devices | Content creation, customer support |
+| Examples | TinyBERT, DistilBERT | GPT-4, Amazon Titan |
+
+### ML workflow details (slide: machine learning workflow)
+
+- **Streaming sources:** IoT sensors, social APIs, clickstreams, logs and alerts → Kinesis Data Streams or Amazon MSK → data lake (Amazon S3).
+- **Batch sources:** databases, data warehouses, periodic batches → AWS Data Pipeline, Kinesis Data Firehose, AWS Glue → data lake.
+- **Data ETL:** cleaning, validation, formatting, profiling, versioning → split into training, validation and test sets.
+- **Model engineering:** model evaluation (model selection) and model training (hyperparameter tuning), then model packaging: deploy format, packaging, versioning.
+- **Model deployment:** build and integration testing, deployment, then monitoring and logging, which feeds back into retraining.
+
+### Data preparation details
+
+- The slides show one-hot encoding house types (Detached, Semi-Detached, Terraced, Apartment) into binary vectors, and min-max scaling numeric columns to $[0, 1]$.
+- EDA uses scatter plots to see correlation (strong/weak positive, strong/weak negative, none) and to spot outliers before training.
+- Text example: a product review is tokenized and converted with TF-IDF into numeric features for sentiment analysis. Image features include edge detection and colour histograms.
+
+### Self-supervised learning: two steps
+
+1. **Pretext task:** the model learns useful representations from unlabeled data using pseudo-labels generated from the data itself (for example, predicting masked words).
+2. **Downstream task:** the learned representation is reused for a specific task, such as classifying medical images.
+
+Use cases from the slides: NLP (BERT, GPT), speech (Wav2Vec), medical imaging, genomics, electronic health records, drug discovery.
+
+### Metrics: more exam points
+
+- **AUC interpretation** in the slides: roughly 0.9–1 excellent, 0.8–0.9 good, 0.7–0.8 fair, 0.6–0.7 poor, 0.5–0.6 unsatisfactory (a rough guide only).
+- **MAPE** expresses error as a percentage, which makes it easier to compare models across different scales.
+- **Business metrics** named in the slides: user satisfaction, ARPU, conversion rate, cross-domain performance, efficiency.
+- Binary classification algorithms to remember: logistic regression, decision trees, SVM, neural networks.
+
+### Reinforcement learning example
+
+Maze robot: agent = robot, environment = game board, state = current position, actions = left/right/up/down, reward = points collected, penalty for hitting walls. Through exploration and feedback the robot learns to maximise its score.
+
 Next: [02 · Generative AI fundamentals](02-generative-ai-fundamentals.md)

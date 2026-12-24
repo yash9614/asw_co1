@@ -70,3 +70,5 @@ Domains 2 and 3 together are 52% of scored content, so prioritise generative AI,
 - [ ] Name security and compliance services (IAM, KMS, CloudTrail, Macie, Artifact, Guardrails).
 
 Practice: [practice question bank](../practice/practice-questions.md)
+
+More prep: [cheat sheet](11-cheat-sheet.md) · [round 2 questions](../practice/practice-questions-round2.md) · [mock exam](../practice/mock-exam.md) · [Bedrock in depth](09-amazon-bedrock.md)

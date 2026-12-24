@@ -37,4 +37,64 @@ AWS secures the cloud infrastructure; customers secure their data, identities, c
 
 **Data governance strategies:** data lifecycle management, retention, logging, residency, monitoring and observation (*general AWS knowledge*).
 
+## Iteration 2 · security, compliance and governance in depth (beyond the slides)
+
+### Shared responsibility for AI
+
+```mermaid
+flowchart TB
+    subgraph Customer["Customer: security IN the cloud"]
+        C1[Data classification and protection]
+        C2[IAM users, roles, policies]
+        C3[Encryption choices and key management]
+        C4[Application security and prompt/output controls]
+        C5[Network configuration: VPC, endpoints]
+    end
+    subgraph AWS["AWS: security OF the cloud"]
+        A1[Physical data centres]
+        A2[Hardware and global infrastructure]
+        A3[Managed service infrastructure]
+        A4[Underlying model hosting infrastructure]
+    end
+    Customer --> AWS
+```
+
+For managed AI services, AWS operates the infrastructure and the service; customers control access, data, configuration and how outputs are used.
+
+### Security services
+
+| Service | Purpose |
+|---|---|
+| IAM | Authentication and authorisation; least privilege; roles for services |
+| AWS KMS | Create and manage encryption keys; encryption at rest |
+| Amazon VPC / AWS PrivateLink | Private connectivity to services without the public internet |
+| Amazon Macie | Discover and protect sensitive data such as PII in S3 |
+| AWS CloudTrail | Record API calls and account activity for audit |
+| Amazon CloudWatch | Metrics, logs, alarms |
+| AWS Config | Track resource configurations and compliance over time |
+| AWS Audit Manager | Automate evidence collection for audits |
+| AWS Artifact | Download compliance reports and agreements |
+| Amazon Inspector | Scan workloads for software vulnerabilities |
+| Amazon GuardDuty | Threat detection |
+| AWS Trusted Advisor | Recommendations on security, cost, performance |
+
+### Generative AI security risks
+
+| Risk | Example | Mitigation |
+|---|---|---|
+| Prompt injection | User input tells the model to ignore its instructions | Input validation, guardrails, least privilege for tools |
+| Jailbreaking | Crafted prompts bypass safety rules | Guardrails, monitoring, testing |
+| Data leakage | Sensitive data in prompts, outputs or training data | PII filtering, Macie, encryption, access controls |
+| Data poisoning | Malicious training data | Data validation, trusted sources, lineage |
+| Insecure output handling | Output used without checks | Validate and sanitise outputs |
+
+### Governance
+
+- **Data lineage:** where data came from and how it changed; SageMaker ML Lineage Tracking records artifacts and steps.
+- **Model lineage and versioning:** Model Registry and Model Cards.
+- **Data residency:** where data is stored and processed; choose Regions and controls accordingly.
+- **Retention and lifecycle:** policies for keeping and deleting data.
+- **Regulatory compliance:** map applicable laws and standards to controls; use Artifact, Audit Manager and Config for evidence.
+- **Generative AI governance:** acceptable-use policies, review processes, monitoring, and transparency about AI-generated content.
+
 Next: [08 · Exam tips and traps](08-exam-tips-and-traps.md)

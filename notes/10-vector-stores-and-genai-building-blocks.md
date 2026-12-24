@@ -1,0 +1,58 @@
+# 10 · Vector Stores and GenAI Building Blocks
+
+**Beyond the slides.** Tokens and embeddings are mentioned briefly in the slides; vector databases are not covered. This note uses well-established AWS knowledge; verify current vector support in the AWS docs.
+
+## Tokens, embeddings and context windows
+
+- **Token:** a unit of text (word, sub-word or character) that a model processes. Cost and limits are often measured in tokens.
+- **Embedding:** a vector of numbers representing meaning. Similar meanings are close together, which enables semantic search.
+- **Embedding model:** converts text (or images) into embeddings.
+- **Context window:** the maximum tokens a model can consider in one request, including prompt and response. Long documents may need chunking or RAG.
+
+## Vector stores on AWS
+
+| Option | Good fit |
+|---|---|
+| Amazon OpenSearch Service / Serverless (vector engine) | Large-scale semantic and hybrid search; common choice for Bedrock Knowledge Bases |
+| Amazon Aurora PostgreSQL / Amazon RDS for PostgreSQL with pgvector | Teams already using PostgreSQL who want vectors next to relational data |
+| Amazon Neptune Analytics | Graph data combined with vector similarity |
+| Amazon DocumentDB | Document database workloads that add vector search |
+| Amazon MemoryDB | In-memory, very low-latency vector search |
+| Amazon S3 Vectors | Storing and querying vectors directly in S3 (newer option; verify availability) |
+
+```mermaid
+flowchart TD
+    Q{What data and needs?} --> G{Graph relationships matter?}
+    G -->|Yes| N[Neptune Analytics]
+    G -->|No| P{Already on PostgreSQL?}
+    P -->|Yes| A[Aurora / RDS PostgreSQL + pgvector]
+    P -->|No| L{Need very low latency in memory?}
+    L -->|Yes| M[MemoryDB]
+    L -->|No| D{Document database already in use?}
+    D -->|Yes| DOC[DocumentDB]
+    D -->|No| O[OpenSearch Service / Serverless]
+```
+
+## Evaluation metrics for generative models
+
+| Metric | Task | Idea |
+|---|---|---|
+| ROUGE | Summarisation | Overlap of n-grams between generated and reference summaries |
+| BLEU | Translation | Precision of n-gram overlap with reference translations |
+| BERTScore | Semantic similarity | Compares embeddings of generated and reference text |
+| Perplexity | Language modelling | How well the model predicts text; lower is better |
+| Human evaluation | Any | People rate quality, relevance, safety |
+
+## Cost and latency trade-offs
+
+| Choice | Lower cost / latency | Higher quality / capability |
+|---|---|---|
+| Model size | Smaller models, SLMs | Larger models |
+| Output length | Limit max tokens | Longer answers |
+| Throughput | On-demand for variable load | Provisioned throughput for steady load |
+| Retrieval | Fewer retrieved chunks | More context, more tokens |
+| Deployment | Batch for offline jobs | Real-time for interactive apps |
+
+Trade-offs: bigger models and longer outputs usually cost more and take longer; smaller models are cheaper and faster but may be less capable.
+
+Related: [09 · Amazon Bedrock in depth](09-amazon-bedrock.md)
