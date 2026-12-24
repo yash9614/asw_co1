@@ -60,3 +60,16 @@ Related: [09 · Amazon Bedrock in depth](09-amazon-bedrock.md)
 ## Iteration 4 · Bedrock Knowledge Bases vector stores
 
 The Bedrock documentation lists these vector stores for knowledge bases: Amazon OpenSearch Serverless, Amazon OpenSearch Service managed clusters, Amazon Aurora PostgreSQL, Amazon Neptune Analytics, Amazon S3 Vectors, and third-party stores Pinecone, Redis Enterprise Cloud and MongoDB Atlas ([Prerequisites for using a vector store](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base-setup.html)). Exam guide 1.2 names Amazon OpenSearch Service, Amazon Aurora, Amazon Neptune and Amazon RDS for PostgreSQL as examples of AWS services that store embeddings.
+
+## Iteration 6 (from the practice sets)
+
+- **Multimodal embedding models** place text and images as vectors in one shared embedding space, so search can accept text or image queries and return similar items. Example: Amazon Titan Multimodal Embeddings G1 on Amazon Bedrock, which creates embeddings from text and images for multimodal search and recommendations ([model card](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-multimodal-embeddings-g1.html)). A text embedding model handles only text; generation models create content instead of supporting similarity search.
+
+```mermaid
+flowchart LR
+    T[Text query] --> M[Multimodal embedding model]
+    I[Image query] --> M
+    D[Catalogue images and text] --> M
+    M --> V[(Vector store: shared embedding space)]
+    V --> R[Similarity search results]
+```

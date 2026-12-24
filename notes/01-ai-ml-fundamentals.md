@@ -301,3 +301,28 @@ Next: [02 · Generative AI fundamentals](02-generative-ai-fundamentals.md)
 - **When AI/ML is not appropriate:** also consider a cost-benefit analysis, and situations where a specific, deterministic outcome is needed instead of a prediction.
 - **Traditional ML model or foundation model?** Choose a traditional ML model when the task is well defined with structured data, when explainability or regulatory requirements favour simpler models, or when operational constraints (cost, latency, limited infrastructure) matter. Choose a foundation model for open-ended language, content generation or tasks that benefit from broad pre-trained knowledge.
 - **Services for each stage of an AI/ML pipeline:** the guide names Amazon Bedrock, Amazon Quick, Kiro and SageMaker AI. See [03](03-sagemaker.md#iteration-4--naming-and-pipeline-services).
+
+## Iteration 6 (from the practice sets)
+
+Source: three practice-question PDFs ("set 2", "set 2" and "Set III"). Only topics are taken from them; the text below is written for this repo.
+
+- **Transfer learning:** reuse a model trained on a large dataset for a new but related task, instead of training from scratch. It needs less labelled data, time and compute. Fine-tuning a pre-trained model is a form of transfer learning. Exam cue: "adapt a pre-trained model", "avoid building a model from the beginning".
+- **Interpretability as a model choice:** when a question asks for a model whose inner workings can be documented or followed, pick an interpretable model such as a **decision tree** (or logistic/linear regression) rather than a neural network. See [06 · Interpretability vs explainability](06-responsible-ai.md#interpretability-vs-explainability).
+- **Computer vision tasks:**
+  - *Image classification* gives one label to the whole image.
+  - *Object detection* finds and locates objects (bounding boxes) and can label each one, for example locating and categorising regions in a medical scan.
+  - *Semantic segmentation* labels every pixel.
+  - *Inpainting* fills in missing parts of an image.
+- **Classification vs generation models:** summarisation, translation and content generation are generative tasks; extracting key points from documents is summarisation.
+- **Rules before ML:** if a task has an exact formula or fixed rules (for example computing a probability from known counts), plain code is cheaper and has less operational overhead than any ML model.
+- **GPT (Generative Pre-trained Transformer):** a transformer model pre-trained on large text corpora and adaptable to tasks such as generating text or writing SQL from a natural-language request.
+- **Unlabelled data:** with no labels, unsupervised methods such as clustering can group similar items. Note that clustering alone does not assign known class names such as disease stages; that needs labels or expert review.
+
+```mermaid
+flowchart TD
+    A[Vision task] --> B{What output is needed?}
+    B -->|One label for the image| C[Image classification]
+    B -->|Locate and label objects| D[Object detection with bounding boxes]
+    B -->|Label every pixel| E[Semantic segmentation]
+    B -->|Create or repair an image| F[Image generation or inpainting]
+```

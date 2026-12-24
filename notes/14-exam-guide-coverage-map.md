@@ -220,3 +220,20 @@ Notes on services in this repository that are in neither list: Amazon Forecast, 
 
 - [Mock exam 2](../practice/mock-exam-2.md) with [answers](../practice/mock-exam-2-answers.md)
 - [Domain drills](../practice/domain-drills.md) focused on items that were thin or missing
+
+## Iteration 6 additions
+
+Topics raised by the three practice-question PDFs and where they are covered now:
+
+| Topic | Where covered |
+|---|---|
+| Transfer learning; vision tasks (classification, object detection, segmentation) | [01 · Iteration 6](01-ai-ml-fundamentals.md#iteration-6-from-the-practice-sets) |
+| Context window, Amazon Q Developer code references, runtime latency metric | [02 · Iteration 6](02-generative-ai-fundamentals.md#iteration-6-from-the-practice-sets) |
+| Ground Truth Plus, SageMaker Neo, Model Governance, inference option choice | [03 · Iteration 6](03-sagemaker.md#iteration-6-from-the-practice-sets) |
+| Multilingual call analytics pipeline, Transcribe custom language models | [04 · Iteration 6](04-aws-ai-services.md#iteration-6-from-the-practice-sets) |
+| Prompt templates, few-shot classification, consistency, overhead of prompting | [05 · Iteration 6](05-foundation-model-applications.md#iteration-6-from-the-practice-sets) |
+| Partial dependence plots, bias in generated images, RAG and responsible AI | [06 · Iteration 6](06-responsible-ai.md#iteration-6-from-the-practice-sets) |
+| KMS permissions for Bedrock, PrivateLink, CloudTrail, Artifact notifications | [07 · Iteration 6](07-security-compliance-governance.md#iteration-6-from-the-practice-sets) |
+| Bedrock agents, pricing, customisation trade-offs | [09 · Iteration 6](09-amazon-bedrock.md#iteration-6-from-the-practice-sets) |
+| Multimodal embedding models | [10 · Iteration 6](10-vector-stores-and-genai-building-blocks.md#iteration-6-from-the-practice-sets) |
+| Prompt attack mitigation with prompt templates | [12 · Iteration 6](12-genai-challenges-and-risks.md#iteration-6-from-the-practice-sets) |

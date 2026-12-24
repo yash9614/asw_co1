@@ -146,3 +146,22 @@ Practice: [round 1](../practice/practice-questions.md) · [round 2](../practice/
 | Subgroup analysis | Compare performance across demographic groups |
 | Serverless inference payload | Up to 4 MB per current AWS docs (slides: 6 MB) |
 | Exam question types (guide 1.2) | Multiple choice and multiple response only |
+
+## Iteration 6 additions (from the practice sets)
+
+| Cue | Answer |
+|---|---|
+| Adapt a pre-trained model to a related task | Transfer learning |
+| Document how the model reaches each decision | Interpretable model, e.g. decision tree |
+| Locate and label objects in an image | Object detection |
+| Search with text or image queries | Multimodal embedding model |
+| AWS-managed labelling with an expert workforce | SageMaker Ground Truth Plus |
+| Optimise a trained model for target hardware | SageMaker Neo |
+| Large payload (1 GB), up to 1 hour, near real time | Asynchronous inference |
+| Code suggestions with open-source reference and licence tracking | Amazon Q Developer |
+| How much fits in one prompt | Context window |
+| Runtime speed of a deployed model | Average response time (latency) |
+| Show feature effect for non-technical readers | Partial dependence plot |
+| Email when new compliance reports appear | AWS Artifact notifications |
+| Bedrock cannot read SSE-KMS encrypted S3 data | Grant the Bedrock role permission to use the KMS key |
+| Private VPC to Bedrock without internet | AWS PrivateLink (VPC endpoint) |

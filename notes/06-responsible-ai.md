@@ -126,3 +126,10 @@ Responsible AI applies at design, development, deployment, and monitoring and ev
 ## Iteration 4 · additions from exam guide 1.2
 
 Guide 1.2 adds inclusivity, sustainability, legal risks, dataset characteristics, label quality, human audits, subgroup analysis, and human-centered design points (user feedback, AI decision transparency). These are covered in [16 · Responsible AI, security and governance additions](16-responsible-ai-security-governance-additions.md#domain-4--guidelines-for-responsible-ai).
+
+## Iteration 6 (from the practice sets)
+
+- **Partial dependence plots (PDPs)** show how one feature affects predictions while other features are held constant; they suit reports for non-technical stakeholders. Training code and sample data do not explain model behaviour.
+- **Bias in generated images:** if training data over-represents one group, diversify or augment data for under-represented groups and evaluate outputs per demographic group (subgroup analysis).
+- **Responsible LLM adoption:** include fairness metrics in evaluation and adjust training data to mitigate bias.
+- **RAG and responsible AI:** grounding answers in a verified knowledge base supports accuracy and truthfulness and can reduce hallucinations.

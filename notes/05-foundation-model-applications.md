@@ -147,3 +147,13 @@ Next: [06 · Responsible AI](06-responsible-ai.md)
 | Continued pre-training | High (large unlabelled corpus) | Hosting | Domain adaptation |
 | Pre-training from scratch | Very high | Hosting | Rarely needed |
 | Model distillation | Medium (teacher outputs, student training) | Lower inference cost | Smaller model with similar quality for a task |
+
+## Iteration 6 (from the practice sets)
+
+- **Prompt templates** fix instructions for style, tone, language and length, so they are the usual answer when output must be concise or follow a specific style. Raising temperature or top-k makes output more varied, not more controlled.
+- **Few-shot for classification:** include a few labelled examples of the same task (for example reviews labelled positive or negative) before the new input. Examples of unrelated tasks confuse the model.
+- **Consistency:** lower the temperature to get more consistent, focused answers to the same prompt.
+- **Least operational overhead:** zero-shot prompting needs only an instruction; few-shot needs examples; fine-tuning and continued pre-training need data and training.
+- **Prompt refinement:** iteratively editing and testing the prompt is the simplest way to get responses that follow approved tone and messaging.
+- **Fine-tuning data:** labelled prompt and completion pairs, usually in JSONL format.
+- **Evaluating an image classification foundation model:** compare predictions with a labelled benchmark dataset for an automatic accuracy measure.
