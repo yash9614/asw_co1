@@ -22,7 +22,12 @@ Study notes for the **AWS Certified AI Practitioner (AIF-C01)** exam, built from
 - [06 · Responsible AI](notes/06-responsible-ai.md): responsible AI dimensions, fairness, explainability
 - [07 · Security, compliance and governance](notes/07-security-compliance-governance.md): securing AI systems, governance tools
 - [08 · Exam tips and traps](notes/08-exam-tips-and-traps.md): keyword map, traps, checklist
+- [09 · Amazon Bedrock in depth](notes/09-amazon-bedrock.md): model choice, Knowledge Bases, Agents, Guardrails, evaluation, customisation, pricing (beyond the slides)
+- [10 · Vector stores and GenAI building blocks](notes/10-vector-stores-and-genai-building-blocks.md): tokens, embeddings, context windows, vector stores on AWS, GenAI metrics, cost/latency trade-offs (beyond the slides)
+- [11 · Cheat sheet and flashcards](notes/11-cheat-sheet.md): service ↔ use case, definitions, metric ↔ task, 20 flashcards
 - [Practice questions](practice/practice-questions.md): 40 original questions with answers and explanations
+- [Practice questions — round 2](practice/practice-questions-round2.md): 55 original questions, including multiple-response, ordering and matching items
+- [Mock exam](practice/mock-exam.md): 65 timed questions, with [answer key and scoring sheet](practice/mock-exam-answers.md)
 
 ## Sources
 
@@ -34,6 +39,10 @@ Four image-based slide PDFs from the course:
 | SageMaker deep dive | 34 | SageMaker tools, inference options, Clarify, governance, MLOps |
 | AWS AI services | 24 | Comprehend, Translate, Rekognition, Textract, Lex, Polly, Transcribe, Personalize, Forecast, Kendra, A2I, Fraud Detector |
 | Prompt engineering and Amazon Q | 21 | Prompt techniques, inference parameters, latency, Amazon Q |
+
+## Iteration 2
+
+Notes 01, 03, 04 and 05 gained "Iteration 2" sections with slide details missed in the first pass (small vs large language models, ML workflow steps, built-in algorithm use, inference details, Data Wrangler, Clarify, service features, prompt stages). Notes 06 and 07 gained in-depth responsible AI and security sections marked as beyond the slides.
 
 ## Notes on coverage
 

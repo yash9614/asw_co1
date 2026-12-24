@@ -186,3 +186,5 @@ A. Least privilege  B. High availability  C. Eventual consistency  D. Elasticity
 | 38 | A | Bedrock Guardrails filter content and block topics. |
 | 39 | B | Q Business respects user permissions via IAM Identity Center. |
 | 40 | A | Least privilege limits access to what is needed. |
+
+Next: [round 2 questions](practice-questions-round2.md) · [mock exam](mock-exam.md)

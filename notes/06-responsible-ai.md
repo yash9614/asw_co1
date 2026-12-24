@@ -43,4 +43,51 @@ Bias types and examples are in [01 · AI/ML fundamentals](01-ai-ml-fundamentals.
 - Keep humans in the loop for high-stakes or low-confidence decisions (A2I).
 - Collect user feedback and monitor outcomes across groups.
 
+## Iteration 2 · responsible AI in depth (beyond the slides)
+
+### Fairness and bias
+
+- **Bias** can enter through data collection, labelling, sampling, algorithm design or deployment context.
+- **Fairness** means outcomes do not unjustly disadvantage groups. There are several fairness definitions, and they can conflict; choose one appropriate to the use case.
+- Measure bias before training (data) and after training (predictions), and monitor it in production.
+
+| Stage | Tool |
+|---|---|
+| Data labelling with humans | SageMaker Ground Truth |
+| Bias detection and explainability | SageMaker Clarify |
+| Bias drift monitoring | SageMaker Model Monitor (bias drift) |
+| Human review of predictions | Amazon A2I |
+| Documentation | SageMaker Model Cards, AWS AI Service Cards |
+
+### Explainability and transparency
+
+- **Global explanations:** which features matter overall.
+- **Local explanations:** why a specific prediction was made.
+- **SHAP values:** attribute a prediction to input features.
+- **Partial dependence plots:** show how a feature's value affects predictions.
+- Transparent systems document intended use, limitations, data sources and evaluation results.
+
+### Hallucinations and toxicity
+
+- **Hallucination:** confident but false or fabricated output. Mitigations: RAG with trusted sources, lower temperature for factual tasks, asking for citations, guardrails with contextual grounding checks, human review.
+- **Toxicity:** harmful, offensive or unsafe output. Mitigations: content filters, Bedrock Guardrails, evaluation for toxicity, human review.
+
+### AWS AI Service Cards
+
+Documents that describe the intended use cases, limitations, responsible AI design choices and best practices for specific AWS AI services. They support transparency for customers evaluating a service.
+
+### Responsible AI lifecycle
+
+```mermaid
+flowchart LR
+    A[Define use case and risks] --> B[Collect representative data]
+    B --> C[Check data bias - Clarify]
+    C --> D[Train and evaluate]
+    D --> E[Check model bias and explainability]
+    E --> F[Document - Model Cards]
+    F --> G[Deploy with human review where needed]
+    G --> H[Monitor bias drift and feedback]
+    H --> B
+```
+
 Next: [07 · Security, compliance and governance](07-security-compliance-governance.md)

@@ -110,3 +110,5 @@ flowchart TD
 - Cost drivers: model choice, token counts, customisation, and throughput commitments.
 
 Next: [03 · Amazon SageMaker](03-sagemaker.md)
+
+Deeper dives: [09 · Amazon Bedrock in depth](09-amazon-bedrock.md) · [10 · Vector stores and GenAI building blocks](10-vector-stores-and-genai-building-blocks.md)

@@ -97,4 +97,70 @@ Proactive actions: retrain the model, audit upstream systems, fix data quality i
 | No-code ML | SageMaker Canvas |
 | Pre-trained / foundation models hub | SageMaker JumpStart |
 
+## Iteration 2 · more detail from the slides
+
+### Built-in algorithms: when each fits
+
+| Algorithm | Typical problem | Clue in a question |
+|---|---|---|
+| Linear Learner | Linear/logistic regression for regression or binary/multi-class classification on tabular data | "linear", simple baseline on tabular data |
+| k-nearest neighbours (k-NN) | Classification or regression using nearby points | "nearest", similarity-based |
+| XGBoost | High-accuracy gradient boosting on tabular classification/regression | "tabular", "boosting" |
+| DeepAR | Probabilistic forecasting of many related time series | "forecast" with SageMaker |
+| PCA | Reduce the number of features | "dimensionality reduction" |
+| Random Cut Forest (RCF) | Find anomalous points in tabular data | "anomaly" |
+| K-means | Group similar records | "cluster", "segment" |
+| Sequence-to-sequence | Text summarisation and speech-to-text | "summarise" |
+| Image classification | Assign a label to a whole image | "classify images" |
+| Object detection | Locate and label objects with bounding boxes | "locate objects" |
+| Semantic segmentation | Label every pixel | "pixel-level" |
+
+### Automatic Model Tuning (AMT)
+
+- Hyperparameters control the training process and affect performance.
+- You define the hyperparameters to tune and their ranges, and the **objective metric** to optimise (for example accuracy or loss).
+- SageMaker runs multiple training jobs with different values and finds the best combination. The console lists each job with its objective metric value.
+
+### Inference option details
+
+- **Real-time:** one prediction per request, choose an instance type balancing cost per hour and performance; suited to chatbots and recommendations.
+- **Serverless:** configure memory size and maximum concurrent invocations; scales down to zero when idle; tolerates cold starts.
+- **Asynchronous:** the request is queued; the response returns an identifier and output location; input and output in S3; can send a notification when done; scales to zero.
+- **Batch transform:** input in S3 (CSV or JSON), output written to S3, no persistent endpoint.
+- The comparison table in the slides lists batch transform at up to 100 MB per invocation. Limits change, so verify in the AWS docs.
+
+### Data Wrangler details
+
+- Imports from S3, Redshift, Athena, on-premises databases and third-party sources.
+- Data preview shows structure, missing values and outliers.
+- 300+ built-in transforms: missing data handling, normalisation, encoding, datetime featurisation, balancing data, dimensionality reduction, custom formulas, Pandas/PySpark/SQL.
+- **Quick Model** estimates the predictive power of the data using a train/validation split and shows accuracy, feature importance and a confusion matrix.
+- Export to S3 or a SageMaker pipeline, and generate code to reproduce the transforms.
+
+### Feature Store details
+
+Stores features from streaming and batch sources, gives access to historical feature values (point-in-time), and offers an **online store** for low-latency inference and an **offline store** for training.
+
+### Clarify details
+
+- Detects bias in data before training and in models after training.
+- Explainability supports tabular, NLP and computer vision models; **global** explanations show feature importance across the dataset, **local** explanations explain one prediction.
+- Uses SHAP values; partial dependence plots show how changing a feature value affects predictions.
+- Foundation model evaluation can use automatic evaluation or human work teams (AWS-managed or your own workforce).
+- Bias example question in the slides: phone survey responses show higher satisfaction than online forms → **measurement bias** (the collection method differs).
+
+### Governance tools
+
+- **Model Cards:** intended use, risk rating, training details, performance; immutable record for audits.
+- **Model Dashboard:** unified view for administrators, model risk managers and business leaders; integrates Model Monitor, ML lineage tracking and CloudWatch; alerts on deviations.
+- **Role Manager:** three preconfigured personas (data scientist, MLOps, SageMaker compute role), custom roles, IAM integration, least privilege.
+- **Ground Truth:** built-in labelling workflows; workforce options are Amazon Mechanical Turk, third-party vendors or your own workforce; supports human feedback (RLHF).
+- **Canvas:** no-code predictions; integrates with Model Registry; generative AI assistance.
+- **JumpStart:** foundation models, built-in algorithms with pre-trained models, solutions, and ML artifact sharing.
+- **MLflow on SageMaker:** components are Tracking, Projects, Models and Registry; integrates with the SageMaker Model Registry.
+
+### Pipeline steps (slides)
+
+Processing, Training, AutoML, Tuning, Model (create or register), ClarifyCheck (data bias, model bias, explainability vs baseline), QualityCheck (data and model quality vs baseline), plus condition steps that branch on a score.
+
 Next: [04 · AWS AI services](04-aws-ai-services.md)

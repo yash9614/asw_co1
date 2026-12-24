@@ -127,4 +127,55 @@ Pre-trained AI services solve common tasks through an API without building a mod
 
 > The overview slide lists Amazon Elastic Inference, which AWS has discontinued. Prefer Inferentia or appropriately sized instances for inference cost questions.
 
+## Iteration 2 · more detail from the slides
+
+### Distinguishing features
+
+| Service | Detail worth remembering |
+|---|---|
+| Comprehend | Sentiment can be positive, negative, neutral or **mixed**; custom classification and custom entity recognition for business-specific labels |
+| Translate | Custom terminology for brand/industry terms; controls for brevity, formality and profanity masking; batch document translation; auto-detect source language |
+| Transcribe | Streaming and batch; custom vocabularies and custom language models; speaker identification (diarization); PII redaction; Call Analytics for sentiment and call categories |
+| Polly | Neural TTS; SSML tags for breaks, emphasis, prosody (rate, pitch); lexicons map a word (grapheme) to how it should be spoken (alias) |
+| Lex | NLU + automatic speech recognition; multi-turn dialogs; integrates with Lambda, Amazon Connect and Polly |
+| Rekognition | Objects and scenes, facial analysis (age range, emotions, landmarks), celebrity recognition |
+| Textract | Extracts raw text, forms and tables; keeps table structure; demo shows paystub extraction |
+| Personalize | Recipes: User-Personalization, Similar-Items, Trending-Now / Popularity-Count, Personalized-Ranking, Item-Affinity (user segments) |
+| Forecast | Related data such as holidays, promotions, weather; MAPE and weighted quantile loss (wQL); explainability |
+| Kendra | Natural-language questions, FAQ matching, indexes PDFs, Word, PowerPoint, Excel, HTML; relevance tuning by content attributes |
+| A2I | Reviewer choices: own team, Mechanical Turk, third-party vendors; instructions for reviewers; built-in routing workflows |
+| Fraud Detector | Components: event, event type, entity, labels, model, rules, detector, outcome; real-time `GetEventPrediction` and batch; EventBridge and Lambda integration; evaluated with AUC |
+
+### Polly SSML example (structure only)
+
+```xml
+<speak>
+  Welcome to <emphasis level="strong">Amazon</emphasis> Polly!
+  <break time="500ms"/>
+  <prosody rate="fast" pitch="high">Lifelike</prosody> speech.
+</speak>
+```
+
+- `<break>` inserts a pause, `<emphasis>` stresses a word, `<prosody>` changes rate or pitch, `<phoneme>` sets pronunciation.
+- A lexicon entry maps `<grapheme>AWS</grapheme>` to `<alias>Amazon Web Services</alias>`.
+
+### Transcribe pipeline example
+
+The slides show: MP3 in S3 → Lambda → Transcribe → Lambda → Translate → Lambda → Comprehend → DynamoDB. This chains speech-to-text, translation and insight extraction.
+
+### Fraud Detector model types
+
+| Model type | Best for |
+|---|---|
+| Online Fraud Insights (OFI) | New account fraud and online payments |
+| Transaction Fraud Insights (TFI) | High-volume payment transaction fraud |
+| Account Takeover Insights (ATI) | Login and account compromise |
+
+Workflow: explore data → define event → upload historical events → create and train model → create detector with rules and outcomes → get predictions.
+
+### Service status flags
+
+- The slides present **Amazon Forecast** and **Amazon Personalize** as current services. AWS has changed availability of some services for new customers over time; verify current availability in the AWS docs before relying on them.
+- Amazon Elastic Inference (overview slide) is discontinued.
+
 Next: [05 · Applications of foundation models](05-foundation-model-applications.md)
