@@ -241,15 +241,15 @@
 17. Employees want conversational answers drawn from internal documents, and each employee should only see content they are permitted to access. Which service fits best?
 
     - A. Amazon Q Developer
-    - B. Amazon Bedrock Knowledge Bases with no access controls
-    - C. Amazon Q Business
-    - D. Amazon Kendra
+    - B. Amazon Bedrock with no retrieval or access controls
+    - C. Amazon Quick
+    - D. Amazon Polly
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: C
 
-    Explanation: Amazon Q Business answers questions from enterprise content and respects each user's access permissions. Amazon Q Developer is aimed at software development tasks, Amazon Kendra is enterprise search that returns documents rather than conversational answers, and a knowledge base without access controls would not enforce permissions. Note: Amazon Q Business is no longer open to new customers; AWS points new users to Amazon Quick for similar capabilities ([What is Amazon Q Business?](https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/what-is.html)).
+    Explanation: Amazon Quick is the AI assistant for work listed in exam guide 1.2. It can connect company data and apply document-level access controls, so answers use only content the user is allowed to see. Amazon Q Developer is a coding assistant, a model without retrieval cannot answer from internal documents, and Polly converts text to speech. ([Amazon Quick and Amazon Q](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#amazon-quick-and-amazon-q))
     </details>
 
 18. Which statement about hallucinations is correct?
@@ -592,18 +592,18 @@
     Explanation: OpenSearch Serverless and Aurora PostgreSQL with pgvector can store and search vector embeddings. DynamoDB, ElastiCache and Redshift are not vector stores for Bedrock Knowledge Bases. ([Vector stores and GenAI building blocks](../section/gen-ai/vector-stores-and-genai-building-blocks.md#bedrock-knowledge-bases-vector-stores))
     </details>
 
-42. An insurance assistant on Amazon Bedrock must complete tasks such as "check my claim status" and "update my address" by calling internal APIs. Which Bedrock feature lets the model plan the steps and call those APIs?
+42. An insurance assistant on Amazon Bedrock must complete tasks such as "check my claim status" and "update my address" by calling internal APIs. Which AWS service lets the model plan the steps and call those APIs?
 
-    - A. Batch inference
-    - B. Model evaluation jobs
-    - C. Amazon Bedrock Agents
+    - A. Amazon Bedrock batch inference
+    - B. Amazon Bedrock model evaluation jobs
+    - C. Amazon Bedrock AgentCore
     - D. Amazon Bedrock Guardrails
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: C
 
-    Explanation: Bedrock Agents use a foundation model to break a request into steps and call action groups or APIs to complete it. Guardrails filter content, evaluation jobs compare models, and batch inference runs offline jobs. ([Amazon Bedrock](../section/gen-ai/amazon-bedrock.md#agents))
+    Explanation: Amazon Bedrock AgentCore is the platform for deploying and operating AI agents that plan steps and use tools or APIs. Guardrails filter content, evaluation jobs compare models, and batch inference runs offline jobs. ([Amazon Bedrock AgentCore](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#amazon-bedrock-agentcore))
     </details>
 
 43. A customer chatbot sometimes answers with facts that are not supported by the company's documents. Which Amazon Bedrock Guardrails policy checks whether responses are grounded in the source information?
@@ -720,18 +720,18 @@
     Explanation: Model Cards document a model's intended use, risk rating, training details and limitations. Model Dashboard gives an overview of models, Artifact provides AWS compliance reports, and Feature Store stores features.
     </details>
 
-51. A bank wants loan decisions that the model makes with low confidence to be reviewed by people before final approval. Which service helps?
+51. A bank wants loan decisions that the model makes with low confidence to be reviewed by people before final approval. Which approach meets this requirement?
 
-    - A. Amazon SageMaker Clarify
-    - B. Amazon SageMaker Model Monitor
-    - C. Amazon A2I
-    - D. Amazon Bedrock Guardrails
+    - A. Amazon SageMaker Clarify reports
+    - B. Amazon SageMaker Model Monitor alerts
+    - C. Human-in-the-loop review of low-confidence predictions
+    - D. Amazon Bedrock Guardrails word filters
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: C
 
-    Explanation: Amazon A2I routes low-confidence predictions to human reviewers. Clarify detects bias and explains predictions, Model Monitor watches deployed models, and Guardrails filter generative AI content. Note: Amazon SageMaker A2I is no longer open to new customers ([Using Amazon Augmented AI for Human Review](https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html)).
+    Explanation: Human-in-the-loop review sends low-confidence or high-stakes predictions to people before they are used. Clarify explains predictions and detects bias, Model Monitor watches deployed models for drift, and Guardrails filter generative AI content. ([Hallucination detection and grounding](../section/ai-challenges-and-responsibilities/responsible-ai-and-governance-guide-topics.md#hallucination-detection-and-grounding))
     </details>
 
 52. Which statement describes a trade-off of complex deep learning models?
@@ -863,18 +863,18 @@
     Explanation: Bedrock Guardrails filter harmful content and block denied topics. Knowledge Bases provide RAG, model evaluation scores outputs, and Prompt Management manages prompts.
     </details>
 
-61. How does Amazon Q Business ensure users only receive answers from content they are allowed to see?
+61. How can Amazon Quick make sure users only receive answers from documents they are allowed to see?
 
     - A. It encrypts all answers with a separate key per user
     - B. It relies on each user to filter the answers manually
-    - C. It uses user identity and permissions, managed through IAM Identity Center
+    - C. It checks the user's identity against document-level access controls when answering
     - D. It limits answers to documents uploaded by that user in the session
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: C
 
-    Explanation: Q Business respects user permissions via IAM Identity Center. Encryption alone does not enforce which documents a user may see.
+    Explanation: Amazon Quick can apply document-level access controls and evaluates the user's identity at query time, so answers use only content that user may view. Encryption protects data but does not decide which documents a user may see. ([Amazon Quick and Amazon Q](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#amazon-quick-and-amazon-q))
     </details>
 
 62. Which principle means granting only the permissions needed to perform a task?

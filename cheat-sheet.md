@@ -168,7 +168,7 @@ Practice: [practice tests](practice-exam/tests.md) · [mock exam 1](practice-exa
 
 ## Service availability
 
-Some services taught in these notes are no longer open to new AWS customers. They can still appear as background or in older material, so learn what they do, but know their status. None of the services below is in the in-scope list of exam guide 1.2, except that Amazon Q appears in this repository as background. Status checked against AWS documentation on December 24, 2026.
+Some services taught in these notes are no longer open to new AWS customers. They can still appear as background or in older material, so learn what they do, but know their status. None of the services below is in the in-scope list of exam guide 1.2, except AWS Data Exchange, which is still listed, and Amazon Q, which appears in this repository as background. Status checked against AWS documentation on December 25, 2026.
 
 | Service | Status | Suggested alternative named by AWS | Source | In exam guide 1.2? |
 |---|---|---|---|---|
@@ -180,6 +180,13 @@ Some services taught in these notes are no longer open to new AWS customers. The
 | Amazon CodeGuru Reviewer | No new repository associations since November 7, 2025 | Amazon Q Developer code reviews, Amazon Inspector code scans | [Amazon CodeGuru Reviewer availability change](https://docs.aws.amazon.com/codeguru/latest/reviewer-ug/codeguru-reviewer-availability-change.html) | No |
 | Amazon CodeGuru Profiler | No availability notice found in its documentation | – | [What is Amazon CodeGuru Profiler?](https://docs.aws.amazon.com/codeguru/latest/profiler-ug/what-is-codeguru-profiler.html) | No |
 | Amazon DevOps Guru | No new customers beginning October 29, 2026; end of support September 30, 2027 | Amazon CloudWatch, Amazon DevOps Agent | [Amazon DevOps Guru end of support](https://docs.aws.amazon.com/devops-guru/latest/userguide/devops-guru-end-of-support.html) | No |
+| Amazon SageMaker Ground Truth | No longer open to new customers; existing customers can continue | – | [Amazon SageMaker Ground Truth](https://docs.aws.amazon.com/sagemaker/latest/dg/sms.html) | No |
+| Amazon SageMaker Ground Truth Plus | Reached end of support on June 30, 2026 | – | [AWS service availability updates, June 30, 2026](https://aws.amazon.com/about-aws/whats-new/2026/06/aws-service-availability/) | No |
+| Amazon SageMaker Clarify | No longer open to new customers; existing customers can continue | AWS-published monitoring solutions, SHAP, Amazon Bedrock Evaluations | [Clarify availability change](https://docs.aws.amazon.com/sagemaker/latest/dg/clarify-availability-change.html) | No |
+| Amazon SageMaker Model Monitor | No longer open to new customers; existing customers can continue | – | [Amazon SageMaker Model Monitor](https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html) | No |
+| Amazon Mechanical Turk | Reached end of support on September 29, 2026 | – | [AWS service availability updates, September 29, 2026](https://aws.amazon.com/about-aws/whats-new/2026/09/aws-service-availability/) | No |
+| Amazon Bedrock Agents | Now Amazon Bedrock Agents Classic; no longer open to new customers from July 30, 2026 | Amazon Bedrock AgentCore | [Amazon Bedrock Agents Classic maintenance mode](https://docs.aws.amazon.com/bedrock/latest/userguide/agents-classic-maintenance-mode.html) | No (AgentCore is listed) |
+| AWS Data Exchange | Entering sunset; all customer access closes February 28, 2028 | – | [AWS service availability updates, December 15, 2026](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/) | Yes (still listed in guide 1.2) |
 | Amazon Elastic Inference | Discontinued | SageMaker | See [Service status flags](section/aws-managed-ai-services/aws-managed-ai-services.md#service-status-flags) | No |
 
 Amazon Personalize is still in scope and its documentation shows no new-customer restriction.

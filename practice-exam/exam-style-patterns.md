@@ -48,8 +48,8 @@ Approximate, from keyword counts across the six PDFs:
 | Detect hallucinated answers not supported by sources | Guardrails contextual grounding checks |
 | Verify answers against formal policy rules | Guardrails Automated Reasoning checks |
 | Bias detection, feature importance, explainability | Amazon SageMaker Clarify |
-| Human review of low-confidence predictions | Amazon Augmented AI (A2I) |
-| Label training data with people | Amazon SageMaker Ground Truth |
+| Human review of low-confidence predictions | Human-in-the-loop review (Amazon A2I previously did this; it is closed to new customers) |
+| Label training data with people | Data labelling with human workers (SageMaker Ground Truth previously did this; it is closed to new customers) |
 | No-code ML for business analysts | Amazon SageMaker Canvas |
 | Document intended use, data, metrics, limitations | Amazon SageMaker Model Cards |
 | Intended uses and limitations of an AWS AI service | AWS AI Service Cards |

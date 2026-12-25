@@ -44,11 +44,11 @@ Answers and short explanations for [mock exam 2](mock-exam-2.md). Links point to
 | 38 | C | Injected instructions that override the original prompt are prompt injection. [GenAI challenges](../section/ai-challenges-and-responsibilities/genai-challenges.md#prompt-misuse) |
 | 39 | B | Instruction tuning uses instruction–response pairs. [Foundation model applications](../section/gen-ai/foundation-model-applications-and-prompt-engineering.md#training-and-fine-tuning-terms-33-general-aws-knowledge) |
 | 40 | D | Continued pre-training uses unlabelled domain text. [Amazon Bedrock](../section/gen-ai/amazon-bedrock.md#customisation-fine-tuning-vs-continued-pre-training) |
-| 41 | A | BLEU evaluates translation. [Foundation model applications](../section/gen-ai/foundation-model-applications-and-prompt-engineering.md#evaluating-foundation-models-34-general-aws-knowledge) |
+| 41 | A | ROUGE compares generated summaries with reference summaries and is commonly used for summarisation. RMSE and AUC evaluate traditional ML models. [Evaluating FM performance](../section/gen-ai/foundation-model-applications-and-prompt-engineering.md) |
 | 42 | D | LLM-as-a-judge uses a model to score another model's outputs. [Agentic AI and new AWS services](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#llm-as-a-judge) |
 | 43 | C | Human reviewers rate outputs in human-in-the-loop evaluation. [Amazon Bedrock](../section/gen-ai/amazon-bedrock.md#evaluation-details) |
 | 44 | A | Task completion rate measures whether the agent achieves its goal. [Agentic AI and new AWS services](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#evaluating-rag-agents-and-workflows) |
-| 45 | B | RAG evaluation checks retrieval relevance and groundedness. [Agentic AI and new AWS services](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#evaluating-rag-agents-and-workflows) |
+| 45 | B | RAG evaluation checks whether retrieved passages are relevant and whether the answer is grounded in them. [Evaluating RAG, agents and workflows](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#evaluating-rag-agents-and-workflows) |
 | 46 | A | Lower temperature gives more focused output. [GenAI introduction](../section/gen-ai/genai-introduction.md#inference-parameters) |
 | 47 | C | Tool usage lets agents call external systems. [Agentic AI and new AWS services](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#core-agentic-concepts-named-in-the-exam-guide) |
 | 48 | B | Inclusivity means working for diverse people and needs. [Responsible AI and governance guide topics](../section/ai-challenges-and-responsibilities/responsible-ai-and-governance-guide-topics.md#features-of-responsible-ai) |
@@ -68,7 +68,7 @@ Answers and short explanations for [mock exam 2](mock-exam-2.md). Links point to
 | 62 | B | Confidence scoring identifies answers that need review. [Responsible AI and governance guide topics](../section/ai-challenges-and-responsibilities/responsible-ai-and-governance-guide-topics.md#hallucination-detection-and-grounding) |
 | 63 | D | Scope 5 is self-trained models. [Responsible AI and governance guide topics](../section/ai-challenges-and-responsibilities/responsible-ai-and-governance-guide-topics.md#generative-ai-security-scoping-matrix) |
 | 64 | C | Scope 3 is building on pre-trained models through an API. [Responsible AI and governance guide topics](../section/ai-challenges-and-responsibilities/responsible-ai-and-governance-guide-topics.md#generative-ai-security-scoping-matrix) |
-| 65 | D | AWS Artifact provides compliance reports. [Security, compliance and governance](../section/aws-security-services/security-compliance-and-governance.md#security-service-details) |
+| 65 | D | AWS Config records resource configurations, evaluates them against rules, and tracks configuration changes over time. Artifact provides compliance reports, Inspector scans for vulnerabilities, and CloudTrail records API calls. [Security services](../section/aws-security-services/security-compliance-and-governance.md#security-services) |
 
 ## Scoring sheet
 

@@ -178,7 +178,7 @@
     Explanation: Collect, prepare, train/tune, deploy, monitor.
     </details>
 
-13. A phone survey reports higher satisfaction than an online form for the same service. Which bias is most likely?
+13. The same group of customers rates the same service. The ratings collected by phone are higher than the ratings collected with an online form. Which bias is most likely?
 
     - A. Selection bias
     - B. Confirmation bias
@@ -189,7 +189,7 @@
 
     Correct answer: C
 
-    Explanation: Different collection methods causing different results is measurement bias.
+    Explanation: The respondents are the same, so the difference comes from the collection method rather than from who was included. A systematic difference caused by how data is collected is measurement bias. Selection bias would apply if the phone and online groups contained different kinds of customers.
     </details>
 
 ## Domain 2 · Fundamentals of Generative AI
@@ -266,18 +266,18 @@
     Explanation: Generating text and summarising documents are generative AI capabilities. Generative AI cannot guarantee correctness, is not limited to finding patterns or to labelled tabular data. ([GenAI introduction](../section/gen-ai/genai-introduction.md#capabilities-and-limitations))
     </details>
 
-19. A company wants employees to experiment with foundation models and build small generative AI apps without writing code. Which AWS offering fits?
+19. A company wants business analysts to build machine learning models from spreadsheet data without writing code. Which AWS service fits?
 
-    - A. Amazon SageMaker Studio
-    - B. PartyRock
-    - C. Amazon Bedrock Knowledge Bases
-    - D. AWS Transform
+    - A. Amazon SageMaker Canvas
+    - B. Amazon Bedrock Knowledge Bases
+    - C. AWS Transform
+    - D. Amazon Polly
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
-    Correct answer: B
+    Correct answer: A
 
-    Explanation: PartyRock is a no-code playground for building generative AI apps. SageMaker Studio is a development environment for ML practitioners, Knowledge Bases provide managed RAG, and AWS Transform modernises workloads. ([Amazon Bedrock](../section/gen-ai/amazon-bedrock.md#partyrock))
+    Explanation: With Amazon SageMaker Canvas, business analysts build ML models from data such as spreadsheets without writing code. Knowledge Bases provide retrieval, AWS Transform helps modernise workloads, and Polly converts text to speech. ([Amazon SageMaker](../section/sagemaker/aws-sagemaker.md))
     </details>
 
 20. A software company wants its developers to build AI agents in Python with an open-source SDK, choosing their own models and tools, with the least vendor-specific setup. Which AWS offering fits best?
@@ -322,32 +322,32 @@
     Explanation: Amazon Quick is the AI assistant for work that answers questions, analyses data, builds apps and automates tasks. Amazon Q Developer targets software development, Textract extracts document text, and Comprehend analyses text. [Agentic AI and new AWS services](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#amazon-quick-and-amazon-q)
     </details>
 
-23. A team building an agent wants one open, standard way for the agent to connect to many external tools and data sources, instead of writing a custom integration for each one. What should the team use?
+23. An AI agent needs to call a tool, read the result, and decide the next step until a goal is met. Which agentic AI concept describes calling external tools?
 
-    - A. Provisioned Throughput
-    - B. Amazon S3 lifecycle rules
-    - C. Model Context Protocol (MCP)
-    - D. A prompt template
+    - A. Tool usage
+    - B. Min-max scaling
+    - C. One-hot encoding
+    - D. Data labelling
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
-    Correct answer: C
+    Correct answer: A
 
-    Explanation: MCP is an open standard that connects AI models and agents to external tools and data sources through a common interface. Prompt templates structure prompts, Provisioned Throughput reserves capacity, and lifecycle rules manage S3 objects. [Agentic AI and new AWS services](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#core-agentic-concepts-named-in-the-exam-guide)
+    Explanation: Tool usage is a core agentic AI concept: an agent calls external tools or APIs to act on the world and uses the results to decide what to do next. ([Core agentic concepts](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#core-agentic-concepts-named-in-the-exam-guide))
     </details>
 
-24. A media company wants one family of foundation models built by Amazon, available through Amazon Bedrock, that can generate text, images and video and support speech. Which model family should it evaluate?
+24. A model generates images by starting from random noise and gradually removing the noise until an image appears. Which type of model is this?
 
-    - A. Amazon Rekognition
-    - B. Amazon Titan Image Generator only
-    - C. AWS Transform
-    - D. Amazon Nova
+    - A. A diffusion model
+    - B. A decision tree
+    - C. A linear regression model
+    - D. A K-means clustering model
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
-    Correct answer: D
+    Correct answer: A
 
-    Explanation: Amazon Nova is Amazon's family of foundation models, offered through Bedrock, covering understanding and image, video and speech generation. Titan Image Generator covers images only, Rekognition analyses images, and AWS Transform modernises workloads. [Agentic AI and new AWS services](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#amazon-nova)
+    Explanation: Diffusion models learn to reverse a gradual noising process and are widely used for image generation. ([GenAI introduction](../section/gen-ai/genai-introduction.md))
     </details>
 
 25. A developer carefully chooses which system instructions, retrieved documents, conversation history and tool results to put into each request, and in which order, so the model has the right information. What is this practice called?
@@ -507,18 +507,18 @@
     Explanation: Zero-shot prompting needs only a clear instruction, so it has the least effort. Few-shot needs examples, and fine-tuning and continued pre-training need training data and compute. ([Foundation model applications](../section/gen-ai/foundation-model-applications-and-prompt-engineering.md#prompt-engineering-32))
     </details>
 
-36. An online retailer wants its support assistant on Amazon Bedrock to handle repetitive requests and carry out multi-step workflows by calling company APIs. Which Bedrock capability provides this?
+36. An online retailer wants its support assistant on Amazon Bedrock to handle repetitive requests and carry out multi-step workflows by calling company APIs. Which AWS service is designed to deploy and operate such agents?
 
-    - A. Agents for Amazon Bedrock
-    - B. Model evaluation jobs
+    - A. Amazon Bedrock AgentCore
+    - B. Amazon Bedrock model evaluation jobs
     - C. Amazon Bedrock playgrounds
-    - D. Batch inference
+    - D. Amazon Bedrock batch inference
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: A
 
-    Explanation: Bedrock agents automate repetitive tasks and orchestrate multi-step workflows by calling APIs. Evaluation jobs compare models, batch inference processes offline jobs, and playgrounds test prompts. ([Amazon Bedrock](../section/gen-ai/amazon-bedrock.md#agents))
+    Explanation: Amazon Bedrock AgentCore deploys and operates AI agents that carry out multi-step tasks by calling tools and APIs. Evaluation jobs compare models, batch inference processes offline jobs, and playgrounds test prompts. ([Amazon Bedrock AgentCore](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#amazon-bedrock-agentcore))
     </details>
 
 37. A developer wants to reduce hallucinations in a support bot by giving the model relevant passages from company documents at query time. Which design pattern is this?
@@ -549,32 +549,32 @@
     Explanation: A stop sequence ends generation when the marker appears. Top-p, temperature and top-k control how varied the output is. ([GenAI introduction](../section/gen-ai/genai-introduction.md#inference-parameters))
     </details>
 
-39. A bank wants an assistant on Amazon Bedrock that carries out requests such as "check my balance" and "block my card" by calling internal APIs, planning the steps itself. Which Bedrock capability provides this?
+39. A prompt says: "You are a helpful travel assistant." Which prompt component sets this role for the model?
 
-    - A. Amazon Bedrock batch inference
-    - B. Amazon Bedrock playgrounds
-    - C. Amazon Bedrock model evaluation
-    - D. Agents for Amazon Bedrock
+    - A. A stop sequence
+    - B. A system prompt or persona instruction
+    - C. A negative prompt
+    - D. An embedding
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
-    Correct answer: D
+    Correct answer: B
 
-    Explanation: Agents for Amazon Bedrock plan steps and call APIs to complete multi-step tasks. Model evaluation scores outputs, playgrounds are for experimenting, and batch inference processes large offline jobs. [Amazon Bedrock](../section/gen-ai/amazon-bedrock.md#exam-style-points-from-practice-sets)
+    Explanation: A system prompt or persona instruction tells the model which role to take. A negative prompt says what to avoid, and a stop sequence ends generation. ([Prompt engineering](../section/gen-ai/foundation-model-applications-and-prompt-engineering.md))
     </details>
 
-40. A support team sends the same long policy document at the start of thousands of requests each day to a model on Amazon Bedrock. Which feature can reuse the processed document across requests to reduce latency and input token cost?
+40. A company sends large volumes of documents to a foundation model overnight and collects the results later. Which Amazon Bedrock option is designed for this kind of offline processing at a lower price than on-demand?
 
-    - A. Batch transform
-    - B. Increasing temperature
-    - C. Model distillation
-    - D. Prompt caching
+    - A. Provisioned throughput
+    - B. Real-time inference endpoints
+    - C. Batch inference
+    - D. Amazon Bedrock playgrounds
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
-    Correct answer: D
+    Correct answer: C
 
-    Explanation: Prompt caching reuses a previously processed prompt prefix, reducing latency and the cost of repeated input tokens. Temperature changes randomness, distillation creates a smaller model, and batch transform is a SageMaker inference option. [Agentic AI and new AWS services](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#prompt-caching)
+    Explanation: Batch inference processes large sets of requests offline, and results are stored for later use, typically at a lower price than on-demand. Provisioned throughput reserves capacity for steady traffic. ([Amazon Bedrock](../section/gen-ai/amazon-bedrock.md))
     </details>
 
 41. Several developers edit the prompts of a customer assistant. The team wants to keep a history of prompt changes, compare versions and roll back to an earlier prompt if quality drops. Which Amazon Bedrock feature fits?
@@ -776,9 +776,9 @@
     Explanation: Training on content without the rights to use it can lead to intellectual property infringement claims, so the company should confirm rights and licences before training. Removing names from metadata does not create permission to use the photographs. [Responsible AI and governance guide topics](../section/ai-challenges-and-responsibilities/responsible-ai-and-governance-guide-topics.md#legal-and-copyright-risk-in-more-depth)
     </details>
 
-55. A public-sector assistant must work well for users who use screen readers, speak different languages and have different levels of digital skill. Which feature of responsible AI does this describe?
+55. A responsible AI review checks whether a model keeps working reliably when the input data is noisy or slightly different from the training data. Which feature of responsible AI is being checked?
 
-    - A. Inclusivity
+    - A. Robustness
     - B. Latency
     - C. Elasticity
     - D. Throughput
@@ -787,7 +787,7 @@
 
     Correct answer: A
 
-    Explanation: Inclusivity means a system should work well for people of different backgrounds, languages, abilities and needs. Throughput, elasticity and latency are performance properties. [Responsible AI and governance guide topics](../section/ai-challenges-and-responsibilities/responsible-ai-and-governance-guide-topics.md#features-of-responsible-ai)
+    Explanation: Robustness is the ability of a system to keep working reliably under unexpected or changing conditions. ([Features of responsible AI](../section/ai-challenges-and-responsibilities/responsible-ai-and-governance-guide-topics.md#features-of-responsible-ai))
     </details>
 
 56. Which TWO are dimensions of responsible AI? (Select TWO.)
