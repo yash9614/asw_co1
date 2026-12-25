@@ -18,12 +18,15 @@ Short definitions written for this repository, in alphabetical order within each
 
 - **Algorithm:** the procedure a machine learning model follows to find patterns in data and produce predictions. See [AI and ML introduction](section/ai-and-ml/ai-and-ml-introduction.md#models-and-algorithms-to-recognise).
 - **Artificial intelligence (AI):** the broad field of building systems that perform tasks that usually need human intelligence.
+- **Batch size:** how many training examples the model processes in one step before it updates its weights.
 - **Batch inference:** running predictions on a large set of data at once, offline, where waiting minutes or hours is acceptable.
 - **Deep learning:** a branch of machine learning that uses neural networks with many layers.
 - **Feature engineering:** creating, selecting or transforming input variables to improve model performance.
 - **Inferencing:** using a trained model to make predictions on new data.
 - **Labelled data:** data that includes the correct answer for each example.
 - **Machine learning (ML):** a subset of AI in which systems learn patterns from data instead of following only hand-written rules.
+- **Multiclass classification:** a classification task that assigns each item to exactly one of three or more classes.
+- **Multi-label classification:** a classification task in which one item can have several labels at the same time.
 - **Neural network:** layers of connected units that transform inputs into outputs.
 - **Real-time inference:** returning predictions for individual requests with low latency.
 - **Structured data:** data organised in rows and columns with a fixed schema, such as tables.
@@ -45,6 +48,7 @@ See [Learning types](section/ai-and-ml/ai-and-ml-introduction.md#learning-types)
 - **Epoch:** one full pass through the training data.
 - **Hyperparameter:** a setting chosen before training, such as learning rate or number of epochs.
 - **Overfitting:** the model has learned the training data too closely, so its accuracy drops on unseen data.
+- **Regularisation:** a technique that penalises model complexity to reduce overfitting.
 - **Transfer learning:** starting from a model trained on one task and adapting it to a related task.
 - **Underfitting:** a model performs poorly on both training data and new data.
 - **Variance (model fit):** sensitivity to small changes in the training data, which leads to overfitting.
@@ -124,9 +128,11 @@ See [Responsible AI](section/ai-challenges-and-responsibilities/responsible-ai.m
 See [Security, compliance and governance](section/aws-security-services/security-compliance-and-governance.md).
 
 - **Data lineage:** a record of where data came from and how it changed over time.
+- **Data drift:** a change over time in the distribution of the input data a model receives.
 - **Data residency:** requirements about where data is stored and processed geographically.
 - **Jailbreak:** a prompt designed to bypass a model's safety restrictions.
 - **Least privilege:** granting only the permissions needed to perform a task.
+- **Model drift:** a decline in a deployed model's performance, often because the data or the relationship it learned has changed.
 - **Prompt injection:** crafted input that tries to override a model's instructions.
 - **Shared responsibility model:** AWS is responsible for security *of* the cloud, and customers are responsible for security *in* the cloud.
 
