@@ -257,8 +257,8 @@ B. Zero-shot prompting
 C. RAG  
 D. Continued pre-training
 
-**41.** Which metric is commonly used to evaluate machine translation quality?  
-A. BLEU  
+**41.** Which metric is commonly used to evaluate the quality of generated summaries against reference summaries?  
+A. ROUGE  B. RMSE  C. AUC  D. Precision
 B. RMSE  
 C. Recall at k for fraud  
 D. AUC
@@ -282,10 +282,7 @@ C. Number of model parameters
 D. Size of the training dataset
 
 **45.** When evaluating a RAG application, which aspect should be checked?  
-A. Only the size of the embedding model  
-B. Whether retrieved passages are relevant and the answer is grounded in them  
-C. Only the number of documents stored  
-D. Only the colour of the user interface
+A. Only the size of the embedding model  B. Whether retrieved passages are relevant and the answer is grounded in them  C. Only the number of documents stored  D. Only the latency of the user interface
 
 **46.** Which inference parameter controls randomness, where lower values make output more focused and deterministic?  
 A. Temperature  
@@ -407,8 +404,8 @@ B. Scope 1
 C. Scope 3: Pre-trained models  
 D. Scope 5
 
-**65.** Which AWS service lets you download compliance reports such as SOC and ISO reports?  
-A. AWS Audit Manager  
+**65.** A security team wants to confirm that its AWS resources, including SageMaker AI resources, follow configuration rules, and to see how configurations changed over time. Which AWS service fits?  
+A. AWS Artifact  B. Amazon Inspector  C. AWS CloudTrail  D. AWS Config
 B. AWS Config  
 C. AWS CloudTrail  
 D. AWS Artifact

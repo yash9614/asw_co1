@@ -43,7 +43,7 @@ Why RAG: keeps answers grounded in your data, updates knowledge by updating docu
 
 ## Agents
 
-Bedrock Agents let a foundation model plan steps and call APIs or Lambda functions to complete multi-step tasks, optionally using knowledge bases.
+Bedrock Agents (now called Amazon Bedrock Agents Classic, and no longer open to new customers from July 30, 2026; AWS points to Amazon Bedrock AgentCore) let a foundation model plan steps and call APIs or Lambda functions to complete multi-step tasks, optionally using knowledge bases.
 
 ```mermaid
 flowchart TD

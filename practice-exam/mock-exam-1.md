@@ -72,7 +72,7 @@ A. Amazon Bedrock  B. Amazon SageMaker JumpStart  C. Amazon Q Developer  D. Amaz
 A. Knowledge Bases  B. Model evaluation  C. Guardrails  D. Playgrounds
 
 **21.** Which Bedrock feature helps block harmful content?  
-A. Provisioned throughput  B. Embeddings  C. Agents  D. Guardrails
+A. Provisioned throughput  B. Embeddings  C. Amazon Bedrock AgentCore  D. Guardrails
 
 **22.** Which Amazon Q variant helps developers write and troubleshoot code?  
 A. Amazon Lex  B. Amazon Q in QuickSight  C. Amazon Q Developer  D. Amazon Q Business
@@ -86,11 +86,11 @@ A. Amazon Comprehend  B. Amazon Transcribe  C. Amazon Rekognition  D. Amazon Tex
 **25.** Which service is designed for personalised recommendations?  
 A. Amazon Forecast  B. Amazon Personalize  C. Amazon Kendra  D. Amazon Comprehend
 
-**26.** Which service provides intelligent enterprise search with natural-language questions?  
-A. Amazon Kendra  B. Amazon OpenSearch Service for log analytics  C. Amazon Comprehend  D. Amazon Bedrock Knowledge Bases
+**26.** Which Amazon Bedrock feature provides managed retrieval from company documents so that a generative AI application can answer questions using that content?  
+A. Amazon Bedrock Knowledge Bases  B. Amazon Bedrock model evaluation  C. Amazon Comprehend  D. Amazon Bedrock Guardrails
 
-**27.** Which service detects online fraud with AutoML and no ML expertise?  
-A. Amazon Macie  B. Amazon Rekognition  C. Amazon Fraud Detector  D. AWS WAF rate-based rules
+**27.** Which real-world AI use case uses a model trained on past transactions to flag suspicious activity such as stolen cards or fake accounts?  
+A. Speech recognition  B. Image generation  C. Fraud detection  D. Language translation
 
 **28. (Matching)** Match the service to the task.  
 1. Comprehend  2. Rekognition  3. Transcribe  4. Translate  
@@ -147,11 +147,11 @@ A. They can be used only with image models  B. They provide reusable prompt stru
 **45.** Which evaluation approach uses people to judge response quality?  
 A. Automatic evaluation with ROUGE  B. Benchmark evaluation with BLEU  C. Perplexity measurement  D. Human evaluation
 
-**46.** Which Bedrock feature lets a model plan steps and invoke APIs?  
-A. Agents  B. Model evaluation  C. Watermark detection  D. Guardrails
+**46.** Which Amazon Bedrock service lets an agent plan steps and invoke APIs, and is designed to deploy and operate agents securely at scale?  
+A. Amazon Bedrock AgentCore  B. Model evaluation  C. Watermark detection  D. Guardrails
 
-**47.** Which AWS service is used to label training data with human workers?  
-A. Amazon SageMaker Canvas  B. SageMaker Ground Truth  C. Amazon Augmented AI (A2I)  D. Amazon SageMaker Clarify
+**47.** A company needs people to add correct labels to unlabelled training data before it trains a supervised model. Which activity is this?  
+A. Model deployment  B. Data labelling  C. Hyperparameter tuning  D. Batch inference
 
 **48.** Which is a responsible AI dimension?  
 A. Throughput  B. Latency  C. Fairness  D. Elasticity
@@ -171,8 +171,8 @@ A. SHAP values  B. Principal components  C. Cosine similarity scores  D. Attenti
 **53. (Multiple response)** Which TWO can reduce hallucinations? (Select TWO.)  
 A. Maximising temperature  B. Removing context  C. Grounding with retrieved sources  D. Human review
 
-**54.** A company wants predictions from its ML models that have low confidence to be sent to human reviewers. Which service adds this human review?  
-A. Amazon SageMaker Ground Truth  B. Amazon SageMaker Model Monitor  C. Amazon A2I  D. Amazon SageMaker Clarify
+**54.** A company wants predictions from its ML models that have low confidence to be sent to human reviewers. Which approach adds this human review?  
+A. Automatic model deployment  B. Data augmentation  C. Human-in-the-loop review  D. Feature scaling
 
 **55.** Model Monitor can track which type of drift related to fairness?  
 A. Feature attribution drift  B. Data quality drift  C. Model quality drift  D. Bias drift

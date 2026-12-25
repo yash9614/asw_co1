@@ -82,14 +82,14 @@
 
 6. Which algorithm is classically associated with association rule learning?
 
-    - A. Apriori
+    - A. K-means
     - B. Random Cut Forest
-    - C. K-means
+    - C. Apriori
     - D. DeepAR
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
-    Correct answer: A
+    Correct answer: C
 
     Explanation: Apriori.
     </details>
@@ -272,7 +272,7 @@
     Explanation: Embed question, retrieve, build prompt, generate.
     </details>
 
-20. What do Bedrock Agents add?
+20. What does an AI agent add to a foundation model application?
 
     - A. Storage for embeddings in a vector database
     - B. Automatic evaluation of model outputs
@@ -283,7 +283,7 @@
 
     Correct answer: C
 
-    Explanation: Agents plan and call actions.
+    Explanation: An agent uses a foundation model to plan steps and call tools or APIs to complete a task. Vector stores hold embeddings, evaluation scores outputs, and Guardrails filter content. ([Agentic AI](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#agentic-ai))
     </details>
 
 21. Which TWO are Bedrock Guardrails capabilities? (Select TWO.)
@@ -300,44 +300,44 @@
     Explanation: Guardrails include denied topics and sensitive information filters.
     </details>
 
-22. Which AWS offering is a no-code playground where learners can build small generative AI apps?
+22. A company wants to compare several foundation models on Amazon Bedrock with automatic scoring on benchmark datasets before choosing one. Which Bedrock feature should it use?
 
-    - A. PartyRock
-    - B. Amazon SageMaker Canvas
+    - A. Amazon Bedrock Guardrails
+    - B. Amazon Bedrock model evaluation
     - C. Amazon Bedrock Knowledge Bases
-    - D. Amazon Q Developer
+    - D. Amazon Bedrock Prompt Management
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
-    Correct answer: A
+    Correct answer: B
 
-    Explanation: PartyRock is a no-code GenAI playground.
+    Explanation: Amazon Bedrock model evaluation compares models with automatic or human evaluation, including benchmark datasets. Guardrails filter content, Knowledge Bases provide retrieval, and Prompt Management manages prompts. ([Amazon Bedrock](../section/gen-ai/amazon-bedrock.md))
     </details>
 
-23. Match Amazon Q variants to uses.
+23. Match each Amazon Quick capability to its use.
 
-    1. Amazon Q Business  2. Amazon Q Developer  3. Amazon Q in QuickSight  
-    A. Code completion and troubleshooting  B. Natural-language questions and visuals in BI dashboards  C. Answers from enterprise data with permissions  
+    1. Quick Sight  2. Flows  3. Index  
+    A. No-code automation of routine tasks  B. Connecting company data so answers are grounded  C. Business intelligence dashboards  
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: 1-C, 2-A, 3-B
 
-    Explanation: Q variants. [GenAI introduction](../section/gen-ai/genai-introduction.md)
+    Explanation: Quick Sight provides business intelligence dashboards, Flows automates routine tasks without code, and Index connects company data so answers are grounded in it. ([Amazon Quick and Amazon Q](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#amazon-quick-and-amazon-q))
     </details>
 
-24. Which feature of Amazon Q Business lets admins control responses for specific topics?
+24. Which Amazon Quick capability provides business intelligence dashboards?
 
-    - A. Amazon Q Business index
-    - B. Amazon Q Business retriever
-    - C. Amazon Q Business plugins
-    - D. Topic-level admin controls
+    - A. Amazon Quick Flows
+    - B. Amazon Quick Index
+    - C. Amazon Quick Apps
+    - D. Amazon Quick Sight
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: D
 
-    Explanation: Admin controls include topic-level controls.
+    Explanation: Amazon Quick Sight provides business intelligence dashboards. Flows automates routine tasks, Index connects company data so answers are grounded, and Apps are small applications built in Quick. ([Amazon Quick and Amazon Q](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#amazon-quick-and-amazon-q))
     </details>
 
 25. An LLM gives outdated answers about recent events because of its:
@@ -482,18 +482,18 @@
     Explanation: Metadata filtering restricts retrieval to documents that match a field such as product, which improves relevance. Temperature and output length affect generation, not retrieval. [Vector stores and GenAI building blocks](../section/gen-ai/vector-stores-and-genai-building-blocks.md#vector-stores-on-aws)
     </details>
 
-35. A university library runs a retrieval-augmented chatbot over its digital archive in Amazon Bedrock Knowledge Bases. When a student asks about a particular course, the chatbot must retrieve passages only from that course's reading list, which is stored as an attribute on each document. Which approach meets this requirement with the LEAST operational overhead?
+35. A RAG application splits long documents into passages before it creates embeddings. What is this step called?
 
-    - A. Build a separate knowledge base for every course
-    - B. Apply metadata filtering on the retrieval query
-    - C. Raise the temperature of the generation model
-    - D. Switch to a larger embeddings model
+    - A. Chunking
+    - B. Quantization
+    - C. Fine-tuning
+    - D. Token sampling
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
-    Correct answer: B
+    Correct answer: A
 
-    Explanation: Metadata filtering limits retrieval to documents whose metadata, such as the course, matches the query, without maintaining extra knowledge bases. Separate knowledge bases would work but add operational overhead. Temperature and embeddings size do not restrict which documents are retrieved. [Vector stores and GenAI building blocks](../section/gen-ai/vector-stores-and-genai-building-blocks.md#vector-stores-on-aws)
+    Explanation: Chunking splits documents into passages that are embedded and stored for retrieval. The chunk size and overlap affect retrieval quality. ([Foundation model applications](../section/gen-ai/foundation-model-applications-and-prompt-engineering.md))
     </details>
 
 36. A RAG application gives poor retrieval results. The team finds that the documents were embedded with one embedding model and user questions are embedded with a different embedding model. What should the team do?
@@ -608,18 +608,18 @@
     Explanation: Distillation trains a smaller model from a larger one.
     </details>
 
-44. Which metric is commonly used for summarisation quality?
+44. A developer wants the model to return a support reply as JSON with the fields "category" and "priority". Which prompt component tells the model the required output format?
 
-    - A. BLEU
-    - B. RMSE
-    - C. ROUGE
-    - D. Perplexity
+    - A. The negative prompt
+    - B. The output indicator
+    - C. The stop sequence only
+    - D. The training dataset
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
-    Correct answer: C
+    Correct answer: B
 
-    Explanation: ROUGE for summarisation.
+    Explanation: The output indicator describes the format the response should follow, such as a JSON structure. A negative prompt says what to avoid. ([Prompt engineering](../section/gen-ai/foundation-model-applications-and-prompt-engineering.md))
     </details>
 
 45. Which metric measures semantic similarity using embeddings?
@@ -638,14 +638,14 @@
 
 46. Lower perplexity generally indicates:
 
-    - A. Better language modelling
+    - A. Higher latency
     - B. Worse language modelling
     - C. More bias
-    - D. Higher latency
+    - D. Better language modelling
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
-    Correct answer: A
+    Correct answer: D
 
     Explanation: Lower perplexity is better.
     </details>
@@ -705,18 +705,18 @@
     Explanation: Partial dependence plots.
     </details>
 
-51. A company wants low-confidence predictions from its ML models to be routed to human reviewers before they are used. Which service provides this human review workflow?
+51. A company wants low-confidence predictions from its ML models to be routed to human reviewers before they are used. Which approach provides this human review?
 
-    - A. Amazon SageMaker Ground Truth
-    - B. Amazon A2I
-    - C. Amazon SageMaker Clarify
-    - D. Amazon SageMaker Model Monitor
+    - A. Automatic retraining on every prediction
+    - B. Human-in-the-loop review
+    - C. Amazon SageMaker Clarify bias reports
+    - D. Amazon SageMaker Model Cards
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: B
 
-    Explanation: A2I adds human review. Note: Amazon SageMaker A2I is no longer open to new customers ([Using Amazon Augmented AI for Human Review](https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html)).
+    Explanation: Human-in-the-loop review routes low-confidence predictions to people before the predictions are used. Clarify detects bias and explains predictions, and Model Cards document a model. ([Hallucination detection and grounding](../section/ai-challenges-and-responsibilities/responsible-ai-and-governance-guide-topics.md#hallucination-detection-and-grounding))
     </details>
 
 52. Which TWO help detect or monitor bias? (Select TWO.)
@@ -759,7 +759,7 @@
     Explanation: Definitions.
     </details>
 
-55. A2I sends which predictions to human reviewers?
+55. When predictions are sent for human review based on model confidence, which predictions are typically routed to reviewers?
 
     - A. All predictions
     - B. Only predictions the model is confident about
@@ -770,7 +770,7 @@
 
     Correct answer: C
 
-    Explanation: Low-confidence predictions go to review. Note: Amazon SageMaker A2I is no longer open to new customers ([Using Amazon Augmented AI for Human Review](https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html)).
+    Explanation: Low-confidence predictions are the ones typically sent to human reviewers, because the model is least sure about them. Confident predictions can be used directly. ([Hallucination detection and grounding](../section/ai-challenges-and-responsibilities/responsible-ai-and-governance-guide-topics.md#hallucination-detection-and-grounding))
     </details>
 
 56. Which term describes how easily a person can directly understand a model's decision process?

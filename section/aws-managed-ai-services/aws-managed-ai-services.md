@@ -215,7 +215,7 @@ Pre-trained services solve specific tasks without building models. They are avai
 | Amazon Personalize | Data (purchases, ratings, impressions) provided via S3 or API with an Avro schema; APIs such as `GetRecommendations` and `GetPersonalizedRanking` |
 | Amazon Lex | Integrates with Lambda, Amazon Connect, Comprehend and Kendra |
 | Amazon Augmented AI | High-confidence predictions returned directly; low-confidence ones sent for review; reviewed results can improve the model; integrated with Textract and Rekognition |
-| Amazon Mechanical Turk | Crowdsourcing marketplace for **human intelligence tasks (HITs)**; requesters set rewards; worker qualifications can be required; used for labelling, data collection and manual processing; workforce option for Ground Truth and A2I |
+| Amazon Mechanical Turk ⚠️ (end of support September 29, 2026) | Crowdsourcing marketplace for **human intelligence tasks (HITs)**; requesters set rewards; worker qualifications can be required; used for labelling, data collection and manual processing; workforce option for Ground Truth and A2I |
 
 ### AI hardware
 

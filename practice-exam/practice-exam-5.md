@@ -68,44 +68,44 @@
     Explanation: Speech marks give timing.
     </details>
 
-5. Which Kendra capability uses user feedback to promote preferred results?
+5. A company wants a managed way to retrieve relevant passages from its own documents and pass them to a foundation model, so a chatbot can answer questions from company content. Which Amazon Bedrock feature fits?
 
-    - A. Incremental learning
-    - B. Relevance tuning by document attributes
-    - C. FAQ matching
-    - D. Incremental data source sync
+    - A. Amazon Bedrock Knowledge Bases
+    - B. Amazon Bedrock model evaluation
+    - C. Amazon Bedrock Guardrails
+    - D. Amazon Bedrock batch inference
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: A
 
-    Explanation: Incremental learning. Note: Amazon Kendra is no longer open to new customers (since July 30, 2026); AWS recommends Amazon Bedrock Knowledge Bases for similar capabilities ([Amazon Kendra availability change](https://docs.aws.amazon.com/kendra/latest/dg/kendra-availability-change.html)).
+    Explanation: Amazon Bedrock Knowledge Bases provide managed retrieval augmented generation: they index company documents and retrieve relevant passages for the model. Model evaluation scores outputs, Guardrails filter content, and batch inference runs offline jobs. ([Amazon Bedrock](../section/gen-ai/amazon-bedrock.md))
     </details>
 
-6. Which service provides a crowdsourced workforce for human intelligence tasks such as labelling images?
+6. A company needs people to review and label thousands of images before it trains a computer vision model. Which activity is this?
 
-    - A. Amazon SageMaker Ground Truth Plus
-    - B. Amazon Mechanical Turk
-    - C. Amazon Augmented AI (A2I)
-    - D. SageMaker Canvas
+    - A. Model deployment
+    - B. Data labelling
+    - C. Hyperparameter tuning
+    - D. Batch inference
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: B
 
-    Explanation: Mechanical Turk.
+    Explanation: Having people assign labels to data is data labelling, a data preparation step in the ML lifecycle. Deployment, tuning and inference happen at other stages. ([ML development lifecycle](../section/ai-and-ml/ai-and-ml-introduction.md#ml-development-lifecycle))
     </details>
 
-7. Match the hardware to its main purpose.
+7. Match the item to its main purpose.
 
-    1. AWS Trainium  2. AWS Inferentia  3. Amazon Mechanical Turk  
-    A. Low-cost, high-throughput inference  B. Training deep learning models  C. Human task marketplace  
+    1. AWS Trainium  2. AWS Inferentia  3. Data labelling  
+    A. Low-cost, high-throughput inference  B. Training deep learning models  C. Adding correct answers to training data  
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: 1-B, 2-A, 3-C
 
-    Explanation: Hardware and workforce.
+    Explanation: Trainium is designed for training deep learning models, Inferentia for low-cost, high-throughput inference, and data labelling adds correct answers to training data for supervised learning.
     </details>
 
 8. How is the AIF-C01 exam scored overall?
@@ -305,18 +305,18 @@
     Explanation: Long-term memory persists across sessions. Tokenization splits text; prompt caching reuses processed context; stop sequences end output. [Agentic AI and new AWS services](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#core-agentic-concepts-named-in-the-exam-guide)
     </details>
 
-22. A company wants business users to ask questions in natural language, get charts from company data, automate routine tasks and run research, all in one AI assistant for work. Which AWS service is listed in the current exam guide for this?
+22. A software team wants an AI tool that writes draft code and unit tests from a natural-language description. Which generative AI use case is this?
 
-    - A. Amazon Quick
-    - B. Amazon Q Developer
-    - C. Amazon Bedrock playgrounds
-    - D. Amazon SageMaker Canvas
+    - A. Code generation
+    - B. Clustering
+    - C. Anomaly detection
+    - D. Image classification
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: A
 
-    Explanation: Amazon Quick combines analytics, automation, research and app building for work. Q Developer targets software development, playgrounds are for testing prompts, and Canvas builds ML models. [Amazon Quick and Amazon Q](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#amazon-quick-and-amazon-q)
+    Explanation: Generating code from a natural-language description is a generative AI use case. Clustering, anomaly detection and image classification are traditional ML tasks. ([GenAI introduction](../section/gen-ai/genai-introduction.md))
     </details>
 
 23. A bank runs hundreds of older Java applications and wants AI help to move them to a newer Java version while keeping manual work low. Which capability fits best?
@@ -588,18 +588,18 @@
     Explanation: CloudTrail.
     </details>
 
-42. A legal team wants its assistant to answer questions from thousands of internal contracts that change every week, and to cite the source documents. Which approach meets these requirements with the least ongoing effort?
+42. In a RAG application, how does the system decide which stored passages are most relevant to a user question?
 
-    - A. Increasing the temperature
-    - B. Retrieval Augmented Generation with Amazon Bedrock Knowledge Bases
-    - C. Fine-tuning the model every week
-    - D. Pre-training a new foundation model every week
+    - A. It picks passages at random
+    - B. It compares the embedding of the question with the embeddings of the passages and returns the closest ones
+    - C. It returns the longest passages
+    - D. It returns the most recently uploaded passages
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: B
 
-    Explanation: RAG retrieves current documents at query time and can cite sources, without retraining. Weekly pre-training or fine-tuning is costly; temperature does not add knowledge. [Knowledge Bases](../section/gen-ai/amazon-bedrock.md#knowledge-bases-rag)
+    Explanation: Retrieval compares embeddings, which represent meaning, and returns the passages whose embeddings are closest to the question embedding. ([Vector stores](../section/gen-ai/vector-stores-and-genai-building-blocks.md))
     </details>
 
 43. A retailer wants a support model to answer in its brand's tone and use its product names, without adding long examples to every prompt. Which customisation approach fits best?

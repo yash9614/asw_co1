@@ -40,18 +40,18 @@
     Explanation: SageMaker JumpStart offers pre-trained models and solution templates that teams can deploy or fine-tune. Ground Truth labels data, Model Monitor watches deployed models for drift, and Data Wrangler prepares and transforms data. ([Amazon SageMaker](../section/sagemaker/aws-sagemaker.md#tools-suite))
     </details>
 
-3. A company has 200,000 product photos and needs them labelled with product categories by human workers before training an image classifier. Which SageMaker feature should it use?
+3. A company has 200,000 product photos and needs people to label them with product categories before training an image classifier. Which step of the ML lifecycle is this?
 
-    - A. SageMaker Ground Truth
-    - B. SageMaker Canvas
-    - C. SageMaker Clarify
-    - D. SageMaker Feature Store
+    - A. Data labelling
+    - B. Model deployment
+    - C. Hyperparameter tuning
+    - D. Model monitoring
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: A
 
-    Explanation: SageMaker Ground Truth builds labelled datasets with human labellers. Feature Store stores and reuses features, Clarify detects bias and explains predictions, and Canvas lets business users build models without code. ([Amazon SageMaker](../section/sagemaker/aws-sagemaker.md#tools-suite))
+    Explanation: Adding the correct category to each image is data labelling, which prepares labelled data for supervised training. Deployment, tuning and monitoring happen after the data is prepared. ([ML development lifecycle](../section/ai-and-ml/ai-and-ml-introduction.md#ml-development-lifecycle))
     </details>
 
 4. Several teams at a bank keep recomputing the same customer features, such as average monthly spend, and get slightly different results. Which SageMaker feature lets them store, share and reuse features consistently for training and inference?
@@ -139,18 +139,18 @@
     Explanation: Transfer learning reuses knowledge from a pre-trained model for a related task, which saves data, time and compute. Clustering finds groups without labels, changing epochs only changes training length, and rules do not learn from data. ([AI and ML introduction](../section/ai-and-ml/ai-and-ml-introduction.md#exam-style-points-from-practice-sets))
     </details>
 
-10. A labelling company wants AWS to run the whole data labelling workflow, including supplying a trained expert workforce, so its own staff do not have to build labelling applications or manage labellers. Which SageMaker offering fits?
+10. A company wants labelled training data but does not want to build labelling applications or manage the people who label the data. Which approach meets this need?
 
-    - A. SageMaker Feature Store
-    - B. SageMaker Ground Truth Plus
-    - C. SageMaker Model Monitor
-    - D. SageMaker Clarify
+    - A. Ask the data scientists to label every record by hand
+    - B. Use a managed data labelling service in which the provider runs the workflow and supplies the labelling workforce
+    - C. Train the model without labels
+    - D. Use Amazon SageMaker Model Monitor to label the data
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: B
 
-    Explanation: SageMaker Ground Truth Plus is a turnkey labelling service in which AWS sets up the workflow and an expert workforce labels the data. Ground Truth lets you choose and manage the workforce yourself. Model Monitor watches deployed models, Clarify detects bias and explains predictions, and Feature Store stores features. ([Amazon SageMaker](../section/sagemaker/aws-sagemaker.md#exam-style-points-from-practice-sets))
+    Explanation: A managed labelling service takes care of the labelling workflow and workforce, so the company only supplies the data and instructions. Labelling by hand does not scale, an unlabelled model cannot learn categories in supervised training, and Model Monitor watches deployed models. ([ML development lifecycle](../section/ai-and-ml/ai-and-ml-introduction.md#ml-development-lifecycle))
     </details>
 
 11. A team has trained an image model and wants to compile and optimise it so it runs faster and uses fewer resources on edge devices and cloud instances. Which SageMaker capability does this?
@@ -311,18 +311,18 @@
     Explanation: Short-term memory holds context within a session, while long-term memory keeps information across sessions. A vector index stores embeddings, and model weights are learned parameters. ([Agentic AI and new AWS services](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#core-agentic-concepts-named-in-the-exam-guide))
     </details>
 
-22. A software team wants an AI coding assistant that suggests code, shows the source and licence of suggestions that resemble open-source code, and helps upgrade applications. Which AWS service fits?
+22. A foundation model accepts text, images and audio as input and can produce text or images as output. How is this model described?
 
-    - A. Amazon Q Developer
-    - B. Amazon Bedrock playgrounds
-    - C. Amazon SageMaker Canvas
-    - D. Amazon Q Business
+    - A. A multimodal model
+    - B. A unimodal regression model
+    - C. A rule-based system
+    - D. A clustering model
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: A
 
-    Explanation: Amazon Q Developer suggests and explains code and can flag suggestions similar to open-source code with reference and licence information. Bedrock playgrounds are for testing prompts, SageMaker Canvas builds ML models without code, and Amazon Q Business answers questions from enterprise content. ([GenAI introduction](../section/gen-ai/genai-introduction.md#exam-style-points-from-practice-sets))
+    Explanation: A multimodal model can understand or generate more than one type of data, such as text, images and audio. ([Key terms](../section/ai-and-ml/ai-and-ml-introduction.md#key-terms))
     </details>
 
 23. A publishing company wants to know the maximum amount of text a foundation model can take in and produce in a single request, so it can decide how long its documents can be. Which model attribute should it check?
@@ -623,7 +623,7 @@
     Explanation: RAG retrieves relevant passages from the knowledge base and adds them to the prompt, which grounds answers in the organisation's content. The other options change generation settings or limits, not the information available. ([Foundation model applications](../section/gen-ai/foundation-model-applications-and-prompt-engineering.md#exam-style-points-from-practice-sets))
     </details>
 
-44. A retailer plans to use Agents for Amazon Bedrock to handle thousands of customer support requests each day. Which TWO benefits do Bedrock agents provide? (Select TWO.)
+44. A retailer plans to use AI agents to handle thousands of customer support requests each day. Which TWO benefits do AI agents provide? (Select TWO.)
 
     - A. They train new foundation models from scratch
     - B. They replace the need for any permissions
@@ -635,7 +635,7 @@
 
     Correct answer: C, D
 
-    Explanation: Bedrock agents automate repetitive tasks and orchestrate multi-step workflows by calling APIs or Lambda functions. They use existing foundation models, still need permissions, and do not remove hallucinations. ([Amazon Bedrock](../section/gen-ai/amazon-bedrock.md#exam-style-points-from-practice-sets))
+    Explanation: AI agents automate repetitive tasks and orchestrate multi-step workflows by calling APIs or tools. They use existing foundation models, still need permissions, and do not remove hallucinations. ([Agentic AI](../section/gen-ai/agentic-ai-and-new-aws-genai-services.md#agentic-ai))
     </details>
 
 45. A company wants to fine-tune a text model on Amazon Bedrock with its own data. What format should the labelled training examples have?
@@ -912,18 +912,18 @@
     Explanation: AWS Artifact lets you subscribe to notifications for new reports and agreements or new versions of them. SES sends email but does not track reports, Data Exchange shares third-party data, and CloudWatch alarms monitor metrics. ([Security, compliance and governance](../section/aws-security-services/security-compliance-and-governance.md#exam-style-points-from-practice-sets))
     </details>
 
-64. A company hosts an AI application in a private VPC with no internet access and needs it to call Amazon Bedrock without traffic going over the public internet. Which option fits?
+64. A company sends prompts that contain customer data from its application to Amazon Bedrock. Which measure protects this data while it travels over the network?
 
-    - A. AWS PrivateLink with a VPC endpoint
-    - B. An internet gateway
-    - C. AWS Site-to-Site VPN
-    - D. A NAT gateway
+    - A. Encryption in transit with TLS
+    - B. Amazon S3 Lifecycle rules
+    - C. Amazon SageMaker Model Cards
+    - D. Increasing the temperature
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
     Correct answer: A
 
-    Explanation: AWS PrivateLink, through interface VPC endpoints, connects a VPC privately to AWS services. Internet and NAT gateways send traffic to the internet, and Site-to-Site VPN connects on-premises networks to AWS. ([Security, compliance and governance](../section/aws-security-services/security-compliance-and-governance.md#exam-style-points-from-practice-sets))
+    Explanation: Encryption in transit, such as TLS, protects data while it moves between the application and the service. Lifecycle rules manage retention, and Model Cards document models. ([Security and privacy considerations](../section/ai-challenges-and-responsibilities/responsible-ai-and-governance-guide-topics.md#security-and-privacy-considerations))
     </details>
 
 65. Using the AWS framework that ranks generative AI solutions by how much of the solution the organisation owns, which TWO statements about security responsibility are correct? (Select TWO.)
