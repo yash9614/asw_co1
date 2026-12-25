@@ -729,6 +729,80 @@
     Explanation: Amazon Inspector scans workloads such as EC2 instances, container images and Lambda functions for software vulnerabilities. [Security, compliance and governance](../section/aws-security-services/security-compliance-and-governance.md#security-services)
     </details>
 
+## Extra questions: topics added from the kananinirav comparison
+
+These five questions are extra revision on topics added to the notes after the comparison with the kananinirav study notes. They sit outside the 50-question domain mix above.
+
+51. A media company wants a model that tags each film with every genre that applies, such as action and comedy together. Which type of task is this?
+
+    - A. Binary classification
+    - B. Regression
+    - C. Multi-label classification
+    - D. Clustering
+
+    <details markdown=1><summary markdown="span">Answer</summary>
+
+    Correct answer: C
+
+    Explanation: Multi-label classification lets one item carry several labels at once. Multiclass classification would assign exactly one genre, binary classification has only two classes, and clustering groups items without known labels. [Classification types](../section/ai-and-ml/ai-and-ml-introduction.md#classification-types)
+    </details>
+
+52. In a neural network, which layers sit between the input and the output and learn increasingly abstract features?
+
+    - A. Output layers
+    - B. Hidden layers
+    - C. Embedding stores
+    - D. Validation layers
+
+    <details markdown=1><summary markdown="span">Answer</summary>
+
+    Correct answer: B
+
+    Explanation: Hidden layers transform the input and extract features. A network with several hidden layers is called deep. The input layer receives the features, and the output layer produces the prediction. [Neural networks: layers and neurons](../section/ai-and-ml/ai-and-ml-introduction.md#neural-networks-layers-and-neurons)
+    </details>
+
+53. A team has labels for only a few hundred medical images but has many thousands of unlabelled images. It trains a model on the labelled images, uses that model to label the rest, and retrains on all of them. What is this approach called?
+
+    - A. Reinforcement learning
+    - B. Unsupervised clustering
+    - C. Supervised learning on a fully labelled dataset
+    - D. Semi-supervised learning with pseudo-labeling
+
+    <details markdown=1><summary markdown="span">Answer</summary>
+
+    Correct answer: D
+
+    Explanation: Semi-supervised learning combines a small labelled set with a large unlabelled set. Labels that the model generates for the unlabelled examples are pseudo-labels. [Semi-supervised learning and pseudo-labeling](../section/ai-and-ml/ai-and-ml-introduction.md#semi-supervised-learning-and-pseudo-labeling)
+    </details>
+
+54. A company must keep old model training logs for seven years for audits. The logs are almost never read, and a retrieval time of several hours is acceptable. Which Amazon S3 storage class is the lowest-cost fit?
+
+    - A. S3 Glacier Deep Archive
+    - B. S3 Standard
+    - C. S3 Standard-IA
+    - D. S3 Glacier Instant Retrieval
+
+    <details markdown=1><summary markdown="span">Answer</summary>
+
+    Correct answer: A
+
+    Explanation: S3 Glacier Deep Archive is designed for long-term archives that are rarely accessed and can wait hours for retrieval, at the lowest storage cost. The other classes cost more and are meant for data that is accessed more often or needed sooner. [Amazon S3 storage classes](../section/cloud-computing/cloud-computing.md#amazon-s3-storage-classes)
+    </details>
+
+55. An application in a private subnet must call Amazon Bedrock without sending traffic over the public internet. What should the team use?
+
+    - A. An internet gateway
+    - B. A VPC endpoint powered by AWS PrivateLink
+    - C. A NAT gateway
+    - D. An Amazon S3 lifecycle rule
+
+    <details markdown=1><summary markdown="span">Answer</summary>
+
+    Correct answer: B
+
+    Explanation: VPC endpoints with AWS PrivateLink reach AWS services over the AWS network. Internet gateways and NAT gateways route traffic toward the internet, and lifecycle rules manage S3 objects. [VPC connectivity](../section/cloud-computing/cloud-computing.md#vpc-connectivity)
+    </details>
+
 ---
 
 Back to the [practice test list](tests.md) · [README](../README.md)

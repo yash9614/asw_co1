@@ -55,6 +55,8 @@ One page for last-minute revision.
 | Overfitting | Great on training, poor on new data |
 | Underfitting | Poor on training and new data |
 | Data drift | Input distribution changes over time |
+| Model drift | Deployed model performance declines over time |
+| Multiclass vs multi-label | Exactly one of several classes vs several labels on one item |
 | Prompt injection | Crafted input that overrides instructions |
 | Least privilege | Only the permissions needed |
 

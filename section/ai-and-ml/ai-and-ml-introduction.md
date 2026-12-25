@@ -25,6 +25,18 @@ flowchart LR
     DL --> GEN[Generative AI and foundation models]
 ```
 
+### Core capabilities of AI
+
+AI systems combine several abilities that normally need human intelligence:
+
+- **Perception:** make sense of images, sound or sensor input, for example recognising objects in a camera feed.
+- **Reasoning:** draw conclusions from facts and rules.
+- **Learning:** improve from data and experience.
+- **Problem solving:** find a way to reach a goal.
+- **Decision making:** choose an action, for example approving or declining a loan.
+
+Common uses include computer vision for driver assistance, facial recognition, fraud detection and intelligent document processing.
+
 ## Types of data
 
 | Dimension | Types | Notes |
@@ -50,13 +62,23 @@ flowchart LR
 | Unsupervised – clustering | Unlabeled | Group similar records | Customer segmentation with K-means |
 | Unsupervised – dimensionality reduction | Unlabeled | Reduce features while keeping information | PCA, e.g. compressing images |
 | Unsupervised – anomaly detection | Unlabeled | Find unusual records | Fraud detection with Isolation Forest or Random Cut Forest |
-| Semi-supervised | Few labeled + many unlabeled | Learn when labels are expensive | Medical image diagnosis with a small labeled set |
+| Semi-supervised | Few labeled + many unlabeled | Learn when labels are expensive | Medical image diagnosis with a small labeled set; **pseudo-labeling** |
 | Self-supervised | Unlabeled | Create labels from the data itself (pretext task), then adapt to a downstream task | BERT and GPT predicting missing words; Wav2Vec on audio; medical imaging, genomics |
 | Reinforcement learning | Rewards from an environment | Learn actions that maximise cumulative reward | Robotics, games |
 
 **Reinforcement learning components:** agent (learner), environment, state, action, reward. The agent explores, receives rewards or penalties, and learns a policy that maximises reward over time.
 
 **Binary classification** predicts one of two outcomes (spam/not spam, churn/stay, fraud/legit). Common algorithms: logistic regression, decision trees, SVM, neural networks.
+
+### Classification types
+
+| Type | Output | Example |
+|---|---|---|
+| **Binary classification** | One of two classes | Spam or not spam; fraud or legitimate |
+| **Multiclass classification** | Exactly one of three or more classes | Sorting a photo as a cat, a dog or a bird; recognising a handwritten digit from 0 to 9 |
+| **Multi-label classification** | One or more labels for the same item | A film tagged as both action and comedy; a document tagged as both urgent and financial |
+
+The clue for multi-label is that the labels are not mutually exclusive.
 
 ## Models and algorithms to recognise
 
@@ -81,6 +103,18 @@ flowchart LR
 - **GAN:** a generator creates synthetic samples and a discriminator judges real vs fake. They train against each other until generated data looks realistic.
 - **Multimodal models** accept or produce more than one type of data, such as text-to-image or text-to-video.
 
+### Neural networks: layers and neurons
+
+A **neural network** is built from connected units called **neurons** (nodes), arranged in layers. Each neuron receives values, combines them with learned weights and passes a result to the next layer. Training adjusts those connections so the network captures patterns in the data.
+
+| Layer | Role |
+|---|---|
+| **Input layer** | Receives the raw features; each input neuron corresponds to one feature. It does not transform the data |
+| **Hidden layers** | Compute intermediate representations and extract features. Several hidden layers make a network **deep**, which is why the field is called deep learning |
+| **Output layer** | Produces the prediction: typically one value for regression, or one score per class for classification |
+
+Deep learning usually needs **large datasets**, **accelerated hardware such as GPUs** and **significant training time**. Unlike many traditional ML methods, it can learn useful features from raw data instead of relying only on manually engineered features.
+
 ## Feature engineering and EDA
 
 - **Exploratory data analysis (EDA):** analyse and visualise data with histograms, scatter plots and box plots to understand structure, correlations and outliers before training.
@@ -90,6 +124,11 @@ $$x' = \frac{x - x_{min}}{x_{max} - x_{min}}$$
 
 - **Encoding:** one-hot encoding turns categories (for example Detached, Semi-Detached, Terraced) into binary vectors such as $[1,0,0]$.
 - **Unstructured data:** tokenization splits text into tokens; TF-IDF converts text into numerical features. For images, edge detection and colour histograms extract features.
+- Feature engineering is often grouped into three kinds of work:
+  - **Feature extraction (creation):** derive new features from raw data, for example age from a birth date, the hour from a timestamp, or price per square foot from price and area.
+  - **Feature selection:** keep the features that matter and drop redundant or irrelevant ones, which can make a model simpler and easier to interpret.
+  - **Feature transformation:** change how features are represented, for example scaling numbers to a common range or encoding categories, so that algorithms train more effectively.
+
 - AWS tools: **SageMaker Data Wrangler** (visual preparation, 300+ transforms) and **SageMaker Feature Store** (store and share features). See [SageMaker](../sagemaker/aws-sagemaker.md).
 
 ## Model fit, bias and variance
@@ -215,6 +254,13 @@ MAE example: actual 15, 20, 25 °C and predicted 16, 18, 23 °C → absolute err
 - The slides show one-hot encoding house types (Detached, Semi-Detached, Terraced, Apartment) into binary vectors, and min-max scaling numeric columns to $[0, 1]$.
 - EDA uses scatter plots to see correlation (strong/weak positive, strong/weak negative, none) and to spot outliers before training.
 - Text example: a product review is tokenized and converted with TF-IDF into numeric features for sentiment analysis. Image features include edge detection and colour histograms.
+
+### Semi-supervised learning and pseudo-labeling
+
+- Start with a small labelled set and a large unlabelled set.
+- Train a model on the labelled examples, then use it to assign labels to the unlabelled examples. These generated labels are called **pseudo-labels**.
+- Retrain on the combined data. This is useful when labelling is costly but unlabelled data is plentiful.
+- Difference from self-supervised learning: semi-supervised learning starts from some human-provided labels, while self-supervised learning creates its training signal from the data itself.
 
 ### Self-supervised learning: two steps
 

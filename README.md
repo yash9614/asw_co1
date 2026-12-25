@@ -80,18 +80,18 @@ Every practice test question is followed directly by a collapsible **Answer** bl
   - [Practice Test 4](practice-exam/practice-exam-4.md) (65 questions)
   - [Practice Test 5](practice-exam/practice-exam-5.md) (65 questions)
   - [Practice Test 6](practice-exam/practice-exam-6.md) (50 questions)
-  - [Practice Test 7](practice-exam/practice-exam-7.md) (50 questions)
+  - [Practice Test 7](practice-exam/practice-exam-7.md) (50 questions, plus 5 extra)
 - [Mock Exam 1](practice-exam/mock-exam-1.md) (65 questions, 90 minutes), with [answer key and scoring sheet](practice-exam/mock-exam-1-answers.md)
 - [Mock Exam 2](practice-exam/mock-exam-2.md) (65 questions, 90 minutes, aligned with exam guide 1.2), with [answer key and scoring sheet](practice-exam/mock-exam-2-answers.md)
 - [Exam-style question patterns](practice-exam/exam-style-patterns.md)
 
-In total there are 555 original questions: 425 in the seven practice tests and 130 in the two mock exams.
+In total there are 560 original questions: 430 in the seven practice tests (including 5 extra questions at the end of practice test 7) and 130 in the two mock exams.
 
 ## How to use this repo to pass
 
 1. Study the notes by domain, spending the most time on Domains 2 and 3 (52% of the exam together). Follow the [4-week plan or the 2-week fast track](study-plan-labs-and-logistics.md#study-plan-4-weeks), and use the [study guide](study-guide.md) to check that every exam objective is covered.
 2. Use the official AWS Skill Builder [exam prep resources](study-plan-labs-and-logistics.md#official-aws-preparation-resources), including the free official practice question set and SimuLearn.
-3. Practise with the [practice tests](practice-exam/tests.md) (555 original questions including two mock exams). Try each question before opening its answer.
+3. Practise with the [practice tests](practice-exam/tests.md) (560 original questions including two mock exams). Try each question before opening its answer.
 4. Do the [four hands-on labs](study-plan-labs-and-logistics.md#hands-on-labs): a Bedrock playground with a guardrail, a Bedrock Knowledge Base over S3, PartyRock and Comprehend.
 5. Sit the mock exams with 65 questions in 90 minutes. The real pass mark is 700 out of 1000. Review each weak domain afterwards.
 6. Do not use exam dumps.

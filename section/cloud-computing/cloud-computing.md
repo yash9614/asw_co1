@@ -67,4 +67,59 @@ Developing or coding models, implementing data or feature engineering, hyperpara
 | AWS Glue | Data catalog and ETL |
 | Amazon Kinesis | Streaming data ingestion |
 
+## Problems the cloud solves and common use cases
+
+| Traditional IT problem | How the cloud helps |
+|---|---|
+| Large upfront spending on hardware | Pay-as-you-go: pay only for what you use |
+| Capacity sized for peak demand | Scale up or down as demand changes |
+| Limited locations and slow procurement | Use infrastructure in many Regions and provision resources in minutes |
+
+**Common cloud use cases:** web hosting, application hosting, big data analytics, backup and storage, and disaster recovery.
+
+## AWS global infrastructure
+
+- **Region:** a geographic area that contains multiple Availability Zones. Choose Regions for latency, cost, and data residency or compliance needs.
+- **Availability Zone (AZ):** one or more discrete data centres in a Region, separated so that a failure in one AZ does not take down the others. Running across several AZs gives high availability.
+- **Edge location:** a site close to users that caches content and serves requests with lower latency.
+
+## Core services in more detail
+
+### Amazon S3 storage classes
+
+S3 stores objects in buckets. All storage classes are designed for very high durability (11 nines); they differ mainly in storage price, retrieval cost and how quickly data can be read.
+
+| Storage class | Best for |
+|---|---|
+| S3 Standard | Frequently accessed data, such as active training datasets |
+| S3 Standard-IA and S3 One Zone-IA | Data accessed less often but needed quickly; One Zone-IA keeps data in a single AZ and costs less |
+| S3 Glacier Instant Retrieval | Archive data that is rarely accessed but must be retrieved in milliseconds |
+| S3 Glacier Flexible Retrieval | Archives where retrieval in minutes to hours is acceptable |
+| S3 Glacier Deep Archive | Long-term archives with the lowest storage cost and retrieval in hours |
+| S3 Intelligent-Tiering | Data with unknown or changing access patterns; S3 moves objects between access tiers automatically |
+
+**Lifecycle rules** can move objects to cheaper classes or delete them after a set time.
+
+### Amazon EC2 purchasing options
+
+| Option | How it works | Good fit |
+|---|---|---|
+| On-Demand | Pay by the second or hour with no commitment | Short or unpredictable workloads |
+| Savings Plans / Reserved Instances | Commit to usage for 1 or 3 years for a discount | Steady, long-running workloads |
+| Spot Instances | Use spare capacity at a large discount; AWS can reclaim it | Fault-tolerant jobs such as interruptible training |
+
+An EC2 instance is configured with an operating system image, instance type (CPU, memory, and optionally GPUs or accelerators), storage, network settings and **security groups** (firewall rules). **User data** is a bootstrap script that runs when the instance first starts.
+
+### AWS Lambda
+
+- Runs code in response to events, such as a file upload to S3, without managing servers, and scales automatically.
+- You pay for the number of requests and the compute time used.
+- Common in AI workflows for small processing steps, such as starting a transcription job when audio lands in S3.
+
+### VPC connectivity
+
+- A **VPC** is a private network. **Public subnets** can reach the internet through an **internet gateway**; **private subnets** cannot be reached from the internet.
+- A **NAT gateway** lets resources in a private subnet start outbound connections to the internet without allowing inbound connections.
+- **VPC endpoints (AWS PrivateLink)** let a VPC reach AWS services such as Amazon Bedrock or Amazon S3 over the AWS network instead of the public internet.
+
 Related: [Fundamentals of AI and ML](../ai-and-ml/ai-and-ml-introduction.md) · [Study guide](../../study-guide.md)
