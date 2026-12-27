@@ -1,6 +1,6 @@
 # AWS AI certification notes
 
-Study notes for the **AWS Certified AI Practitioner (AIF-C01)** exam, built from course slide PDFs (CloudExpert Solutions AIF-C01 bootcamp) and summarised in original words.
+Study notes for the **AWS Certified AI Practitioner (AIF-C01)** exam, built from course slide PDFs and polished with exact practice questions and notes from the shared Google Drive folder.
 
 ## Exam domains
 
@@ -14,32 +14,24 @@ Study notes for the **AWS Certified AI Practitioner (AIF-C01)** exam, built from
 
 ## Contents
 
-- [01 · Fundamentals of AI and ML](notes/01-ai-ml-fundamentals.md): terminology, data types, learning types, algorithms, feature engineering, bias/variance, inferencing, lifecycle, metrics
-- [02 · Fundamentals of Generative AI](notes/02-generative-ai-fundamentals.md): LLMs, tokens, inference parameters, Bedrock, Amazon Q, pricing
-- [03 · Amazon SageMaker](notes/03-sagemaker.md): tools suite, built-in algorithms, inference options, pipelines, monitoring
-- [04 · AWS AI services](notes/04-aws-ai-services.md): service-to-use-case table, language, vision, recommendations, search, human review, fraud
-- [05 · Applications of Foundation Models](notes/05-foundation-model-applications.md): prompt engineering, RAG, fine-tuning, evaluation
-- [06 · Responsible AI](notes/06-responsible-ai.md): responsible AI dimensions, fairness, explainability, AI Service Cards vs Model Cards
-- [07 · Security, compliance and governance](notes/07-security-compliance-governance.md): securing AI systems, governance tools, PrivateLink, Guardrails
-- [08 · Exam tips and traps](notes/08-exam-tips-and-traps.md): keyword map, traps, checklist
-- [comparisons.md](comparisons.md): High-yield tables (customization ladder, inference options, metrics, Guardrails, Bedrock vs SageMaker)
-- [Practice questions](practice/practice-questions.md): Original questions with answers and explanations
+- [01 · Fundamentals of AI and ML](notes/01-ai-ml-fundamentals.md)
+- [02 · Fundamentals of Generative AI](notes/02-generative-ai-fundamentals.md)
+- [03 · Amazon SageMaker](notes/03-sagemaker.md)
+- [04 · AWS AI services](notes/04-aws-ai-services.md)
+- [05 · Applications of Foundation Models](notes/05-foundation-model-applications.md)
+- [06 · Responsible AI](notes/06-responsible-ai.md)
+- [07 · Security, compliance and governance](notes/07-security-compliance-governance.md)
+- [08 · Exam tips and traps](notes/08-exam-tips-and-traps.md) — keyword map reinforced with Drive practice sets
+- [comparisons.md](comparisons.md) — high-yield tables
+- [Practice questions](practice/practice-questions.md) — curated and polished from exact Drive practice sets (Set-10 and related)
 
 ## Sources
 
-Four image-based slide PDFs from the course:
-
-| PDF | Pages | Topics |
-|---|---|---|
-| Course outline and AI/ML fundamentals | 42 | Exam domains, algorithms, learning types, feature engineering, metrics, services overview |
-| SageMaker deep dive | 34 | SageMaker tools, inference options, Clarify, governance, MLOps |
-| AWS AI services | 24 | Comprehend, Translate, Rekognition, Textract, Lex, Polly, Transcribe, Personalize, Forecast, Kendra, A2I, Fraud Detector |
-| Prompt engineering and Amazon Q | 21 | Prompt techniques, inference parameters, latency, Amazon Q |
+- Course slide PDFs (CloudExpert Solutions AIF-C01 bootcamp).
+- Exact practice question sets and notes from the shared Google Drive folder (including Set-10 and others). Practice questions have been cleaned, domain-aligned, and integrated with clear explanations.
 
 ## Notes on coverage
 
-- The PDFs cover Domains 1–3 well but have little dedicated material on responsible AI (Domain 4) and security/governance (Domain 5). Those notes are supplemented with general AWS knowledge and high-yield exam items.
-- Some services or names in the slides may be outdated; see the flags in [04 · AWS AI services](notes/04-aws-ai-services.md).
-- See `comparisons.md` and the expanded Domain 4/5 notes for the most frequently tested distinctions.
+Materials have been polished against the exact questions in the Drive folder. High-yield themes from those sets (CloudTrail + Intelligent-Tiering for Bedrock logs, RAG top-k adjustments, LLM-as-a-judge evaluation, Neptune for graph fraud, Q in QuickSight, Config for continuous compliance) are reflected in the tips, comparisons, and practice file.
 
 Last polished: December 2026

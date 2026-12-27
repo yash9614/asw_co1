@@ -27,6 +27,7 @@ Domains 2 and 3 together are 52% of scored content, so prioritise generative AI,
 | Translate | Amazon Translate |
 | Image/video analysis | Amazon Rekognition |
 | Fraud detection, no ML team | Amazon Fraud Detector |
+| Graph-based fraud rings / relationships | Amazon Neptune |
 | Human review of predictions | Amazon A2I / SageMaker Ground Truth |
 | Bias detection or explainability | SageMaker Clarify |
 | Data preparation, visual ETL | SageMaker Data Wrangler |
@@ -34,6 +35,7 @@ Domains 2 and 3 together are 52% of scored content, so prioritise generative AI,
 | Monitor drift | SageMaker Model Monitor |
 | Employees asking questions over company data | Amazon Q Business |
 | Developer coding assistant | Amazon Q Developer / Kiro |
+| Natural-language questions + charts on business data | Amazon Q in QuickSight |
 | Build custom generative AI app with foundation models via API | Amazon Bedrock |
 | Answers must use current company documents | RAG / Bedrock Knowledge Bases |
 | "Think step by step" | Chain-of-thought prompting |
@@ -43,8 +45,11 @@ Domains 2 and 3 together are 52% of scored content, so prioritise generative AI,
 | Custom word/phrase list to block | Bedrock Guardrails Word filters |
 | Check response is grounded in context | Bedrock Guardrails Contextual grounding |
 | Logical consistency of reasoning | Automated Reasoning checks |
+| Evaluate subjective qualities at scale without humans | LLM-as-a-judge / model evaluation jobs |
+| Log every Bedrock API call + lowest-cost long retention | CloudTrail + S3 Intelligent-Tiering |
+| Continuously check resource configuration (e.g., no public internet on notebooks) | AWS Config |
 | AI Service Cards | High-level intended use and limitations of AI services |
-| Model Cards | Detailed documentation of a specific model (training, metrics, risks) |
+| Model Cards | Detailed documentation of a specific model |
 | Fixed rules, simple logic | Not ML; use rule-based code or Lambda |
 
 ## Common traps
@@ -62,19 +67,23 @@ Domains 2 and 3 together are 52% of scored content, so prioritise generative AI,
 11. **Least operational overhead:** exam questions often reward the managed, purpose-built service.
 12. **Accuracy on imbalanced data:** can be misleading; look at precision, recall, F1 or AUC.
 13. **AI Service Cards vs Model Cards:** Service Cards are high-level for managed AI services; Model Cards are detailed for specific models.
+14. **RAG retrieval issues:** if answers miss information, increase top-k retrieved results before changing temperature or prompting.
+15. **Evaluation of subjective qualities:** use LLM-as-a-judge, not only BLEU/ROUGE or pure human review when scale without people is required.
 
 ## Last-day checklist
 
 - [ ] Explain AI vs ML vs deep learning vs generative AI.
-- [ ] Match each AWS AI service to its use case.
+- [ ] Match each AWS AI service to its use case (including Q in QuickSight, Neptune for graphs).
 - [ ] Compare SageMaker inference options (see `comparisons.md`).
 - [ ] List prompt components and prompting techniques.
 - [ ] Explain temperature, top-p, top-k (and that they do not affect latency).
 - [ ] Compare prompting, RAG, fine-tuning and continued pre-training (customization ladder).
-- [ ] Name evaluation metrics for classification, regression and generative models.
+- [ ] Name evaluation metrics and when to use LLM-as-a-judge.
 - [ ] Name responsible AI tools (Clarify, Model Cards, AI Service Cards, A2I, Guardrails).
-- [ ] Name security and compliance services (IAM, KMS, CloudTrail, Macie, Artifact, Guardrails, PrivateLink).
+- [ ] Name security and compliance services (IAM, KMS, CloudTrail + Intelligent-Tiering, Config, Macie, Artifact, Guardrails, PrivateLink).
 
 Practice: [practice question bank](../practice/practice-questions.md)
 
 See also: [comparisons.md](../comparisons.md) for detailed tables.
+
+**Source note**: Keyword map and traps reinforced with themes from the exact practice sets in the shared Google Drive folder (especially Set-10).
