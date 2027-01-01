@@ -165,3 +165,5 @@ This repository prepares for **AWS Certified AI Practitioner (AIF-C01)**, a foun
 | Link | [AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/) | [Generative AI Developer – Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/), [exam guide](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01.html) |
 
 These notes are not enough preparation for AIP-C01 on their own.
+
+See also the [low-cost hands-on labs](hands-on-labs.md) and the [study roadmap](study-roadmap.md).

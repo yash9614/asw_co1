@@ -107,3 +107,5 @@ Based on the topics and question styles that came up often in the practice sets 
 | Connect agents to tools with a standard interface | Model Context Protocol (MCP) |
 
 **Distractors to watch for:** the opposite-direction service (Polly vs Transcribe), a service from the right family with the wrong job (Clarify for human review), an over-powered option (fine-tuning when prompting is enough), a metric from the wrong task type (F1 for regression), and temperature offered as a fix for problems it cannot solve.
+
+Continue with the [study roadmap and readiness checklist](study-roadmap.md) and the [scenario questions](practice-questions-scenarios.md).

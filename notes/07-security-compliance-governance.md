@@ -36,3 +36,10 @@
 - AI Service Cards vs Model Cards distinction (see Domain 4 notes).
 
 See `comparisons.md` for related tables.
+
+## Go deeper
+
+- [Security and governance deep dive](../deep-dives/security-governance.md): IAM for AI services, KMS, PrivateLink, Macie, CloudTrail and Bedrock invocation logging, Config, Artifact, lineage, and a decision table.
+- [Domain 5 scenario questions](../practice-questions-scenarios.md#domain-5--security-compliance-and-governance)
+
+**Availability note (January 2027):** AWS Audit Manager is no longer open to new customers and is not in the AIF-C01 in-scope list. CloudTrail, Config, Artifact, Macie, KMS, and IAM remain the main governance and security services named in the guide.

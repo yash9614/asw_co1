@@ -200,3 +200,5 @@ flowchart TD
     F -->|Yes| G[Serverless inference]
     F -->|No, steady low-latency traffic| H[Real-time inference]
 ```
+
+**Go deeper**: [SageMaker inference deep dive](../../deep-dives/sagemaker-inference.md)
