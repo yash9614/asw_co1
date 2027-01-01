@@ -157,3 +157,5 @@ Next: [Responsible AI](../ai-challenges-and-responsibilities/responsible-ai.md)
 - **Prompt refinement:** iteratively editing and testing the prompt is the simplest way to get responses that follow approved tone and messaging.
 - **Fine-tuning data:** labelled prompt and completion pairs, usually in JSONL format.
 - **Evaluating an image classification foundation model:** compare predictions with a labelled benchmark dataset for an automatic accuracy measure.
+
+**Go deeper**: [Prompt engineering deep dive](../../deep-dives/prompt-engineering.md)

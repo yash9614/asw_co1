@@ -34,3 +34,10 @@
 - AI Service Cards are lighter than Model Cards.
 
 See `comparisons.md` for Guardrails feature table.
+
+## Go deeper
+
+- [Responsible AI deep dive](../deep-dives/responsible-ai.md): Clarify bias and explainability, Model Cards, Model Monitor types, Guardrails, human review, and a decision table.
+- [Domain 4 scenario questions](../practice-questions-scenarios.md#domain-4--guidelines-for-responsible-ai)
+
+**Availability note (January 2027):** SageMaker Clarify, Model Monitor, Ground Truth, and Amazon A2I are no longer open to new customers. Learn what they do for exam questions, but do not assume they are available for new projects. See [service availability](../cheat-sheet.md#service-availability).

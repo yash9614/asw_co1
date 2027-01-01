@@ -194,3 +194,5 @@ Training data is stored in Amazon S3. **Transfer learning** reuses a pre-trained
 
 - **Amazon Titan** is an earlier family of Amazon-built foundation models on Bedrock, including text, embeddings and image generation models (for example Titan Text Embeddings and Titan Image Generator, whose images can carry a watermark that Bedrock watermark detection can check).
 - **Amazon Nova** is Amazon's newer family of foundation models on Bedrock, with models for understanding and for generating images, video and speech. Exam guide 1.2 lists Amazon Nova among in-scope machine learning services. See [Amazon Nova](agentic-ai-and-new-aws-genai-services.md#amazon-nova).
+
+**Go deeper**: [Bedrock deep dive](../../deep-dives/bedrock.md)
